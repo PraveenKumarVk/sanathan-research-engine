@@ -1,0 +1,123 @@
+# Hindu Scripture Research Engine
+
+[Open the creation study](examples/creation.html) · [Explore consciousness and three follow-ups](examples/consciousness.html) · [View the retrieval trace](examples/rigveda.html) · [Read the plan](hindu_scripture_research_engine_plan.md)
+
+The research notebook runs on this device using Python 3.10+ and SQLite FTS5. No API keys, model calls, downloads or network services are involved. Scripture search opens the index read-only. Research reports contain quotations and links to the work that produced them.
+
+## Start the notebook
+
+On a Mac, double-click [Research.command](Research.command). It builds the digital-only database on first launch. The graphical interface requires Tk. If it cannot start, the launcher opens the terminal notebook. Both save reports and JSON in `notebook/`. This directory is ignored by Git.
+
+You can also run these commands from the project directory. Building again replaces the index tables in the database you name.
+
+```sh
+python3 -m research_engine build corpus.db
+python3 -m research_engine console corpus.db
+```
+
+Enter a question. Leave the work blank for automatic selection. An optional reference receives priority in the main search. Choose zero to three follow-ups. Use `/history`, `/view 1`, `/replay 1`, `/works` and `/quit` in the terminal. The graphical interface lists saved runs and opens the full HTML report in your browser.
+
+## Reproduce a study
+
+```sh
+python3 -m research_engine research corpus.db "Does the Rigveda express uncertainty about creation?" --limit 3 --save notebook --html > creation.html
+python3 -m research_engine research corpus.db "Is consciousness a fundamental property of the universe?" --limit 3 --follow 3 --save notebook > study.json
+python3 -m research_engine replay corpus.db study.json
+python3 -m research_engine history
+```
+
+Use `--work "Rigveda"` to restrict all searches, including follow-ups. The limit is 1–20 passages per search. The main question runs first. An explicit `--reference 10.129.7` prioritizes that reference in this search and leaves the other searches free to find alternatives. If a single work is named in the question it becomes the inferred scope. A cross-work follow-up may broaden this inferred scope. An explicit work filter is always preserved.
+
+### Reading the results
+
+1. **Plan.** [Local templates](research_engine/planner.py) propose two readings, an insufficient-evidence alternative, and wording to look for. Unmapped topics use a general direct-wording and qualification check. The templates and [term lists](research_engine/rules.py) are provisional editorial choices.
+2. **Search.** Guided retrieval and separate searches for reading cues record their query expressions, scores, rankings, exclusions and cutoffs. The engine merges repeated IDs, preserves source context and flags overlapping line ranges.
+3. **Check.** The verifier rechecks each selected quotation against the local source, source checksum and attribution. It compares the retrieved rows and context with the fingerprinted input partitions. The reports distinguish translations, mixed commentary and unverified OCR. A printed edition still needs independent verification.
+4. **Compare.** The report identifies shared terms, alternative formulations, questions, overlapping sources and qualifications. Follow any numbered citation to its evidence. Expand a graph node to see its relationships, basis, attribution and supporting IDs. A wording match has confidence 1 for the match alone. An interpretation needs an attributed review.
+5. **Continue.** The queue prioritizes whichever reading has fewer leads. Ties favor the second reading. The third question compares wording across works where scope permits. Each follow-up excludes previously selected IDs. No-match runs are preserved. A session stops when the queue or budget is exhausted. It never schedules background activity.
+6. **Replay.** The notebook keys saved studies by a SHA-256 digest of the canonical result. The same run reuses its files. Changed inputs create a new entry. History does not influence ranking. Supply the same corpus, reviews and papers for replay. Exact comparison also covers engine files, Python and SQLite versions. Keep the original code and input snapshots if you need to reproduce old studies.
+
+### Optional local inputs
+
+Provide UTF-8 JSON Lines, one object per line, through `--papers papers.jsonl` and `--reviews reviews.jsonl` on `research`, `desktop`, `console` or `replay`. In the desktop interface the **Load papers** and **Load reviews** buttons replace the current session's inputs. Keep each version locally. The saved study fingerprints the complete input sets but embeds only relevant records.
+
+| Literature field | Requirement |
+|---|---|
+| `id`, `version`, `title`, `authors`, `citation`, `study_type`, `abstract` | Nonempty strings, one version per ID in each snapshot |
+| `abstract_sha256` | Optional expected checksum of the UTF-8 abstract. The import computes it if omitted. |
+
+Literature uses a separate keyword ranking and never affects scripture scores. Each distinct term contributes two points in a title and one in an abstract. Paper ID settles ties. No papers are bundled. Review study methods and findings before drawing empirical conclusions.
+
+| Review field | Requirement |
+|---|---|
+| `question`, `reading`, `reading_text` | Exact original question, H1 or H2, and the matching hypothesis text |
+| `passage_id`, `quote` | Selected passage ID and a verbatim excerpt including source whitespace |
+| `relation` | SUPPORTS, CONTRADICTS, DISPUTES or INTERPRETS |
+| `reviewer`, `version`, `note` | Nonempty attribution, version and rationale |
+| `confidence`, `school` | Numeric reviewer confidence from 0 to 1. A school name is optional. |
+
+A changed reading, missing citation or mismatched quotation stops the review import for that question. The named reviewer is responsible for meaning and attribution. The software cannot authenticate the reviewer. No expert judgments are bundled.
+
+## Inspect a standalone search
+
+To see a new search, run the following commands and open `search.html` in a browser. The file works offline. Each stage shows its query, ordering, top candidates and decisions. Follow a result number to inspect the original passage, context, source lines, translator, license and quality flags.
+
+```sh
+python3 -m research_engine search corpus.db "consciousness and matter" --strategy phrase-first --limit 5 --html > search.html
+python3 -m research_engine search corpus.db "consciousness and matter" --strategy phrase-first --limit 5 --explain > search.json
+python3 -m research_engine replay corpus.db search.json
+```
+
+Without an output flag, search returns the original list of passages and context as JSON. Reports and traces contain the search text and full evidence. Save them locally and review the editions’ licenses before sharing.
+
+## How retrieval works
+
+1. **Filter.** `--work` restricts all stages to the specified work using SQLite NOCASE. An explicit `--reference` runs first, ordered by source ID, source line and passage ID. With a query too, later stages can return other references within that work.
+2. **Search.** Choose a strategy below. The local tokenizer applies Porter stemming with Unicode tokenization. Phrase matches preserve adjacent token order, including stop words. They may include inflected forms. BM25 keywords use lowercase alphanumeric tokens, skip the [stop list](research_engine/retrieval.py) and remove duplicates in query order. User punctuation never acts as a search operator.
+3. **Rank.** SQLite FTS5 scores the phrase and keyword lists separately. Lower scores rank first. Weights are 2 for work, 3 for reference and 1 for passage text. Passage ID breaks score ties. ID itself is unindexed.
+4. **Merge.** Walk stages in order, keeping each passage ID once. Different editions and repeated printed numbers remain distinct. For a limit of k results, the trace shows up to k candidates per stage and flags further matches. A later candidate beyond k cannot enter the final list because the first k IDs in that stage are already distinct.
+5. **Expand context.** Include the other verses of the same Rigveda hymn or adjacent chunks from the same source, ordered by line and passage ID. `--neighbors 0` disables context. Context never changes rank.
+
+| Option | Search order after any exact reference |
+|---|---|
+| `--strategy guided` (research default) | Infer one named work, then prioritize a named text, ordered phrase, related wording and finally keyword hits |
+| `--strategy bm25` (default) | Match any retained keyword |
+| `--strategy phrase` | Match the full token sequence |
+| `--strategy phrase-first` | Match the sequence, then fill remaining places with keyword hits |
+
+The worked example supplies a reference explicitly. Rigveda 10.129.7 comes first because of that input. It also matched both text strategies, so those entries point back to result 1. To reproduce the example with all three stages, run
+
+```sh
+python3 -m research_engine search corpus.db "this creation" --work Rigveda --reference 10.129.7 --strategy phrase-first --limit 3 --explain
+```
+
+## Reproducibility and evaluation
+
+Use the same engine code, corpus files, options, Python and SQLite versions for reproducible output. A build verifies each included source checksum and passage line range, then records SHA-256 hashes of the manifest, schema and indexed partitions. Rebuild older indexes to add these fingerprints. Replay reruns the saved request, compares the entire parsed trace including versions and evidence, and exits with status 1 on differences. It identifies changed sections. A match establishes repeatability of that run, not scholarly accuracy.
+
+```sh
+python3 -m unittest -v
+python3 -m research_engine evaluate corpus.db
+python3 -m research_engine build corpus-ocr.db --include-ocr
+python3 -m research_engine evaluate corpus-ocr.db
+```
+
+OCR is opt-in discovery material. Verify quotations against scans. The separately licensed noncommercial partition requires `--include-noncommercial`.
+
+The starter evaluation reports ranked IDs and the first hit matching the expected work and reference prefix. The default BM25 search hits 2 of 7 questions on digital transcriptions and 5 of 7 with OCR enabled. Three questions target OCR-only texts. The negative control requires claim review and is excluded. Measuring Recall@10 requires reviewed passage-level judgments.
+
+## Evaluation results
+
+```sh
+python3 -m research_engine evaluate corpus-ocr.db --strategy guided --questions tests/anchors.jsonl
+python3 -m research_engine audit corpus-ocr.db
+```
+
+| Development diagnostic | Result |
+|---|---|
+| Guided hits by work and reference range | 4/7 digital only, 7/7 including OCR |
+| Selected passage IDs in the top 10 with OCR | 9/10. Rigveda 10.90.14 occurs in the surrounding hymn but missed the ranked list. |
+| Excerpts matched to local transcriptions | 136/136 over eight questions including 65 OCR passages |
+| Wording checks and alternative leads | 28/28 wording checks and 4/4 selected alternative leads |
+
+See the [retrieval results](examples/guided-evaluation.json) and [research audit](examples/audit.json). These small [development cases](tests/anchors.jsonl) informed the rules. They cannot establish general Recall@10, actual contradiction recall or faithfulness to a printed edition. The audit counts each question separately and includes the two reading probes. It checks literal wording and transcription integrity. The remaining research targets require independent reviewers, held-out questions and broader source coverage.

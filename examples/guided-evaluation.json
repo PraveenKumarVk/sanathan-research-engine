@@ -1,0 +1,154 @@
+{
+  "anchor_recall": 0.9,
+  "anchors": 10,
+  "missing_ids": [
+    "rigveda_griffith_rayudu:12605-12605"
+  ],
+  "limit": 10,
+  "strategy": "guided",
+  "matched_questions": 7,
+  "evaluated_questions": 7,
+  "question_hit_rate": 1.0,
+  "results": [
+    {
+      "query": "Does the Rigveda express uncertainty about whether creation was understood by its highest overseer?",
+      "first_matching_rank": 1,
+      "ranked_ids": [
+        "rigveda_griffith_rayudu:13156-13156",
+        "rigveda_griffith_rayudu:13155-13155",
+        "rigveda_griffith_rayudu:5417-5417",
+        "rigveda_griffith_rayudu:1494-1494",
+        "rigveda_griffith_rayudu:1495-1495",
+        "rigveda_griffith_rayudu:2253-2253",
+        "rigveda_griffith_rayudu:2241-2241",
+        "rigveda_griffith_rayudu:10535-10535",
+        "rigveda_griffith_rayudu:10610-10610",
+        "rigveda_griffith_rayudu:228-228"
+      ],
+      "expected_ids": [
+        "rigveda_griffith_rayudu:13156-13156",
+        "rigveda_griffith_rayudu:13155-13155"
+      ]
+    },
+    {
+      "query": "How does the Purusha hymn describe the origin of the world and cosmic person?",
+      "first_matching_rank": 2,
+      "ranked_ids": [
+        "ia_black_yajur1:17065-17092",
+        "rigveda_griffith_rayudu:12598-12598",
+        "rigveda_griffith_rayudu:12606-12606",
+        "rigveda_griffith_rayudu:12592-12592",
+        "rigveda_griffith_rayudu:12597-12597",
+        "rigveda_griffith_rayudu:12593-12593",
+        "rigveda_griffith_rayudu:12594-12594",
+        "rigveda_griffith_rayudu:12596-12596",
+        "rigveda_griffith_rayudu:12602-12602",
+        "rigveda_griffith_rayudu:12595-12595"
+      ],
+      "expected_ids": [
+        "rigveda_griffith_rayudu:12592-12592",
+        "rigveda_griffith_rayudu:12605-12605"
+      ]
+    },
+    {
+      "query": "What does the Bhagavad Gita say about cosmic days, nights and recurring creation and dissolution?",
+      "first_matching_rank": 1,
+      "ranked_ids": [
+        "bhagavad_gita_arnold:1444-1495",
+        "bhagavad_gita_arnold:1513-1572",
+        "bhagavad_gita_arnold:2461-2516",
+        "bhagavad_gita_arnold:594-627",
+        "bhagavad_gita_arnold:3310-3327",
+        "bhagavad_gita_arnold:2449-2456",
+        "bhagavad_gita_arnold:2559-2576",
+        "bhagavad_gita_arnold:2781-2796",
+        "bhagavad_gita_arnold:1490-1508",
+        "bhagavad_gita_arnold:2204-2220"
+      ],
+      "expected_ids": [
+        "bhagavad_gita_arnold:1444-1495"
+      ]
+    },
+    {
+      "query": "Does Patanjali's Yoga Sutra discuss transformation through nature? How does Johnston translate it?",
+      "first_matching_rank": 1,
+      "ranked_ids": [
+        "yoga_sutras_johnston:2717-2747",
+        "yoga_sutras_johnston:3359-3374",
+        "yoga_sutras_johnston:399-406",
+        "yoga_sutras_johnston:3348-3357",
+        "yoga_sutras_johnston:2997-3019",
+        "yoga_sutras_johnston:841-854",
+        "yoga_sutras_johnston:1138-1146",
+        "yoga_sutras_johnston:709-751",
+        "yoga_sutras_johnston:1119-1136",
+        "yoga_sutras_johnston:1102-1117"
+      ],
+      "expected_ids": [
+        "yoga_sutras_johnston:2717-2747"
+      ]
+    },
+    {
+      "query": "What sequence of emergence from Brahman, space, natural elements, food and people appears in the Taittiriya Upanishad?",
+      "first_matching_rank": 1,
+      "ranked_ids": [
+        "ia_hume:17606-17665",
+        "ia_hume:17045-17118",
+        "ia_hume:17108-17176",
+        "ia_hume:16723-16862",
+        "ia_hume:16678-16728",
+        "ia_hume:17658-17718",
+        "ia_hume:16992-17062",
+        "ia_hume:17710-17748",
+        "ia_hume:17304-17367",
+        "ia_hume:16535-16615"
+      ],
+      "expected_ids": [
+        "ia_hume:17045-17118"
+      ]
+    },
+    {
+      "query": "What are the four aspects of consciousness described in the Mandukya Upanishad?",
+      "first_matching_rank": 1,
+      "ranked_ids": [
+        "ia_hume:24092-24153",
+        "ia_hume:24146-24193",
+        "ia_hume:24234-24270",
+        "ia_hume:24186-24241",
+        "upanishads_paramananda:1580-1631",
+        "ia_hume:25732-25786",
+        "ia_hume:18845-18898",
+        "ia_hume:19012-19065",
+        "ia_hume:6121-6171",
+        "ia_hume:24331-24401"
+      ],
+      "expected_ids": [
+        "ia_hume:24092-24153",
+        "ia_hume:24146-24193"
+      ]
+    },
+    {
+      "query": "How does the Chandogya Upanishad describe the relationship between Being and the manifold world?",
+      "first_matching_rank": 1,
+      "ranked_ids": [
+        "ia_hume:14523-14574",
+        "ia_hume:12984-13041",
+        "ia_hume:13124-13196",
+        "ia_hume:14330-14387",
+        "ia_hume:14229-14282",
+        "ia_hume:12881-12946",
+        "ia_hume:16414-16453",
+        "ia_hume:11212-11279",
+        "ia_hume:12938-12989",
+        "ia_hume:11270-11323"
+      ],
+      "expected_ids": [
+        "ia_hume:14523-14574"
+      ]
+    },
+    {
+      "query": "What is the textual evidence that humans are a final evolutionary stage?",
+      "status": "requires_claim_review"
+    }
+  ]
+}

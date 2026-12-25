@@ -1,0 +1,2207 @@
+{
+  "kind": "research",
+  "version": 1,
+  "engine": {
+    "__init__.py": "8f5053a737efa9d7189999aaa0ea566b6fc6930680f5a1434ecc0e0e38a02fd8",
+    "__main__.py": "bd8009f5de4f38b7c51263ce1c7f5ec206f386560140547561b7ae6c247adec4",
+    "analysis.py": "b9676b2d424e17ec8a38a9cd5e0632cc4c843df991e1370014107854eb87f663",
+    "audit.py": "37af9ef6eb110774cd97bd1773394a40310a89c1f1d1b9d54abfcff9fb4da2c4",
+    "corpus.py": "599786a223147931b75544a463e0b60149132d77e3c7ea6ac1c13137f88640db",
+    "desktop.py": "6e3e5a13720dfba704a707984f5c1ddbd9e0de7bfedac22f1223995c0e089af6",
+    "graph.py": "e664fb56f28ca92afd01573b90b7a1a77b6d8c5140501cb6bc528c618efa6e88",
+    "literature.py": "bd06a5c921ec5d51d6e6014d25f1beaf94e7fb0c13b1f42be306d9a0d3538c51",
+    "notebook.py": "d52e58b7e7d081ab10474c50fbe3ad7655b702ace584fdc2ff3f30dcfa17fa99",
+    "planner.py": "25237b839df7743b373a5816a6a6f2077e47330b5fb6874575227af1cae0c1ef",
+    "report.py": "f69af55dab51593d382f0dac3a46c36212a608c96f48530754ea0b6059a07429",
+    "research.py": "91bfb1c2e20b86b7e4352e1304df8c25973857b24d15008a97971b55eec8dab1",
+    "retrieval.py": "5b83644ec5d33eaefb205e5b92eb99aee40fa5b04c5f9d6e93d168d0bbf37c24",
+    "rules.py": "6cd39c66d1fdefcca20d282f487da45c8e152ee561bd5baabca2deead030a757",
+    "verify.py": "50085f7c0e30ccb6ba681f0f786b59b669d04c9d4a171ff19e46c94c8c050126",
+    "viewer.py": "5605df2025c4a6adc0b1cf356ed8314b33be290825ed5342a8cb0377190f24e5",
+    "workflow.py": "ed1a27428d3161f9cb71e4fbe94c35c9ad7e22cb97f8407e2045ded7b2160933"
+  },
+  "runtime": {
+    "python": "3.12.1",
+    "sqlite": "3.43.1"
+  },
+  "index": {
+    "input_sha256": {
+      "chunks_text.jsonl": "72a05cd02bf0fa42b012b8a3a3c7271255152b325e2e7cfd9f3ce29addb150fb",
+      "manifest.json": "8bee798d266860bc58de0823646611534aa1beb996c7f1b5de255235f73fffb2",
+      "schema.json": "9837ce9ade358217e33c83091a9815e8af21be9419bf3e16c99a107ee035d443"
+    },
+    "partitions": {
+      "chunks_text.jsonl": 28138
+    },
+    "passages": 28138,
+    "quality_flags": {
+      "mixed_or_secondary_content": 6089
+    },
+    "repeated_verse_or_sutra_references": 14,
+    "sqlite_version": "3.43.1",
+    "tokenizer": "porter unicode61"
+  },
+  "request": {
+    "question": "Does the Rigveda express uncertainty about creation?",
+    "limit": 3,
+    "work": null,
+    "reference": null,
+    "follow": 0
+  },
+  "plan": {
+    "topic": "creation",
+    "concepts": [
+      "uncertainty",
+      "creation"
+    ],
+    "hypotheses": [
+      {
+        "id": "H1",
+        "reading": "A source or maker is identified.",
+        "question": "What is said to originate or make the world?",
+        "cues": [
+          "first origin",
+          "maker of",
+          "created the world",
+          "creator of",
+          "formed it"
+        ]
+      },
+      {
+        "id": "H2",
+        "reading": "The account leaves the origin uncertain.",
+        "question": "Does the text question who knows the origin?",
+        "cues": [
+          "who knows",
+          "knows not",
+          "perhaps",
+          "who can here declare"
+        ]
+      }
+    ],
+    "anchors": [
+      "creation",
+      "origin",
+      "created",
+      "beginning"
+    ],
+    "terms": [
+      "rigveda",
+      "express",
+      "uncertainty",
+      "creation"
+    ],
+    "limit": 3,
+    "work": null,
+    "reference": null,
+    "null_reading": "The selected evidence may be insufficient to decide.",
+    "rule": "Original question first, then each reading with a topic term and one cue."
+  },
+  "searches": [
+    {
+      "label": "question",
+      "selected": [
+        "rigveda_griffith_rayudu:13156-13156",
+        "rigveda_griffith_rayudu:13155-13155",
+        "rigveda_griffith_rayudu:10535-10535"
+      ],
+      "version": 1,
+      "request": {
+        "query": "Does the Rigveda express uncertainty about creation?",
+        "work": null,
+        "reference": null,
+        "limit": 3,
+        "neighbors": 1,
+        "strategy": "guided"
+      },
+      "tokens": [
+        "does",
+        "the",
+        "rigveda",
+        "express",
+        "uncertainty",
+        "about",
+        "creation"
+      ],
+      "bm25_terms": [
+        "rigveda",
+        "express",
+        "uncertainty",
+        "creation"
+      ],
+      "weights": {
+        "id": 0,
+        "work": 2,
+        "reference": 3,
+        "text": 1
+      },
+      "merge": "Process stages in order. Keep the first occurrence of each passage ID up to the limit.",
+      "steps": [
+        {
+          "method": "phrase",
+          "expression": "\"does the rigveda express uncertainty about creation\"",
+          "order": [
+            "score",
+            "id"
+          ],
+          "more_matches": false,
+          "candidates": []
+        },
+        {
+          "method": "concepts",
+          "expression": "(\"perhaps\" OR \"who knows\" OR \"knows not\" OR \"doubt\") AND (\"creation\" OR \"origin\" OR \"created\" OR \"beginning\")",
+          "order": [
+            "score",
+            "id"
+          ],
+          "more_matches": false,
+          "candidates": [
+            {
+              "id": "rigveda_griffith_rayudu:13156-13156",
+              "work": "Rigveda",
+              "reference": "10.129.7",
+              "score": -24.841585446006697,
+              "snippet": " … He, the first [origin] of this [creation], whether he formed it all or did not form it, Whose … ",
+              "rank": 1,
+              "decision": "selected",
+              "final_rank": 1
+            },
+            {
+              "id": "rigveda_griffith_rayudu:13155-13155",
+              "work": "Rigveda",
+              "reference": "10.129.6",
+              "score": -10.613337503462004,
+              "snippet": " … whence comes this [creation]? The Gods are later than this world's production. [Who knows] then whence it … ",
+              "rank": 2,
+              "decision": "selected",
+              "final_rank": 2
+            }
+          ]
+        },
+        {
+          "method": "bm25",
+          "expression": "\"rigveda\" OR \"express\" OR \"uncertainty\" OR \"creation\"",
+          "order": [
+            "score",
+            "id"
+          ],
+          "more_matches": true,
+          "candidates": [
+            {
+              "id": "rigveda_griffith_rayudu:10535-10535",
+              "work": "Rigveda",
+              "reference": "9.63.13",
+              "score": -6.950597099571416,
+              "snippet": " … Soma the God, [expressed] with stones, like Surya, floweth on his way, Pouring the juice within the jar.",
+              "rank": 1,
+              "decision": "selected",
+              "final_rank": 3
+            },
+            {
+              "id": "rigveda_griffith_rayudu:10610-10610",
+              "work": "Rigveda",
+              "reference": "9.65.22",
+              "score": -6.950597099571416,
+              "snippet": " … The Soma juices which have been [expressed] afar or near at hand, Or there on Saryanavan's bank,",
+              "rank": 2,
+              "decision": "limit",
+              "final_rank": null
+            },
+            {
+              "id": "rigveda_griffith_rayudu:228-228",
+              "work": "Rigveda",
+              "reference": "1.16.6",
+              "score": -6.950597099571416,
+              "snippet": " … Here are the drops of Soma juice [expressed] on sacred grass: thereof Drink, Indra, to increase thy might.",
+              "rank": 3,
+              "decision": "limit",
+              "final_rank": null
+            }
+          ]
+        }
+      ],
+      "guide": {
+        "rules": "6cd39c66d1fdefcca20d282f487da45c8e152ee561bd5baabca2deead030a757",
+        "named_works": [
+          "Rigveda"
+        ],
+        "effective_work": "Rigveda",
+        "expansions": {
+          "uncertainty": [
+            "perhaps",
+            "who knows",
+            "knows not",
+            "doubt"
+          ],
+          "creation": [
+            "creation",
+            "origin",
+            "created",
+            "beginning"
+          ]
+        }
+      }
+    },
+    {
+      "label": "H1",
+      "selected": [
+        "rigveda_griffith_rayudu:13156-13156",
+        "rigveda_griffith_rayudu:11349-11349"
+      ],
+      "version": 1,
+      "request": {
+        "query": "Does the Rigveda express uncertainty about creation?",
+        "work": "Rigveda",
+        "reference": null,
+        "limit": 3,
+        "neighbors": 1,
+        "strategy": "bm25",
+        "probe": {
+          "anchors": [
+            "creation",
+            "origin",
+            "created",
+            "beginning"
+          ],
+          "cues": [
+            "first origin",
+            "maker of",
+            "created the world",
+            "creator of",
+            "formed it"
+          ]
+        }
+      },
+      "tokens": [
+        "does",
+        "the",
+        "rigveda",
+        "express",
+        "uncertainty",
+        "about",
+        "creation"
+      ],
+      "bm25_terms": [
+        "rigveda",
+        "express",
+        "uncertainty",
+        "creation"
+      ],
+      "weights": {
+        "id": 0,
+        "work": 2,
+        "reference": 3,
+        "text": 1
+      },
+      "merge": "Process stages in order. Keep the first occurrence of each passage ID up to the limit.",
+      "steps": [
+        {
+          "method": "probe",
+          "expression": "(\"creation\" OR \"origin\" OR \"created\" OR \"beginning\") AND (\"first origin\" OR \"maker of\" OR \"created the world\" OR \"creator of\" OR \"formed it\")",
+          "order": [
+            "score",
+            "id"
+          ],
+          "more_matches": false,
+          "candidates": [
+            {
+              "id": "rigveda_griffith_rayudu:13156-13156",
+              "work": "Rigveda",
+              "reference": "10.129.7",
+              "score": -32.49668740894201,
+              "snippet": " … He, the [first origin] of this [creation], whether he [formed it] all or did not [form it], Whose … ",
+              "rank": 1,
+              "decision": "selected",
+              "final_rank": 1
+            },
+            {
+              "id": "rigveda_griffith_rayudu:11349-11349",
+              "work": "Rigveda",
+              "reference": "10.2.7",
+              "score": -13.273766695192702,
+              "snippet": " … Thou whom the Heaven and Earth, thou whom the Waters, and Tvastar, [maker of] fair things, [created], Well … ",
+              "rank": 2,
+              "decision": "selected",
+              "final_rank": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "H2",
+      "selected": [
+        "rigveda_griffith_rayudu:13156-13156",
+        "rigveda_griffith_rayudu:13155-13155"
+      ],
+      "version": 1,
+      "request": {
+        "query": "Does the Rigveda express uncertainty about creation?",
+        "work": "Rigveda",
+        "reference": null,
+        "limit": 3,
+        "neighbors": 1,
+        "strategy": "bm25",
+        "probe": {
+          "anchors": [
+            "creation",
+            "origin",
+            "created",
+            "beginning"
+          ],
+          "cues": [
+            "who knows",
+            "knows not",
+            "perhaps",
+            "who can here declare"
+          ]
+        }
+      },
+      "tokens": [
+        "does",
+        "the",
+        "rigveda",
+        "express",
+        "uncertainty",
+        "about",
+        "creation"
+      ],
+      "bm25_terms": [
+        "rigveda",
+        "express",
+        "uncertainty",
+        "creation"
+      ],
+      "weights": {
+        "id": 0,
+        "work": 2,
+        "reference": 3,
+        "text": 1
+      },
+      "merge": "Process stages in order. Keep the first occurrence of each passage ID up to the limit.",
+      "steps": [
+        {
+          "method": "probe",
+          "expression": "(\"creation\" OR \"origin\" OR \"created\" OR \"beginning\") AND (\"who knows\" OR \"knows not\" OR \"perhaps\" OR \"who can here declare\")",
+          "order": [
+            "score",
+            "id"
+          ],
+          "more_matches": false,
+          "candidates": [
+            {
+              "id": "rigveda_griffith_rayudu:13156-13156",
+              "work": "Rigveda",
+              "reference": "10.129.7",
+              "score": -24.841585446006697,
+              "snippet": " … He, the first [origin] of this [creation], whether he formed it all or did not form it, Whose … ",
+              "rank": 1,
+              "decision": "selected",
+              "final_rank": 1
+            },
+            {
+              "id": "rigveda_griffith_rayudu:13155-13155",
+              "work": "Rigveda",
+              "reference": "10.129.6",
+              "score": -24.52290903019183,
+              "snippet": " … Who verily knows and [who can here declare] it, whence it was born and whence comes this [creation] … ",
+              "rank": 2,
+              "decision": "selected",
+              "final_rank": 2
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "method": "concepts",
+      "passage": {
+        "source_id": "rigveda_griffith_rayudu",
+        "work": "Rigveda",
+        "collection": "Shruti / Veda",
+        "translator": "Ralph T. H. Griffith",
+        "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+        "language": "en",
+        "source_url": "https://github.com/SanonRa/rigveda-text",
+        "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+        "quality": "digital_transcription",
+        "source_file": "sources/rigveda_griffith_rayudu.txt",
+        "id": "rigveda_griffith_rayudu:13156-13156",
+        "reference": "10.129.7",
+        "reference_granularity": "verse",
+        "content_type": "translation",
+        "line_start": 13156,
+        "line_end": 13156,
+        "text": "7. He, the first origin of this creation, whether he formed it all or did not form it, Whose eye controls this world in highest heaven, he verily knows it, or perhaps he knows not.",
+        "word_count": 35,
+        "chunk_index": 1,
+        "text_sha256": "f759b951e8a7c34323b1831d66eabac8e2730302d59c3c5be7ae2948c9bca8e4",
+        "verse": "7",
+        "quality_flags": [],
+        "partition": "chunks_text.jsonl"
+      },
+      "context": [
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:13150-13150",
+          "reference": "10.129.1",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 13150,
+          "line_end": 13150,
+          "text": "1. THEN was not non-existent nor existent: there was no realm of air, no sky beyond it. What covered in, and where? and what gave shelter? Was water there, unfathomed depth of water?",
+          "word_count": 33,
+          "chunk_index": 1,
+          "text_sha256": "d58ed7dcc166c263babfb5f999db54178a9c0d068dfb0bf3a2284121592cda49",
+          "verse": "1",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:13151-13151",
+          "reference": "10.129.2",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 13151,
+          "line_end": 13151,
+          "text": "2. Death was not then, nor was there aught immortal: no sign was there, the day's and night's divider. That One Thing, breathless, breathed by its own nature: apart from it was nothing whatsoever.",
+          "word_count": 34,
+          "chunk_index": 1,
+          "text_sha256": "e0a60ad3f4bfcd3256e00636b3fe49d840cf9ab3ee521aa0ba1891107fd91cbd",
+          "verse": "2",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:13152-13152",
+          "reference": "10.129.3",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 13152,
+          "line_end": 13152,
+          "text": "3. Darkness there was: at first concealed in darkness this All was indiscriminate chaos. All that existed then was void and formless: by the great power of Warmth was born that Unit.",
+          "word_count": 32,
+          "chunk_index": 1,
+          "text_sha256": "8e01248e9cab0b766ea34ed024ec77e5780f0373840b15482ce88c90eadf8295",
+          "verse": "3",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:13153-13153",
+          "reference": "10.129.4",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 13153,
+          "line_end": 13153,
+          "text": "4. Thereafter rose Desire in the beginning, Desire, the primal seed and germ of Spirit. Sages who searched with their heart's thought discovered the existent's kinship in the non-existent.",
+          "word_count": 29,
+          "chunk_index": 1,
+          "text_sha256": "4c43928e53468ea741c34f868513e076bc656ddde85b7495fa4f46c0bb89a500",
+          "verse": "4",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:13154-13154",
+          "reference": "10.129.5",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 13154,
+          "line_end": 13154,
+          "text": "5. Transversely was their severing line extended: what was above it then, and what below it? There were begetters, there were mighty forces, free action here and energy up yonder",
+          "word_count": 30,
+          "chunk_index": 1,
+          "text_sha256": "edf7b4e6cd03e316b961681abf68a187cefe4242d676d46b715f8ff15a90b6cc",
+          "verse": "5",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:13155-13155",
+          "reference": "10.129.6",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 13155,
+          "line_end": 13155,
+          "text": "6. Who verily knows and who can here declare it, whence it was born and whence comes this creation? The Gods are later than this world's production. Who knows then whence it first came into being?",
+          "word_count": 36,
+          "chunk_index": 1,
+          "text_sha256": "567a6fa3e92171e59b2821f60f310aba685090429cc56e1c89fc0bf1055d61b6",
+          "verse": "6",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        }
+      ],
+      "quote": "He, the first origin of this creation, whether he formed it all or did not form it, Whose eye controls this world in highest heaven, he verily knows it, or perhaps he knows not.",
+      "checks": {
+        "quote_start": 13156,
+        "quote_end": 13156,
+        "source_sha256": "7f26c8fcb10caf9dce6ebdf4f0cf05678724450a11b975ace47c4656e2b17067",
+        "transcription_match": true
+      },
+      "signals": {
+        "H1": [
+          "first origin",
+          "formed it"
+        ],
+        "H2": [
+          "knows not",
+          "perhaps"
+        ]
+      },
+      "anchors": [
+        "creation",
+        "origin"
+      ],
+      "terms": [
+        "creation"
+      ],
+      "found_by": [
+        "question",
+        "H1",
+        "H2"
+      ]
+    },
+    {
+      "method": "concepts",
+      "passage": {
+        "source_id": "rigveda_griffith_rayudu",
+        "work": "Rigveda",
+        "collection": "Shruti / Veda",
+        "translator": "Ralph T. H. Griffith",
+        "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+        "language": "en",
+        "source_url": "https://github.com/SanonRa/rigveda-text",
+        "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+        "quality": "digital_transcription",
+        "source_file": "sources/rigveda_griffith_rayudu.txt",
+        "id": "rigveda_griffith_rayudu:13155-13155",
+        "reference": "10.129.6",
+        "reference_granularity": "verse",
+        "content_type": "translation",
+        "line_start": 13155,
+        "line_end": 13155,
+        "text": "6. Who verily knows and who can here declare it, whence it was born and whence comes this creation? The Gods are later than this world's production. Who knows then whence it first came into being?",
+        "word_count": 36,
+        "chunk_index": 1,
+        "text_sha256": "567a6fa3e92171e59b2821f60f310aba685090429cc56e1c89fc0bf1055d61b6",
+        "verse": "6",
+        "quality_flags": [],
+        "partition": "chunks_text.jsonl"
+      },
+      "context": [
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:13150-13150",
+          "reference": "10.129.1",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 13150,
+          "line_end": 13150,
+          "text": "1. THEN was not non-existent nor existent: there was no realm of air, no sky beyond it. What covered in, and where? and what gave shelter? Was water there, unfathomed depth of water?",
+          "word_count": 33,
+          "chunk_index": 1,
+          "text_sha256": "d58ed7dcc166c263babfb5f999db54178a9c0d068dfb0bf3a2284121592cda49",
+          "verse": "1",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:13151-13151",
+          "reference": "10.129.2",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 13151,
+          "line_end": 13151,
+          "text": "2. Death was not then, nor was there aught immortal: no sign was there, the day's and night's divider. That One Thing, breathless, breathed by its own nature: apart from it was nothing whatsoever.",
+          "word_count": 34,
+          "chunk_index": 1,
+          "text_sha256": "e0a60ad3f4bfcd3256e00636b3fe49d840cf9ab3ee521aa0ba1891107fd91cbd",
+          "verse": "2",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:13152-13152",
+          "reference": "10.129.3",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 13152,
+          "line_end": 13152,
+          "text": "3. Darkness there was: at first concealed in darkness this All was indiscriminate chaos. All that existed then was void and formless: by the great power of Warmth was born that Unit.",
+          "word_count": 32,
+          "chunk_index": 1,
+          "text_sha256": "8e01248e9cab0b766ea34ed024ec77e5780f0373840b15482ce88c90eadf8295",
+          "verse": "3",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:13153-13153",
+          "reference": "10.129.4",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 13153,
+          "line_end": 13153,
+          "text": "4. Thereafter rose Desire in the beginning, Desire, the primal seed and germ of Spirit. Sages who searched with their heart's thought discovered the existent's kinship in the non-existent.",
+          "word_count": 29,
+          "chunk_index": 1,
+          "text_sha256": "4c43928e53468ea741c34f868513e076bc656ddde85b7495fa4f46c0bb89a500",
+          "verse": "4",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:13154-13154",
+          "reference": "10.129.5",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 13154,
+          "line_end": 13154,
+          "text": "5. Transversely was their severing line extended: what was above it then, and what below it? There were begetters, there were mighty forces, free action here and energy up yonder",
+          "word_count": 30,
+          "chunk_index": 1,
+          "text_sha256": "edf7b4e6cd03e316b961681abf68a187cefe4242d676d46b715f8ff15a90b6cc",
+          "verse": "5",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:13156-13156",
+          "reference": "10.129.7",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 13156,
+          "line_end": 13156,
+          "text": "7. He, the first origin of this creation, whether he formed it all or did not form it, Whose eye controls this world in highest heaven, he verily knows it, or perhaps he knows not.",
+          "word_count": 35,
+          "chunk_index": 1,
+          "text_sha256": "f759b951e8a7c34323b1831d66eabac8e2730302d59c3c5be7ae2948c9bca8e4",
+          "verse": "7",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        }
+      ],
+      "quote": "Who verily knows and who can here declare it, whence it was born and whence comes this creation?",
+      "checks": {
+        "quote_start": 13155,
+        "quote_end": 13155,
+        "source_sha256": "7f26c8fcb10caf9dce6ebdf4f0cf05678724450a11b975ace47c4656e2b17067",
+        "transcription_match": true
+      },
+      "signals": {
+        "H1": [],
+        "H2": [
+          "who knows",
+          "who can here declare"
+        ]
+      },
+      "anchors": [
+        "creation"
+      ],
+      "terms": [
+        "creation"
+      ],
+      "found_by": [
+        "question",
+        "H2"
+      ]
+    },
+    {
+      "method": "bm25",
+      "passage": {
+        "source_id": "rigveda_griffith_rayudu",
+        "work": "Rigveda",
+        "collection": "Shruti / Veda",
+        "translator": "Ralph T. H. Griffith",
+        "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+        "language": "en",
+        "source_url": "https://github.com/SanonRa/rigveda-text",
+        "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+        "quality": "digital_transcription",
+        "source_file": "sources/rigveda_griffith_rayudu.txt",
+        "id": "rigveda_griffith_rayudu:10535-10535",
+        "reference": "9.63.13",
+        "reference_granularity": "verse",
+        "content_type": "translation",
+        "line_start": 10535,
+        "line_end": 10535,
+        "text": "13. Soma the God, expressed with stones, like Surya, floweth on his way, Pouring the juice within the jar.",
+        "word_count": 19,
+        "chunk_index": 1,
+        "text_sha256": "da12ebd83deae4e3ab27af13893af843735d7aca9872e6ce726cab070398c191",
+        "verse": "13",
+        "quality_flags": [],
+        "partition": "chunks_text.jsonl"
+      },
+      "context": [
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:10523-10523",
+          "reference": "9.63.1",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 10523,
+          "line_end": 10523,
+          "text": "1. POUR hitherward, O Soma, wealth in thousands and heroic strength, And keep renown secure for us.",
+          "word_count": 17,
+          "chunk_index": 1,
+          "text_sha256": "8f886a2c77ff96bc64f613fab2b32b60e191f92881e93e52691b788d8c7b7be5",
+          "verse": "1",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:10524-10524",
+          "reference": "9.63.2",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 10524,
+          "line_end": 10524,
+          "text": "2. Thou makest food and vigour swell for Indra, best of gladdeners! Within the cups thou seatest thee.",
+          "word_count": 18,
+          "chunk_index": 1,
+          "text_sha256": "e26968ad093e8d4a104a3e8c96c823f0b18d8e87e9fe68c7948a3e21e2841271",
+          "verse": "2",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:10525-10525",
+          "reference": "9.63.3",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 10525,
+          "line_end": 10525,
+          "text": "3. For Indra and for Visnu poured, Soma hath flowed into the jar: May Vayu find it rich in sweets.",
+          "word_count": 20,
+          "chunk_index": 1,
+          "text_sha256": "59df4ca71c5afd85415e6c85e253aefa720f208136195f33a5edef87faa02795",
+          "verse": "3",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:10526-10526",
+          "reference": "9.63.4",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 10526,
+          "line_end": 10526,
+          "text": "4. These Somas swift and brown of hue, in stream of solemn sacrifice Have flowed through twisted obstacles,",
+          "word_count": 18,
+          "chunk_index": 1,
+          "text_sha256": "15a6e938b81d9f89c569df985ce7c46c9fcc5809e7557beec3552e1fd14b0b47",
+          "verse": "4",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:10527-10527",
+          "reference": "9.63.5",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 10527,
+          "line_end": 10527,
+          "text": "5. Performing every noble work, active, augmenting Indra's strength, Driving away the godless ones.",
+          "word_count": 14,
+          "chunk_index": 1,
+          "text_sha256": "a3866510330df0bf2153e65dd86747512bb711f6836fe09bf2ab58deecb94284",
+          "verse": "5",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:10528-10528",
+          "reference": "9.63.6",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 10528,
+          "line_end": 10528,
+          "text": "6. Brown Soma-drops, effused that seek Indra, to their appropriate place Flow through the region hitherward.",
+          "word_count": 16,
+          "chunk_index": 1,
+          "text_sha256": "7106fce44bb1e13c1afd3ed160226926d5b34638321e54ac3984dc81b26b413b",
+          "verse": "6",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:10529-10529",
+          "reference": "9.63.7",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 10529,
+          "line_end": 10529,
+          "text": "7. Flow onward with that stream of thine wherewith thou gavest Surya light, Urging on waters good to men.",
+          "word_count": 19,
+          "chunk_index": 1,
+          "text_sha256": "ab8c22000d23d34b7571db32b6b69e28f0fff70b65f45eee6691b074faadebb2",
+          "verse": "7",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:10530-10530",
+          "reference": "9.63.8",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 10530,
+          "line_end": 10530,
+          "text": "8. He, Pavamana, high o'er man yoked the Sun's courser Etasa To travel through the realm of air.",
+          "word_count": 18,
+          "chunk_index": 1,
+          "text_sha256": "02abe0d0d5ad830e3f2dbe6619841cceed00c19aa2e1c54b154ed05639ca1acf",
+          "verse": "8",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:10531-10531",
+          "reference": "9.63.9",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 10531,
+          "line_end": 10531,
+          "text": "9. And those ten Coursers, tawny-hued, he harnessed that the Sun might come Indu, he said, is Indra's self.",
+          "word_count": 19,
+          "chunk_index": 1,
+          "text_sha256": "9f44dad3a2250f261bced423be2dfcc044229d6c1989a73c625ebd636de7edad",
+          "verse": "9",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:10532-10532",
+          "reference": "9.63.10",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 10532,
+          "line_end": 10532,
+          "text": "10. Hence, singers, pour the gladdening juice to Vayu and to Indra, pour The drops upon the fleecy cloth.",
+          "word_count": 19,
+          "chunk_index": 1,
+          "text_sha256": "63693498165aa49aed4962e3a7d727c26706551e090256f93a26e1211ec1f187",
+          "verse": "10",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:10533-10533",
+          "reference": "9.63.11",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 10533,
+          "line_end": 10533,
+          "text": "11. O Soma Pavamana, find wealth for us not to be assailed, Wealth which the foeman may not win.",
+          "word_count": 19,
+          "chunk_index": 1,
+          "text_sha256": "73582639a5f50b0f500ce87710e2b70820f77b9e9306ef1512b8998e32960fec",
+          "verse": "11",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:10534-10534",
+          "reference": "9.63.12",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 10534,
+          "line_end": 10534,
+          "text": "12. Send riches hither with thy stream in thousands, both of steeds and kine, Send spoil of war and high renown.",
+          "word_count": 21,
+          "chunk_index": 1,
+          "text_sha256": "3caba1024ca2df3f029fbdba0f492a902f66faca06e9c4425aeb2662135a03a8",
+          "verse": "12",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:10536-10536",
+          "reference": "9.63.14",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 10536,
+          "line_end": 10536,
+          "text": "14. These brilliant drops have poured for us, in stream of solemn sacrifice, Worshipful laws and strength in kine.",
+          "word_count": 19,
+          "chunk_index": 1,
+          "text_sha256": "d04f82c91000b787b254447f9b53b5925c68bd481cba49bb7586f6117517c918",
+          "verse": "14",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:10537-10537",
+          "reference": "9.63.15",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 10537,
+          "line_end": 10537,
+          "text": "15. Over the cleansing sieve have flowed the Somas, blent with curdled milk, Effused for Indra Thunder-armed.",
+          "word_count": 17,
+          "chunk_index": 1,
+          "text_sha256": "2e60d3e2cc85d74879aaae96cfa8473b92f420bda2a3cb57896483e58ce47873",
+          "verse": "15",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:10538-10538",
+          "reference": "9.63.16",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 10538,
+          "line_end": 10538,
+          "text": "16. Soma, do thou most rich in sweets, a gladdening drink most dear to Gods, Flow to the sieve to bring us wealth.",
+          "word_count": 23,
+          "chunk_index": 1,
+          "text_sha256": "0047afb620a250f96ca81290bbc2d9559646862edbca255f0667bef6fa83c0a9",
+          "verse": "16",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:10539-10539",
+          "reference": "9.63.17",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 10539,
+          "line_end": 10539,
+          "text": "17. For Indra, living men adorn the Tawny Courser in the streams, Indu, the giver of delight.",
+          "word_count": 17,
+          "chunk_index": 1,
+          "text_sha256": "9699c9f0a8974915ffca36c116afd2de88d713a378dcad2f752d5838d5bcd060",
+          "verse": "17",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:10540-10540",
+          "reference": "9.63.18",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 10540,
+          "line_end": 10540,
+          "text": "18. Pour for us, Soma, wealth in gold, in horses and heroic sons, Bring hither strength in herds of kine.",
+          "word_count": 20,
+          "chunk_index": 1,
+          "text_sha256": "9a3e90ad77e94df0216ea0f32380be082fd0b19fcf71fe3c10bf79799fa6c120",
+          "verse": "18",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:10541-10541",
+          "reference": "9.63.19",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 10541,
+          "line_end": 10541,
+          "text": "19. For Indra pour ye on the fleece him very sweet to taste, who longs. For battle as it were in war.",
+          "word_count": 22,
+          "chunk_index": 1,
+          "text_sha256": "0495e904fb8c84ba3f0df21583968662bb1a4a767f397d5baa6144b8020e1374",
+          "verse": "19",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:10542-10542",
+          "reference": "9.63.20",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 10542,
+          "line_end": 10542,
+          "text": "20. The singers, seeking help, adorn the Sage who must be decked with songs: Loud bellowing the Steer comes on,",
+          "word_count": 20,
+          "chunk_index": 1,
+          "text_sha256": "01de2e074a64a798cc22f6c63e41b44e9be0910bdcaf8225ddd8e85be4d54ce0",
+          "verse": "20",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:10543-10543",
+          "reference": "9.63.21",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 10543,
+          "line_end": 10543,
+          "text": "21. The singers with their thoughts and hymns have, in the stream of sacrifice, Caused Soma, active Steer, to roar.",
+          "word_count": 20,
+          "chunk_index": 1,
+          "text_sha256": "c62e5c1c230e0dc804b7cf3bf23f2ce16a3daa16f8b888e55c0eb96281c39c09",
+          "verse": "21",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:10544-10544",
+          "reference": "9.63.22",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 10544,
+          "line_end": 10544,
+          "text": "22. God, working with mankind, flow on; to Indra go thy gladdening juice: To Vayu mount as Law commands",
+          "word_count": 19,
+          "chunk_index": 1,
+          "text_sha256": "475d5f98407fae8e4eed704b9d50bdc343809ea26f32f3709d4100310b56c2a9",
+          "verse": "22",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:10545-10545",
+          "reference": "9.63.23",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 10545,
+          "line_end": 10545,
+          "text": "23. O Soma, Pavamana, thou pourest out wealth that brings renown: Enter the lake, as one we love.",
+          "word_count": 18,
+          "chunk_index": 1,
+          "text_sha256": "50f321ded1c8dc2750f776c860cbdd3be98ca273d173aea2f8af72af404d3f7f",
+          "verse": "23",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:10546-10546",
+          "reference": "9.63.24",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 10546,
+          "line_end": 10546,
+          "text": "24. Soma thou flowest chasing foes and bringing wisdom and delight: Drive off the folk who love not Gods.",
+          "word_count": 19,
+          "chunk_index": 1,
+          "text_sha256": "4f19d885ad9f028305c64aeb2cdbb8283bccee8bb3cbbbeb4d663b346bd53278",
+          "verse": "24",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:10547-10547",
+          "reference": "9.63.25",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 10547,
+          "line_end": 10547,
+          "text": "25. The Pavamanas have been poured, the brilliant drops of Soma juice, For holy lore of every kind.",
+          "word_count": 18,
+          "chunk_index": 1,
+          "text_sha256": "56762cda09bafc47868691ee256c000b1026d920104cdbee2a79c0d44778e3a3",
+          "verse": "25",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:10548-10548",
+          "reference": "9.63.26",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 10548,
+          "line_end": 10548,
+          "text": "26. The Pavamanas have been shed, the beautiful swift Soma-drops, Driving all enemies afar.",
+          "word_count": 14,
+          "chunk_index": 1,
+          "text_sha256": "c3a8e63d817980bc6a7d617d8ac783a3568ece1ce415e7977adbebcef3031067",
+          "verse": "26",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:10549-10549",
+          "reference": "9.63.27",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 10549,
+          "line_end": 10549,
+          "text": "27. From, heaven, from out the firmament, hath Pavamana been effused Upon the summit of the earth.",
+          "word_count": 17,
+          "chunk_index": 1,
+          "text_sha256": "566b95f12825f1ee8d6e3e4ddeb08dbec277ea3765afaee1d170a1d615ba05c5",
+          "verse": "27",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:10550-10550",
+          "reference": "9.63.28",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 10550,
+          "line_end": 10550,
+          "text": "28. O Soma, Indu, very wise, drive, being purified, with thy stream All foes, all Raksasas away.",
+          "word_count": 17,
+          "chunk_index": 1,
+          "text_sha256": "a439ce0facbdbf32424d01cc95585d9e56c4c7ec635c8cbc5cdee6c97b1746c0",
+          "verse": "28",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:10551-10551",
+          "reference": "9.63.29",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 10551,
+          "line_end": 10551,
+          "text": "29. Driving the Raksasas afar, O Soma, bellowing, pour for us Most excellent and splendid strength.",
+          "word_count": 16,
+          "chunk_index": 1,
+          "text_sha256": "70a8c65f9fca36eb46cc188b79b35e034883ef5f7640dbf0453d6578ea1f8565",
+          "verse": "29",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:10552-10552",
+          "reference": "9.63.30",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 10552,
+          "line_end": 10552,
+          "text": "30. Soma, do thou secure for us the treasures of the earth and heaven, Indu, all boons to be desired.",
+          "word_count": 20,
+          "chunk_index": 1,
+          "text_sha256": "d114a9babb808765d9bf18d4c3773ca9a7b7f899f68f4976af561cae1d340d05",
+          "verse": "30",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        }
+      ],
+      "quote": "13.",
+      "checks": {
+        "quote_start": 10535,
+        "quote_end": 10535,
+        "source_sha256": "7f26c8fcb10caf9dce6ebdf4f0cf05678724450a11b975ace47c4656e2b17067",
+        "transcription_match": true
+      },
+      "signals": {
+        "H1": [],
+        "H2": []
+      },
+      "anchors": [],
+      "terms": [],
+      "found_by": [
+        "question"
+      ]
+    },
+    {
+      "method": "probe",
+      "passage": {
+        "source_id": "rigveda_griffith_rayudu",
+        "work": "Rigveda",
+        "collection": "Shruti / Veda",
+        "translator": "Ralph T. H. Griffith",
+        "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+        "language": "en",
+        "source_url": "https://github.com/SanonRa/rigveda-text",
+        "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+        "quality": "digital_transcription",
+        "source_file": "sources/rigveda_griffith_rayudu.txt",
+        "id": "rigveda_griffith_rayudu:11349-11349",
+        "reference": "10.2.7",
+        "reference_granularity": "verse",
+        "content_type": "translation",
+        "line_start": 11349,
+        "line_end": 11349,
+        "text": "7. Thou whom the Heaven and Earth, thou whom the Waters, and Tvastar, maker of fair things, created, Well knowing, all along the Fathers' pathway, shine with resplendent light, enkindled, Agni.",
+        "word_count": 31,
+        "chunk_index": 1,
+        "text_sha256": "14464d236af0d40ba6fbf1ca0d9314560fbec5d841c091fc2586005d029e6f43",
+        "verse": "7",
+        "quality_flags": [],
+        "partition": "chunks_text.jsonl"
+      },
+      "context": [
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:11343-11343",
+          "reference": "10.2.1",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 11343,
+          "line_end": 11343,
+          "text": "1. GLADDEN the yearning Gods, O thou Most Youthful: bring them, O Lord of Seasons, knowing seasons, With all the Priests Celestial, O Agni. Best worshipper art thou of all Invokers.",
+          "word_count": 31,
+          "chunk_index": 1,
+          "text_sha256": "2bcb75b8dabb205754962f854a8add9cf762f1d55d1309f855702387e1175fa0",
+          "verse": "1",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:11344-11344",
+          "reference": "10.2.2",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 11344,
+          "line_end": 11344,
+          "text": "2. Thine is the Herald's, thine the Cleanser's office, thinker art thou, wealth-giver, true to Order. Let us with Svaha offer up oblations, and Agni, worthy God, pay the Gods worship.",
+          "word_count": 31,
+          "chunk_index": 1,
+          "text_sha256": "0971cb7c55fa003074fa37e99c760d3ffc3b3516472bd3d3e6818e5dcda2206a",
+          "verse": "2",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:11345-11345",
+          "reference": "10.2.3",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 11345,
+          "line_end": 11345,
+          "text": "3. To the Gods' pathway have we travelled, ready to execute what work we may accomplish. Let Agni, for he knows, complete the worship. He is the Priest: let him fix rites and seasons.",
+          "word_count": 34,
+          "chunk_index": 1,
+          "text_sha256": "be2258147603b4d794a2c2c6147d56f6d77a2f6b61a54678b74763300392868e",
+          "verse": "3",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:11346-11346",
+          "reference": "10.2.4",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 11346,
+          "line_end": 11346,
+          "text": "4. When we most ignorant neglect the statutes of you, O Deities with whom is knowledge, Wise Agni shall correct our faults and failings, skilled to assign each God his fitting season.",
+          "word_count": 32,
+          "chunk_index": 1,
+          "text_sha256": "16395238d0756a6d35c2d33dd7363fbb99a84a8b33935b3b67a62eb9222b013d",
+          "verse": "4",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:11347-11347",
+          "reference": "10.2.5",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 11347,
+          "line_end": 11347,
+          "text": "5. When, weak in mind, of feeble understanding, mortals bethink them not of sacrificing, Then shall the prudent and discerning Agni worship the Gods, best worshipper, in season.",
+          "word_count": 28,
+          "chunk_index": 1,
+          "text_sha256": "874521236cc51c938a33e839fca6fd4d4e3301869419547a9349a26d0e72f377",
+          "verse": "5",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        },
+        {
+          "source_id": "rigveda_griffith_rayudu",
+          "work": "Rigveda",
+          "collection": "Shruti / Veda",
+          "translator": "Ralph T. H. Griffith",
+          "edition": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "language": "en",
+          "source_url": "https://github.com/SanonRa/rigveda-text",
+          "license": "Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
+          "quality": "digital_transcription",
+          "source_file": "sources/rigveda_griffith_rayudu.txt",
+          "id": "rigveda_griffith_rayudu:11348-11348",
+          "reference": "10.2.6",
+          "reference_granularity": "verse",
+          "content_type": "translation",
+          "line_start": 11348,
+          "line_end": 11348,
+          "text": "6. Because the Father hath produced thee, Leader of all our solemn rites, their brilliant Banner: So win by worship pleasant homes abounding in heroes, and rich food to nourish all men.",
+          "word_count": 32,
+          "chunk_index": 1,
+          "text_sha256": "382655c312b6dc47ba037f8a3b4003b1cfb0e322f4df7c8e92947409aea178ea",
+          "verse": "6",
+          "quality_flags": [],
+          "partition": "chunks_text.jsonl"
+        }
+      ],
+      "quote": "Thou whom the Heaven and Earth, thou whom the Waters, and Tvastar, maker of fair things, created, Well knowing, all along the Fathers' pathway, shine with resplendent light, enkindled, Agni.",
+      "checks": {
+        "quote_start": 11349,
+        "quote_end": 11349,
+        "source_sha256": "7f26c8fcb10caf9dce6ebdf4f0cf05678724450a11b975ace47c4656e2b17067",
+        "transcription_match": true
+      },
+      "signals": {
+        "H1": [
+          "maker of"
+        ],
+        "H2": []
+      },
+      "anchors": [
+        "created"
+      ],
+      "terms": [],
+      "found_by": [
+        "H1"
+      ]
+    }
+  ],
+  "analysis": {
+    "readings": [
+      {
+        "id": "H1",
+        "reading": "A source or maker is identified.",
+        "question": "What is said to originate or make the world?",
+        "cues": [
+          "first origin",
+          "maker of",
+          "created the world",
+          "creator of",
+          "formed it"
+        ],
+        "leads": [
+          "rigveda_griffith_rayudu:13156-13156",
+          "rigveda_griffith_rayudu:11349-11349"
+        ],
+        "reviewed": {
+          "SUPPORTS": [],
+          "CONTRADICTS": [],
+          "INTERPRETS": [],
+          "DISPUTES": []
+        }
+      },
+      {
+        "id": "H2",
+        "reading": "The account leaves the origin uncertain.",
+        "question": "Does the text question who knows the origin?",
+        "cues": [
+          "who knows",
+          "knows not",
+          "perhaps",
+          "who can here declare"
+        ],
+        "leads": [
+          "rigveda_griffith_rayudu:13156-13156",
+          "rigveda_griffith_rayudu:13155-13155"
+        ],
+        "reviewed": {
+          "SUPPORTS": [],
+          "CONTRADICTS": [],
+          "INTERPRETS": [],
+          "DISPUTES": []
+        }
+      }
+    ],
+    "graph": {
+      "nodes": [
+        {
+          "id": "reading:H1",
+          "kind": "reading",
+          "label": "A source or maker is identified."
+        },
+        {
+          "id": "reading:H2",
+          "kind": "reading",
+          "label": "The account leaves the origin uncertain."
+        },
+        {
+          "id": "passage:rigveda_griffith_rayudu:13156-13156",
+          "kind": "passage",
+          "label": "Rigveda 10.129.7"
+        },
+        {
+          "id": "work:Rigveda",
+          "kind": "work",
+          "label": "Rigveda"
+        },
+        {
+          "id": "edition:rigveda_griffith_rayudu",
+          "kind": "edition",
+          "label": "Ralph T. H. Griffith · 1896; digital corpus by Arishinapally Saketh Rayudu (2026)"
+        },
+        {
+          "id": "concept:creation",
+          "kind": "concept",
+          "label": "creation"
+        },
+        {
+          "id": "passage:rigveda_griffith_rayudu:13155-13155",
+          "kind": "passage",
+          "label": "Rigveda 10.129.6"
+        },
+        {
+          "id": "passage:rigveda_griffith_rayudu:10535-10535",
+          "kind": "passage",
+          "label": "Rigveda 9.63.13"
+        },
+        {
+          "id": "passage:rigveda_griffith_rayudu:11349-11349",
+          "kind": "passage",
+          "label": "Rigveda 10.2.7"
+        }
+      ],
+      "edges": [
+        {
+          "source": "passage:rigveda_griffith_rayudu:13156-13156",
+          "relation": "DERIVED_FROM",
+          "target": "edition:rigveda_griffith_rayudu",
+          "evidence": [
+            "rigveda_griffith_rayudu:13156-13156"
+          ],
+          "basis": "sources/rigveda_griffith_rayudu.txt",
+          "attribution": "metadata",
+          "confidence": 1.0
+        },
+        {
+          "source": "edition:rigveda_griffith_rayudu",
+          "relation": "EDITION_OF",
+          "target": "work:Rigveda",
+          "evidence": [
+            "rigveda_griffith_rayudu:13156-13156"
+          ],
+          "basis": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "attribution": "metadata",
+          "confidence": 1.0
+        },
+        {
+          "source": "passage:rigveda_griffith_rayudu:13156-13156",
+          "relation": "MENTIONS",
+          "target": "concept:creation",
+          "evidence": [
+            "rigveda_griffith_rayudu:13156-13156"
+          ],
+          "basis": "creation, origin",
+          "attribution": "literal wording",
+          "confidence": 1.0
+        },
+        {
+          "source": "passage:rigveda_griffith_rayudu:13156-13156",
+          "relation": "CUE_FOR",
+          "target": "reading:H1",
+          "evidence": [
+            "rigveda_griffith_rayudu:13156-13156"
+          ],
+          "basis": "first origin, formed it",
+          "attribution": "literal wording",
+          "confidence": 1.0
+        },
+        {
+          "source": "passage:rigveda_griffith_rayudu:13156-13156",
+          "relation": "CUE_FOR",
+          "target": "reading:H2",
+          "evidence": [
+            "rigveda_griffith_rayudu:13156-13156"
+          ],
+          "basis": "knows not, perhaps",
+          "attribution": "literal wording",
+          "confidence": 1.0
+        },
+        {
+          "source": "passage:rigveda_griffith_rayudu:13155-13155",
+          "relation": "DERIVED_FROM",
+          "target": "edition:rigveda_griffith_rayudu",
+          "evidence": [
+            "rigveda_griffith_rayudu:13155-13155"
+          ],
+          "basis": "sources/rigveda_griffith_rayudu.txt",
+          "attribution": "metadata",
+          "confidence": 1.0
+        },
+        {
+          "source": "edition:rigveda_griffith_rayudu",
+          "relation": "EDITION_OF",
+          "target": "work:Rigveda",
+          "evidence": [
+            "rigveda_griffith_rayudu:13155-13155"
+          ],
+          "basis": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "attribution": "metadata",
+          "confidence": 1.0
+        },
+        {
+          "source": "passage:rigveda_griffith_rayudu:13155-13155",
+          "relation": "MENTIONS",
+          "target": "concept:creation",
+          "evidence": [
+            "rigveda_griffith_rayudu:13155-13155"
+          ],
+          "basis": "creation",
+          "attribution": "literal wording",
+          "confidence": 1.0
+        },
+        {
+          "source": "passage:rigveda_griffith_rayudu:13155-13155",
+          "relation": "CUE_FOR",
+          "target": "reading:H2",
+          "evidence": [
+            "rigveda_griffith_rayudu:13155-13155"
+          ],
+          "basis": "who knows, who can here declare",
+          "attribution": "literal wording",
+          "confidence": 1.0
+        },
+        {
+          "source": "passage:rigveda_griffith_rayudu:10535-10535",
+          "relation": "DERIVED_FROM",
+          "target": "edition:rigveda_griffith_rayudu",
+          "evidence": [
+            "rigveda_griffith_rayudu:10535-10535"
+          ],
+          "basis": "sources/rigveda_griffith_rayudu.txt",
+          "attribution": "metadata",
+          "confidence": 1.0
+        },
+        {
+          "source": "edition:rigveda_griffith_rayudu",
+          "relation": "EDITION_OF",
+          "target": "work:Rigveda",
+          "evidence": [
+            "rigveda_griffith_rayudu:10535-10535"
+          ],
+          "basis": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "attribution": "metadata",
+          "confidence": 1.0
+        },
+        {
+          "source": "passage:rigveda_griffith_rayudu:11349-11349",
+          "relation": "DERIVED_FROM",
+          "target": "edition:rigveda_griffith_rayudu",
+          "evidence": [
+            "rigveda_griffith_rayudu:11349-11349"
+          ],
+          "basis": "sources/rigveda_griffith_rayudu.txt",
+          "attribution": "metadata",
+          "confidence": 1.0
+        },
+        {
+          "source": "edition:rigveda_griffith_rayudu",
+          "relation": "EDITION_OF",
+          "target": "work:Rigveda",
+          "evidence": [
+            "rigveda_griffith_rayudu:11349-11349"
+          ],
+          "basis": "1896; digital corpus by Arishinapally Saketh Rayudu (2026)",
+          "attribution": "metadata",
+          "confidence": 1.0
+        },
+        {
+          "source": "passage:rigveda_griffith_rayudu:11349-11349",
+          "relation": "CUE_FOR",
+          "target": "reading:H1",
+          "evidence": [
+            "rigveda_griffith_rayudu:11349-11349"
+          ],
+          "basis": "maker of",
+          "attribution": "literal wording",
+          "confidence": 1.0
+        }
+      ],
+      "legend": "Confidence applies to a metadata or wording match, or the reviewer's judgment. A shared word does not establish agreement."
+    },
+    "shared": {},
+    "issues": [
+      {
+        "reason": "Cues for both readings occur together. Check the speaker and context",
+        "ids": [
+          "rigveda_griffith_rayudu:13156-13156"
+        ]
+      },
+      {
+        "reason": "No shared mapped concept across works in this selection",
+        "ids": []
+      },
+      {
+        "reason": "No reviewed counterevidence. Absence here cannot establish agreement",
+        "ids": []
+      }
+    ],
+    "claims": [
+      {
+        "reading": "H1",
+        "id": "rigveda_griffith_rayudu:13156-13156",
+        "terms": [
+          "creation",
+          "origin",
+          "first origin",
+          "formed it"
+        ],
+        "statement": "Wording found in the same passage — creation, origin, first origin, formed it"
+      },
+      {
+        "reading": "H1",
+        "id": "rigveda_griffith_rayudu:11349-11349",
+        "terms": [
+          "created",
+          "maker of"
+        ],
+        "statement": "Wording found in the same passage — created, maker of"
+      },
+      {
+        "reading": "H2",
+        "id": "rigveda_griffith_rayudu:13156-13156",
+        "terms": [
+          "creation",
+          "origin",
+          "knows not",
+          "perhaps"
+        ],
+        "statement": "Wording found in the same passage — creation, origin, knows not, perhaps"
+      },
+      {
+        "reading": "H2",
+        "id": "rigveda_griffith_rayudu:13155-13155",
+        "terms": [
+          "creation",
+          "who knows",
+          "who can here declare"
+        ],
+        "statement": "Wording found in the same passage — creation, who knows, who can here declare"
+      }
+    ],
+    "findings": [
+      {
+        "kind": "Qualification",
+        "text": "The excerpt uses “perhaps”, “whether”. It presents alternatives.",
+        "ids": [
+          "rigveda_griffith_rayudu:13156-13156"
+        ]
+      },
+      {
+        "kind": "Qualification",
+        "text": "The excerpt contains a question.",
+        "ids": [
+          "rigveda_griffith_rayudu:13155-13155"
+        ]
+      }
+    ],
+    "conclusion": "Insufficient evidence to decide between readings.",
+    "reviews": [],
+    "checks": {
+      "verified_quotes": 4,
+      "reviewed_judgments": 0,
+      "unique_passages": 4,
+      "sources": 1
+    }
+  },
+  "review_set": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "literature": {
+    "total": 0,
+    "terms": [
+      "beginning",
+      "created",
+      "creation",
+      "express",
+      "origin",
+      "rigveda",
+      "uncertainty"
+    ],
+    "matched": 0,
+    "results": [],
+    "rule": "Each distinct term scores 2 in the title and 1 in the abstract. Ties use paper ID.",
+    "limitation": "Bibliographic leads only. Check methods, population and results separately. A vocabulary match cannot confirm an interpretation."
+  },
+  "library": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "queue": [
+    {
+      "question": "Concerning creation, does the text question who knows the origin?",
+      "targeted": {
+        "anchors": [
+          "creation",
+          "origin",
+          "created",
+          "beginning"
+        ],
+        "cues": [
+          "who knows",
+          "knows not",
+          "perhaps",
+          "who can here declare"
+        ]
+      },
+      "reason": "H2 had 2 leads. Check the less represented reading first.",
+      "work": "Rigveda"
+    },
+    {
+      "question": "Concerning creation, what is said to originate or make the world?",
+      "targeted": {
+        "anchors": [
+          "creation",
+          "origin",
+          "created",
+          "beginning"
+        ],
+        "cues": [
+          "first origin",
+          "maker of",
+          "created the world",
+          "creator of",
+          "formed it"
+        ]
+      },
+      "reason": "H1 had 2 leads. Check the less represented reading first.",
+      "work": "Rigveda"
+    },
+    {
+      "question": "How do texts describe creation and its limits?",
+      "reason": "Compare recurring wording across available works.",
+      "work": null
+    }
+  ],
+  "followups": [],
+  "additional_passages": 0,
+  "stop": "Stopped at the configured follow-up budget (0)."
+}

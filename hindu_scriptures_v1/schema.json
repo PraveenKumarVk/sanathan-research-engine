@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Scripture RAG Passage",
+  "type": "object",
+  "required": [
+    "id",
+    "source_id",
+    "work",
+    "collection",
+    "translator",
+    "edition",
+    "language",
+    "quality",
+    "source_file",
+    "source_url",
+    "license",
+    "reference",
+    "reference_granularity",
+    "content_type",
+    "text",
+    "text_sha256",
+    "line_start",
+    "line_end",
+    "chunk_index",
+    "word_count"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "work": {
+      "type": "string"
+    },
+    "collection": {
+      "type": "string"
+    },
+    "translator": {
+      "type": "string"
+    },
+    "edition": {
+      "type": "string"
+    },
+    "language": {
+      "type": "string"
+    },
+    "quality": {
+      "type": "string"
+    },
+    "source_file": {
+      "type": "string"
+    },
+    "source_url": {
+      "type": "string"
+    },
+    "license": {
+      "type": "string"
+    },
+    "reference": {
+      "type": "string"
+    },
+    "reference_granularity": {
+      "type": "string"
+    },
+    "content_type": {
+      "type": "string"
+    },
+    "text": {
+      "type": "string"
+    },
+    "text_sha256": {
+      "type": "string"
+    },
+    "line_start": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "line_end": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "chunk_index": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "word_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "verse": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

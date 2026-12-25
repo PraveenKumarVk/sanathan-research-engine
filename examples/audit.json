@@ -1,0 +1,168 @@
+{
+  "limit_per_search": 10,
+  "questions_sha256": "1a1cc3044c9db3443e5272c23e58257d3d16930c62ab09f035f77a6f9ec50181",
+  "index": {
+    "input_sha256": {
+      "chunks_ocr.jsonl": "6193706c3dcdef2b1a4fd0051ce3bdceb5320045f0d4b0c75c4847a1259b0504",
+      "chunks_text.jsonl": "72a05cd02bf0fa42b012b8a3a3c7271255152b325e2e7cfd9f3ce29addb150fb",
+      "manifest.json": "8bee798d266860bc58de0823646611534aa1beb996c7f1b5de255235f73fffb2",
+      "schema.json": "9837ce9ade358217e33c83091a9815e8af21be9419bf3e16c99a107ee035d443"
+    },
+    "partitions": {
+      "chunks_ocr.jsonl": 12547,
+      "chunks_text.jsonl": 28138
+    },
+    "passages": 40685,
+    "quality_flags": {
+      "mixed_or_secondary_content": 18636,
+      "ocr_needs_scan_verification": 12547,
+      "source_line_reference": 12080
+    },
+    "repeated_verse_or_sutra_references": 14,
+    "sqlite_version": "3.43.1",
+    "tokenizer": "porter unicode61"
+  },
+  "engine": {
+    "__init__.py": "8f5053a737efa9d7189999aaa0ea566b6fc6930680f5a1434ecc0e0e38a02fd8",
+    "__main__.py": "bd8009f5de4f38b7c51263ce1c7f5ec206f386560140547561b7ae6c247adec4",
+    "analysis.py": "b9676b2d424e17ec8a38a9cd5e0632cc4c843df991e1370014107854eb87f663",
+    "audit.py": "37af9ef6eb110774cd97bd1773394a40310a89c1f1d1b9d54abfcff9fb4da2c4",
+    "corpus.py": "599786a223147931b75544a463e0b60149132d77e3c7ea6ac1c13137f88640db",
+    "desktop.py": "6e3e5a13720dfba704a707984f5c1ddbd9e0de7bfedac22f1223995c0e089af6",
+    "graph.py": "e664fb56f28ca92afd01573b90b7a1a77b6d8c5140501cb6bc528c618efa6e88",
+    "literature.py": "bd06a5c921ec5d51d6e6014d25f1beaf94e7fb0c13b1f42be306d9a0d3538c51",
+    "notebook.py": "d52e58b7e7d081ab10474c50fbe3ad7655b702ace584fdc2ff3f30dcfa17fa99",
+    "planner.py": "25237b839df7743b373a5816a6a6f2077e47330b5fb6874575227af1cae0c1ef",
+    "report.py": "f69af55dab51593d382f0dac3a46c36212a608c96f48530754ea0b6059a07429",
+    "research.py": "91bfb1c2e20b86b7e4352e1304df8c25973857b24d15008a97971b55eec8dab1",
+    "retrieval.py": "5b83644ec5d33eaefb205e5b92eb99aee40fa5b04c5f9d6e93d168d0bbf37c24",
+    "rules.py": "6cd39c66d1fdefcca20d282f487da45c8e152ee561bd5baabca2deead030a757",
+    "verify.py": "50085f7c0e30ccb6ba681f0f786b59b669d04c9d4a171ff19e46c94c8c050126",
+    "viewer.py": "5605df2025c4a6adc0b1cf356ed8314b33be290825ed5342a8cb0377190f24e5",
+    "workflow.py": "ed1a27428d3161f9cb71e4fbe94c35c9ad7e22cb97f8407e2045ded7b2160933"
+  },
+  "totals": {
+    "passages": 136,
+    "duplicate_ids": 0,
+    "transcription_matches": 136,
+    "ocr_passages": 65,
+    "wording_claims": 28,
+    "wording_matches": 28
+  },
+  "alternative_targets": 4,
+  "alternative_hits": 4,
+  "scope": "Counts are per question, across the main search and reading probes. Alternative cues are provisional examples. Interpretation accuracy and contradiction recall require independent review.",
+  "rows": [
+    {
+      "question": "Does the Rigveda express uncertainty about whether creation was understood by its highest overseer?",
+      "topic": "creation",
+      "passages": 11,
+      "duplicate_ids": 0,
+      "transcription_matches": 11,
+      "ocr_passages": 0,
+      "wording_claims": 4,
+      "wording_matches": 4,
+      "alternative_ids": [
+        "rigveda_griffith_rayudu:13156-13156",
+        "rigveda_griffith_rayudu:13155-13155"
+      ],
+      "missing_alternatives": [],
+      "outcome": "Insufficient evidence to decide between readings."
+    },
+    {
+      "question": "How does the Purusha hymn describe the origin of the world and cosmic person?",
+      "topic": "purusha",
+      "passages": 22,
+      "duplicate_ids": 0,
+      "transcription_matches": 22,
+      "ocr_passages": 10,
+      "wording_claims": 4,
+      "wording_matches": 4,
+      "alternative_ids": [],
+      "missing_alternatives": [],
+      "outcome": "Insufficient evidence to decide between readings."
+    },
+    {
+      "question": "What does the Bhagavad Gita say about cosmic days, nights and recurring creation and dissolution?",
+      "topic": "cycles",
+      "passages": 10,
+      "duplicate_ids": 0,
+      "transcription_matches": 10,
+      "ocr_passages": 0,
+      "wording_claims": 2,
+      "wording_matches": 2,
+      "alternative_ids": [],
+      "missing_alternatives": [],
+      "outcome": "Insufficient evidence to decide between readings."
+    },
+    {
+      "question": "Does Patanjali's Yoga Sutra discuss transformation through nature? How does Johnston translate it?",
+      "topic": "transformation",
+      "passages": 10,
+      "duplicate_ids": 0,
+      "transcription_matches": 10,
+      "ocr_passages": 0,
+      "wording_claims": 4,
+      "wording_matches": 4,
+      "alternative_ids": [
+        "yoga_sutras_johnston:2717-2747"
+      ],
+      "missing_alternatives": [],
+      "outcome": "Insufficient evidence to decide between readings."
+    },
+    {
+      "question": "What sequence of emergence from Brahman, space, natural elements, food and people appears in the Taittiriya Upanishad?",
+      "topic": "general",
+      "passages": 19,
+      "duplicate_ids": 0,
+      "transcription_matches": 19,
+      "ocr_passages": 17,
+      "wording_claims": 2,
+      "wording_matches": 2,
+      "alternative_ids": [],
+      "missing_alternatives": [],
+      "outcome": "Insufficient evidence to decide between readings."
+    },
+    {
+      "question": "What are the four aspects of consciousness described in the Mandukya Upanishad?",
+      "topic": "consciousness",
+      "passages": 22,
+      "duplicate_ids": 0,
+      "transcription_matches": 22,
+      "ocr_passages": 11,
+      "wording_claims": 4,
+      "wording_matches": 4,
+      "alternative_ids": [],
+      "missing_alternatives": [],
+      "outcome": "Insufficient evidence to decide between readings."
+    },
+    {
+      "question": "How does the Chandogya Upanishad describe the relationship between Being and the manifold world?",
+      "topic": "being",
+      "passages": 22,
+      "duplicate_ids": 0,
+      "transcription_matches": 22,
+      "ocr_passages": 21,
+      "wording_claims": 4,
+      "wording_matches": 4,
+      "alternative_ids": [
+        "ia_hume:14523-14574"
+      ],
+      "missing_alternatives": [],
+      "outcome": "Insufficient evidence to decide between readings."
+    },
+    {
+      "question": "What is the textual evidence that humans are a final evolutionary stage?",
+      "topic": "evolution",
+      "passages": 20,
+      "duplicate_ids": 0,
+      "transcription_matches": 20,
+      "ocr_passages": 6,
+      "wording_claims": 4,
+      "wording_matches": 4,
+      "alternative_ids": [],
+      "missing_alternatives": [],
+      "outcome": "A scriptural passage cannot establish a biological endpoint for humanity."
+    }
+  ]
+}

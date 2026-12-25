@@ -1,0 +1,35 @@
+{
+  "sources": 39,
+  "works": {
+    "Bhagavad Gita": 73,
+    "Yoga Sutras": 203,
+    "Upanishads": 522,
+    "Mahabharata": 9596,
+    "Valmiki Ramayana": 1318,
+    "Vishnu Purana": 554,
+    "Brahma Sutras": 2400,
+    "Yoga Vasistha": 4158,
+    "Rigveda": 10508,
+    "Atharvaveda": 981,
+    "Samaveda": 330,
+    "Yajurveda (Shukla, Vajasaneyi)": 456,
+    "Yajurveda (Krishna, Taittiriya)": 1625,
+    "Samkhya Karika": 161,
+    "Garuda Purana": 898,
+    "Markandeya Purana": 931,
+    "Devi Bhagavata Purana": 2614,
+    "Bhagavata Purana": 1380,
+    "Satapatha Brahmana": 2963,
+    "Manusmriti": 952
+  },
+  "records": 42623,
+  "clean_records": 28138,
+  "ocr_records": 12547,
+  "noncommercial_records": 1938,
+  "word_count_including_overlap": 10537280,
+  "rigveda": {
+    "verified_mandalas": 10,
+    "verified_hymn_headers": 1028,
+    "parsed_verse_lines": 10508
+  }
+}

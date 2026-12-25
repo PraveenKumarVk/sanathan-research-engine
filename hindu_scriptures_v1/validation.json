@@ -1,0 +1,38 @@
+{
+  "checks": {
+    "jsonl_parse": "passed",
+    "globally_unique_ids": "passed",
+    "exact_source_line_slice_and_sha256": "passed",
+    "source_sha256": "passed"
+  },
+  "records_by_file": {
+    "chunks_text.jsonl": 28138,
+    "chunks_ocr.jsonl": 12547,
+    "chunks_noncommercial.jsonl": 1938
+  },
+  "unique_ids": 42623,
+  "rigveda_duplicate_printed_reference_counts": {
+    "1.91.16": 2,
+    "4.27.1": 2,
+    "4.27.2": 2,
+    "4.27.3": 2,
+    "4.27.4": 2,
+    "4.27.5": 2,
+    "5.44.11": 2,
+    "8.82.2": 2
+  },
+  "rigveda_10_129_verse_references": [
+    "10.129.1",
+    "10.129.2",
+    "10.129.3",
+    "10.129.4",
+    "10.129.5",
+    "10.129.6",
+    "10.129.7"
+  ],
+  "rigveda_header_count": 1028,
+  "rigveda_verse_numbering_limit": "10508 numbered verse lines parsed vs 10511 reported in upstream documentation; 8 duplicate printed verse reference values. IDs remain distinct. No silent renumbering.",
+  "yoga_sutra_unique_references": 195,
+  "errors": [],
+  "scope": "Structural checks only; no exhaustive comparison to Sanskrit or printed editions; no retrieval-quality benchmark."
+}
