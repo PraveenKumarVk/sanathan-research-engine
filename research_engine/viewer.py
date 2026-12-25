@@ -111,7 +111,7 @@ def section(run, prefix):
                 parts.append(f'<p><strong>{e(prop["subject"])} {e(prop["relation"])} '
                              f'{e(prop["object"])}</strong></p>')
             parts.append(f'<p>{e(prop["reason"])}</p>'
-                         f'<p>Rule <code>{e(prop["rule_id"])}</code> · Polarity {e(prop["polarity"])} '
+                         f'<p>Rule <code>{e(prop["rule_id"])}</code> v{e(str(prop["rule_version"]))} · Polarity {e(prop["polarity"])} '
                          f'· Modality {e(prop["modality"])} · Review status {e(prop["review_status"])}</p>'
                          f'<blockquote>{e(prop["quote"])}</blockquote>'
                          f'<p>Passage character offsets [{e(str(prop["start"]))},{e(str(prop["end"]))})<br>'
