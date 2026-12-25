@@ -172,7 +172,7 @@ class AcceptTests(unittest.TestCase):
             "prefix": run("1. Hear. The sacrifice was later than the hymn.")[1][0],
             "quote": run("1. The sacrifice was later than the chant.")[1][0],
             "subject": run("1. The rite was later than the hymn.")[1][0],
-            "source": run("1. The sacrifice was later than the hymn.", source_id="other_source")[1][0],
+            "edition": run("1. The sacrifice was later than the hymn.", edition="Another edition")[1][0],
         }
         for name, rec in variants.items():
             with self.subTest(name=name):
