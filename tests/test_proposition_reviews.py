@@ -66,12 +66,18 @@ class ApplyReviewTests(unittest.TestCase):
         props = [record(1)]
         stray = [entry(props[0], question="A different question?"),
                  entry(props[0], question="A different question?", quote="not the quote", decision="maybe"),
-                 dict(entry(props[0]), kind="hypothesis"),
-                 {k: v for k, v in entry(props[0]).items() if k != "kind"}]
+                 ]
         self.assertEqual(apply_reviews(stray, QUESTION, props), props)
 
-    def test_exact_matching_only(self):
+    def test_kind_must_be_proposition(self):
         props = [record(1)]
+        for bad in (dict(entry(props[0]), kind="hypothesis"),
+                    {k: v for k, v in entry(props[0]).items() if k != "kind"}, "not a dict"):
+            with self.assertRaises(ValueError):
+                apply_reviews([bad], QUESTION, props)
+
+    def test_exact_matching_only(self):
+        props = [record(1, id="ab" * 8)]
         for key, value in (("quote", props[0]["quote"] + " "), ("quote", props[0]["quote"].lower()),
                            ("quote", props[0]["quote"][:-1]), ("quote", "fake"),
                            ("proposition_id", props[0]["id"].upper()), ("proposition_id", "ff" * 8),
