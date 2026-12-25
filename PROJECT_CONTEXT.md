@@ -6,11 +6,11 @@ Last checked on 25 December 2026. See the [README](README.md) for commands and i
 
 The project is a deterministic, on-device research notebook for English translations of Hindu scriptures. Given a question, it retrieves passages, tests alternative readings against textual cues, checks quotations and produces a report whose decisions can be inspected and replayed.
 
-🟢 **Working today** — The research workflow covers ingestion through bounded follow-ups. The temporal proposition pilot is complete for selected passages from Griffith's Rigveda. The creation and consciousness reports show the workflow before the pilot. [Creation study](examples/creation.html) · [Consciousness study](examples/consciousness.html)
+🟢 **Working today** — The research workflow covers ingestion through bounded follow-ups. The temporal proposition pilot covers selected passages from Griffith's Rigveda. The offline explorer persists temporal claims and review history, derives scoped proof chains, and shows potential conflicts, cross-work recurrence and attributed paper comparisons. The creation and consciousness reports show the workflow before the pilot. [Creation study](examples/creation.html) · [Consciousness study](examples/consciousness.html)
 
-🟡 **Next priority** — Define stable entity and concept IDs and persist reviewed propositions with provenance across studies. Gather held-out judgments before extending the extraction rules.
+🟡 **Next priority** — Gather held-out judgments before extending the extraction rules. Expand the vocabulary and entity definitions as claims are reviewed across editions and schools.
 
-🔴 **Still planned** — A corpus-wide knowledge base, school-specific ontology, formal reasoning with proofs, pattern discovery, scientific comparison, longer-running research and an interactive graph explorer. The original eight phases describe the foundation. These capabilities remain separate engineering goals.
+🔴 **Still planned** — A corpus-wide knowledge base, a school-specific ontology, reasoning beyond scoped temporal order, broader discovery and scientific evaluation, longer-running research, and interactive graph and review tools.
 
 ## Decisions to preserve
 
@@ -30,6 +30,7 @@ The project is a deterministic, on-device research notebook for English translat
 | Research and analysis | [research.py](research_engine/research.py) coordinates the main search and reading probes. [analysis.py](research_engine/analysis.py) extracts excerpts, identifies shared wording and qualifications, flags overlap and preserves conflicting reviews. [verify.py](research_engine/verify.py) checks quotations, source attribution and input records. |
 | Temporal propositions | [propositions.py](research_engine/propositions.py) extracts versioned sentence-level decisions from selected passages in each run. [proposition_reviews.py](research_engine/proposition_reviews.py) attaches attributed judgments to accepted candidates. |
 | Evidence graph | [graph.py](research_engine/graph.py) links works, editions, passages, concepts and readings in each run. Reading reviews can supply school attribution and stance. Proposition nodes link back to the originating passage through `HAS_CANDIDATE` or `EXTRACTION_DECISION` edges. |
+| Persistent graph and report | [explore.py](research_engine/explore.py) runs a bounded study and ingests it into a separate SQLite graph. The report includes claim history, passages, proofs within a single source ID and known school, potential conflicts, recurrence and attributed comparisons to local papers. [Explorer commands and input fields](README.md#build-an-offline-claim-explorer) |
 | Scientific sources | [literature.py](research_engine/literature.py) accepts versioned local JSONL records and ranks title and abstract matches separately. No scientific library or expert review set is bundled. |
 | Follow-ups and memory | [workflow.py](research_engine/workflow.py) runs zero to three follow-ups, prioritizes the reading with fewer leads and excludes previously selected passage IDs. [notebook.py](research_engine/notebook.py) saves studies by content hash. Nothing runs continuously in the background. |
 | Interfaces | [CLI](research_engine/__main__.py), [terminal and Tk desktop](research_engine/desktop.py), [Mac launcher](Research.command), [search report](research_engine/report.py) and [study report](research_engine/viewer.py). The terminal and fallback were exercised. The graphical window still needs a Mac smoke test outside the sandbox. |
@@ -52,7 +53,7 @@ The [development cases](tests/anchors.jsonl) informed the rules. These figures d
 
 ## Completed temporal proposition pilot
 
-`later-than-v1` emits `LATER_THAN` candidates for clear, affirmative sentence-level comparisons in eligible digital translations from Griffith's Rigveda. A direct negation is `reject`. Questions, uncertain language, reported speech, ambiguous comparisons and ineligible material are `defer` when a cue triggers the rule. In 10.129.6 the sentence about the Gods and the world's production is `accept` and starts as `unreviewed`. In 10.129.7 “or perhaps he knows not” is `defer` with `uncertain` modality. Each record carries the translator and edition, exact quote, zero-based half-open character offsets in the passage, local source checks and a reason for the decision.
+The `later-than` rule (version 1) emits `PRECEDES` candidates for clear, affirmative sentence-level comparisons in eligible digital translations from Griffith's Rigveda. It stores “X is later than Y” as Y `PRECEDES` X. A direct negation is `reject`. Questions, uncertain language, reported speech, ambiguous comparisons and ineligible material are `defer` when a cue triggers the rule. In 10.129.6 the world's production `PRECEDES` the Gods is `accept` and starts as `unreviewed`. In 10.129.7 “or perhaps he knows not” is `defer` with `uncertain` modality. Each record carries the translator and edition, exact quote, zero-based half-open character offsets in the passage, local source checks and a reason for the decision.
 
 Main studies and follow-ups each expose `analysis.propositions` in selected passage and span order. HTML links the records to their passages, and the graph includes their rule decisions and reviews. A mixed `--reviews` snapshot accepts legacy reading rows without `kind` and proposition rows with `"kind": "proposition"` that identify the accepted candidate and its exact quote. Proposition decisions of `confirm` and `reject` affect the candidate's review status, with `disputed` for conflicting decisions. The full input snapshot is fingerprinted for replay. [CLI commands and review fields](README.md#temporal-proposition-pilot)
 
@@ -67,10 +68,10 @@ The 16 digital fixture cases yielded seven exact matches, zero false positives, 
 
 ## Remaining milestones in dependency order
 
-1. **Ontology and storage** — Introduce stable entity and concept IDs, spelling variants, definitions and school-specific meanings. Persist reviewed propositions with provenance across studies.
-2. **Reasoning** — Add typed rules, explicit premises, proof traces and counterexample searches. Apply transitivity only where the relation and source context permit it. Separate temporal order from causation.
-3. **Discovery** — Compare sequences and recurring graph structures, account for overlapping or dependent texts and generate candidate questions for review.
-4. **Scientific comparison** — Add locally sourced papers with method and evidence metadata. Distinguish analogy, testable prediction and empirical support.
+1. **Ontology and storage** — Extend stable entity and concept IDs with spelling variants, definitions and school-specific meanings.
+2. **Reasoning** — Evaluate additional typed rules and counterexample searches. Apply transitivity only where the relation and source context permit it. Keep temporal order separate from causation.
+3. **Discovery** — Extend recurrence to sequences and graph structures, account for overlapping or dependent texts and generate candidate questions for review.
+4. **Scientific comparison** — Evaluate attributed comparisons with independent reviewers and fuller coverage of methods and evidence.
 5. **Continuing research and interface** — Extend the bounded queue with saved priorities, explicit budgets, stop conditions and reopening on changed evidence. Add interactive graph exploration, review tools and step-by-step reasoning views.
 
 Throughout these stages, retain the existing regression suite, expand independent evaluation, check OCR against scans and document limits alongside measured results.
