@@ -9,13 +9,13 @@ QUESTION = "Does the Rigveda express uncertainty about creation?"
 
 def record(n=1, decision="accept", **over):
     quote = f"Fire {n} is later than the sun."
-    base = dict(version=1, id=f"{n:02d}" * 8, rule_id="later-than-v1", passage_id=f"src:{n}-{n}",
+    base = dict(version=1, id=f"{n:02d}" * 8, rule_id="later-than", rule_version=1, passage_id=f"src:{n}-{n}",
                 reference=f"1.{n}.1", source_id="src", edition="Edition", attribution="A Translator",
                 quote=quote, start=3, end=3 + len(quote), checks=dict(quote_start=n, quote_end=n),
-                subject=f"Fire {n}" if decision == "accept" else None, relation="LATER_THAN",
-                object="the sun" if decision == "accept" else None,
+                subject="the sun" if decision == "accept" else None, relation="PRECEDES",
+                object=f"Fire {n}" if decision == "accept" else None,
                 polarity="positive" if decision == "accept" else "negative",
-                modality="declarative", decision=decision, reason="Matched the pattern.",
+                modality="asserted", decision=decision, reason="Matched the pattern.",
                 review_status="unreviewed", reviews=[])
     base.update(over)
     return base

@@ -41,11 +41,11 @@ def evidence(pid, ref, text, quote):
 
 def proposition(n, pid, decision="accept", status="unreviewed", reviews=(), **over):
     quote = f"Fire {n} is later than the sun."
-    base = dict(version=1, id=f"{n:02d}" * 16, rule_id="later-than-v1", passage_id=pid, reference="1.1.1",
+    base = dict(version=1, id=f"{n:02d}" * 16, rule_id="later-than", rule_version=1, passage_id=pid, reference="1.1.1",
                 source_id="src", edition="Edition", attribution="A Translator", quote=quote, start=0,
-                end=len(quote), checks=dict(quote_start=1, quote_end=1), subject=f"Fire {n}" if decision == "accept" else None,
-                relation="LATER_THAN", object="the sun" if decision == "accept" else None,
-                polarity="positive" if decision == "accept" else "unknown", modality="declarative",
+                end=len(quote), checks=dict(quote_start=1, quote_end=1), subject="the sun" if decision == "accept" else None,
+                relation="PRECEDES", object=f"Fire {n}" if decision == "accept" else None,
+                polarity="positive" if decision == "accept" else "unknown", modality="asserted",
                 decision=decision, reason=f"Reason {n} for the decision.", review_status=status,
                 reviews=[dict(r) for r in reviews])
     base.update(over)
@@ -110,7 +110,8 @@ class PropositionSectionTests(unittest.TestCase):
     def test_values_are_shown(self):
         html = block(render([proposition(1, PID), proposition(2, PID, "reject", polarity="negative"),
                              proposition(3, PID2, "defer", modality="uncertain")]))
-        for expected in ("Fire 1", "the sun", "Fire 1 is later than the sun.", "later-than-v1",
+        for expected in ("Fire 1", "the sun", "Fire 1 is later than the sun.", "the sun PRECEDES Fire 1",
+                         "Rule <code>later-than</code> v1",
                          "Reason 1 for the decision.", "Reason 2 for the decision.", "Reason 3 for the decision.",
                          "accept", "reject", "defer", "uncertain", "unreviewed"):
             self.assertIn(expected, html)
@@ -151,7 +152,7 @@ class PropositionSectionTests(unittest.TestCase):
     def test_qualifications_and_decisions_are_visible(self):
         html = block(render([proposition(3, PID2, "defer", modality="uncertain", polarity="unknown",
                                          reason="Marked by perhaps, so left for review."),
-                             proposition(2, PID, "reject", polarity="negative", modality="declarative",
+                             proposition(2, PID, "reject", polarity="negative", modality="asserted",
                                          reason="Negated by not.")]))
         self.assertIn("Marked by perhaps, so left for review.", html)
         self.assertIn("Negated by not.", html)
@@ -172,7 +173,7 @@ class PropositionSectionTests(unittest.TestCase):
         html = render([])
         self.assertIn(f'href="#{PREFIX}-propositions"', html)
         self.assertIn("Temporal propositions", html)
-        self.assertNotIn("later-than-v1", html)
+        self.assertNotIn("later-than</code> v1", html)
         page = parse(html)
         for link in page.links:
             self.assertIn(link[1:], page.ids)
