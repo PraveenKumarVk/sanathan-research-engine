@@ -4,6 +4,8 @@
 
 The research notebook runs on this device using Python 3.10+ and SQLite FTS5. No API keys, model calls, downloads or network services are involved. Scripture search opens the index read-only. Research reports contain quotations and links to the work that produced them.
 
+The linked reports are historical snapshots from before the temporal proposition pilot. Run a fresh study to see the pilot in JSON and HTML.
+
 ## Start the notebook
 
 On a Mac, double-click [Research.command](Research.command). It builds the digital-only database on first launch. The graphical interface requires Tk. If it cannot start, the launcher opens the terminal notebook. Both save reports and JSON in `notebook/`. This directory is ignored by Git.
@@ -58,6 +60,36 @@ Literature uses a separate keyword ranking and never affects scripture scores. E
 
 A changed reading, missing citation or mismatched quotation stops the review import for that question. The named reviewer is responsible for meaning and attribution. The software cannot authenticate the reviewer. No expert judgments are bundled.
 
+### Temporal proposition pilot
+
+The deterministic `later-than-v1` rule examines unique selected passages from Griffith's Rigveda in evidence order and sentences in passage order. Surrounding passages enter extraction only when selected as evidence in their own right. The rule accepts a direct affirmative comparison of the form “X is/are/was/were later than Y” with two clear noun phrases in an eligible digital translation. It rejects a clear negation and defers questions, hedges, reported speech, conditionals, unclear argument boundaries and ineligible material such as flagged duplicates, mixed commentary or unverified OCR. The specific uncertainty phrase “or perhaps he knows not” also generates a deferral.
+
+```sh
+question="Does the Rigveda express uncertainty about creation?"
+python3 -m research_engine research corpus.db "$question" --work Rigveda --reference 10.129.6 --limit 3 --follow 1 > temporal-study.json
+python3 -m research_engine research corpus.db "$question" --work Rigveda --reference 10.129.6 --limit 3 --follow 1 --html > temporal-study.html
+python3 -m research_engine replay corpus.db temporal-study.json
+uv run --with pytest python3 -m pytest -q tests/test_proposition_study.py
+```
+
+In 10.129.6 the rule accepts “The Gods are later than this world's production.” The surrounding questions remain in the evidence passage. The uncertainty in 10.129.7 appears as a `defer` decision with `uncertain` modality. Each main study and follow-up has its own `analysis.propositions` list, which can be empty. The offline HTML shows the same records under **Temporal propositions** with links to the selected passage. Each record also has a node in the evidence graph.
+
+Each versioned record has a stable ID, a rule decision and reason, polarity, modality, edition, translator, exact quote and source checks. `start` and `end` are zero-based, half-open Python character offsets in the selected passage's `text`, so `text[start:end]` recovers the quote. The source checks separately record one-based source line numbers and verify the local transcription. Only `accept` supplies a subject and object for `LATER_THAN`. Its initial `unreviewed` status marks a candidate drawn from the wording. Graph confidence applies to the rule match alone.
+
+### Proposition reviews
+
+The same `--reviews` JSONL file can contain both formats. Legacy reading reviews omit `kind`. Proposition reviews use `"kind": "proposition"` and the fields below. Every value in a proposition review is a nonblank string.
+
+| Proposition review field | Requirement |
+|---|---|
+| `kind` | `proposition` |
+| `question` | Exact question of the main study or follow-up being reviewed |
+| `proposition_id`, `passage_id`, `quote` | Copy the `id`, `passage_id` and exact `quote` from the `accept` record in that run's JSON |
+| `decision` | `confirm` or `reject` |
+| `reviewer`, `version`, `note` | Named reviewer, review version and rationale |
+
+Reviews set the candidate's `review_status` to `confirmed`, `rejected` or `disputed` when both decisions occur. The original rule decision and the attributed review history remain visible. Proposition notes attach to the candidate. Reading stance, rankings and conclusions use the existing reading workflow. Use the same full `--reviews reviews.jsonl` file when replaying a study that used it.
+
 ## Inspect a standalone search
 
 To see a new search, run the following commands and open `search.html` in a browser. The file works offline. Each stage shows its query, ordering, top candidates and decisions. Follow a result number to inspect the original passage, context, source lines, translator, license and quality flags.
@@ -95,6 +127,8 @@ python3 -m research_engine search corpus.db "this creation" --work Rigveda --ref
 
 Use the same engine code, corpus files, options, Python and SQLite versions for reproducible output. A build verifies each included source checksum and passage line range, then records SHA-256 hashes of the manifest, schema and indexed partitions. Rebuild older indexes to add these fingerprints. Replay reruns the saved request, compares the entire parsed trace including versions and evidence, and exits with status 1 on differences. It identifies changed sections. A match establishes repeatability of that run, not scholarly accuracy.
 
+Pre-pilot studies remain readable as saved snapshots. Replaying them with the pilot code reports differences in `engine` and `analysis` because the engine fingerprints changed and the analysis now contains proposition records, even for an empty list. Studies with follow-ups also report `followups`. Use the original code and input snapshots for exact historical replay.
+
 ```sh
 python3 -m unittest -v
 python3 -m research_engine evaluate corpus.db
@@ -106,7 +140,7 @@ OCR is opt-in discovery material. Verify quotations against scans. The separatel
 
 The starter evaluation reports ranked IDs and the first hit matching the expected work and reference prefix. The default BM25 search hits 2 of 7 questions on digital transcriptions and 5 of 7 with OCR enabled. Three questions target OCR-only texts. The negative control requires claim review and is excluded. Measuring Recall@10 requires reviewed passage-level judgments.
 
-## Evaluation results
+## Historical retrieval and audit baseline
 
 ```sh
 python3 -m research_engine evaluate corpus-ocr.db --strategy guided --questions tests/anchors.jsonl
@@ -121,3 +155,19 @@ python3 -m research_engine audit corpus-ocr.db
 | Wording checks and alternative leads | 28/28 wording checks and 4/4 selected alternative leads |
 
 See the [retrieval results](examples/guided-evaluation.json) and [research audit](examples/audit.json). These small [development cases](tests/anchors.jsonl) informed the rules. They cannot establish general Recall@10, actual contradiction recall or faithfulness to a printed edition. The audit counts each question separately and includes the two reading probes. It checks literal wording and transcription integrity. The remaining research targets require independent reviewers, held-out questions and broader source coverage.
+
+## Temporal extraction evaluation
+
+```sh
+python3 -m tests.proposition_metrics
+```
+
+| `LATER_THAN` source type | Cases | True positives | False positives | False negatives | Precision | Recall | Abstentions |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Digital translation | 16 | 7 | 0 | 1 | 100% | 87.5% | 7 |
+| Mixed or secondary content | 2 | 0 | 0 | 0 | Undefined | Undefined | 2 |
+| Unverified OCR | 2 | 0 | 0 | 0 | Undefined | Undefined | 2 |
+
+The diagnostic matches accepted subject, object and both offsets exactly. An abstention is a case with at least one `defer` and zero `accept` decisions. The digital miss was a comparison whose subject contains a comma-delimited modifier. The mixed and OCR groups have zero accepted predictions and zero labeled positives, so both ratios are undefined. The 20 local synthetic cases use a stand-in verifier that checks only quote presence. These measurements describe the fixture and leave generalization, interpretation and edition or scan accuracy open. [Temporal fixture](tests/temporal_eval.jsonl)
+
+The next milestone is stable entity and concept identifiers and storage for reviewed propositions with their provenance across studies. Broader rule coverage requires held-out judgments and source checks. [Project context](PROJECT_CONTEXT.md)

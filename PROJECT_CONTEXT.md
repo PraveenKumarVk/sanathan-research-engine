@@ -6,9 +6,9 @@ Last checked on 25 December 2026. See the [README](README.md) for commands and i
 
 The project is a deterministic, on-device research notebook for English translations of Hindu scriptures. Given a question, it retrieves passages, tests alternative readings against textual cues, checks quotations and produces a report whose decisions can be inspected and replayed.
 
-🟢 **Working today** — A first implementation covers all eight phases of the original plan, from ingestion to bounded follow-up research. Open the [creation study](examples/creation.html) or the [consciousness study](examples/consciousness.html) to see the workflow.
+🟢 **Working today** — The research workflow covers ingestion through bounded follow-ups. The temporal proposition pilot is complete for selected passages from Griffith's Rigveda. The creation and consciousness reports show the workflow before the pilot. [Creation study](examples/creation.html) · [Consciousness study](examples/consciousness.html)
 
-🟡 **Next priority** — Extract structured propositions from a small set of passages. The current graph records mentions, search cues and attributed reviews. It cannot yet represent and reason over a source's account of events, causes or definitions.
+🟡 **Next priority** — Define stable entity and concept IDs and persist reviewed propositions with provenance across studies. Gather held-out judgments before extending the extraction rules.
 
 🔴 **Still planned** — A corpus-wide knowledge base, school-specific ontology, formal reasoning with proofs, pattern discovery, scientific comparison, longer-running research and an interactive graph explorer. The original eight phases describe the foundation. These capabilities remain separate engineering goals.
 
@@ -28,16 +28,17 @@ The project is a deterministic, on-device research notebook for English translat
 | Index and search | [corpus.py](research_engine/corpus.py) validates the manifest, checksums and source ranges. [retrieval.py](research_engine/retrieval.py) runs read-only SQLite FTS5 queries with exact references, phrases, BM25, guided expansion, stable merging and context. Standalone search defaults to BM25. Research uses guided search. |
 | Vocabulary and planning | [rules.py](research_engine/rules.py) contains 20 provisional concept groups. [planner.py](research_engine/planner.py) has nine topic templates and a generic fallback. Each study has two candidate readings and an insufficient-evidence option. |
 | Research and analysis | [research.py](research_engine/research.py) coordinates the main search and reading probes. [analysis.py](research_engine/analysis.py) extracts excerpts, identifies shared wording and qualifications, flags overlap and preserves conflicting reviews. [verify.py](research_engine/verify.py) checks quotations, source attribution and input records. |
-| Evidence graph | [graph.py](research_engine/graph.py) builds a graph per study. It links works, editions, passages, concepts and readings. Reviews can supply school attribution and stance. Automatic edges record metadata or literal wording. |
+| Temporal propositions | [propositions.py](research_engine/propositions.py) extracts versioned sentence-level decisions from selected passages in each run. [proposition_reviews.py](research_engine/proposition_reviews.py) attaches attributed judgments to accepted candidates. |
+| Evidence graph | [graph.py](research_engine/graph.py) links works, editions, passages, concepts and readings in each run. Reading reviews can supply school attribution and stance. Proposition nodes link back to the originating passage through `HAS_CANDIDATE` or `EXTRACTION_DECISION` edges. |
 | Scientific sources | [literature.py](research_engine/literature.py) accepts versioned local JSONL records and ranks title and abstract matches separately. No scientific library or expert review set is bundled. |
 | Follow-ups and memory | [workflow.py](research_engine/workflow.py) runs zero to three follow-ups, prioritizes the reading with fewer leads and excludes previously selected passage IDs. [notebook.py](research_engine/notebook.py) saves studies by content hash. Nothing runs continuously in the background. |
 | Interfaces | [CLI](research_engine/__main__.py), [terminal and Tk desktop](research_engine/desktop.py), [Mac launcher](Research.command), [search report](research_engine/report.py) and [study report](research_engine/viewer.py). The terminal and fallback were exercised. The graphical window still needs a Mac smoke test outside the sandbox. |
 
-The runtime uses Python 3.10+ and SQLite FTS5. Local databases and the `notebook/` directory are generated and Git-ignored. The [examples](examples/) directory holds reproducible sample outputs. Full study replay compares hashes of every Python module in `research_engine/`, runtime versions, corpus fingerprints and optional inputs. An engine edit can therefore change replay even when rankings stay the same.
+The runtime uses Python 3.10+ and SQLite FTS5. Local databases and the `notebook/` directory are generated and Git-ignored. Full study replay compares the whole result, including the hashes of every Python module in `research_engine/`, runtime versions, corpus fingerprints and optional inputs. The pre-pilot creation snapshot differs in `analysis` and `engine` on replay with the pilot code. The consciousness snapshot also differs in `followups` because each child has its own analysis and engine fingerprints. Exact historical replay requires the original code, runtime and inputs. [Historical examples](examples/)
 
-## Verified baseline
+## Historical retrieval and audit baseline
 
-Checked with Python 3.12.1 and SQLite 3.43.1. All 17 [tests](tests/) passed. The Rigveda search trace and both example studies replayed exactly.
+Before the pilot, the 17 tests at the time passed with Python 3.12.1 and SQLite 3.43.1. The Rigveda search trace and both example studies replayed exactly with that snapshot.
 
 | Development check | Digital only | Digital + OCR |
 |---|---:|---:|
@@ -49,19 +50,22 @@ The [guided evaluation](examples/guided-evaluation.json) missed Rigveda 10.90.14
 
 The [development cases](tests/anchors.jsonl) informed the rules. These figures do not establish general Recall@10, scientific validity, claim faithfulness or contradiction recall. Independent held-out judgments and scan verification remain open.
 
-## What to implement next
+## Completed temporal proposition pilot
 
-### First milestone — a small, auditable proposition extractor
+`later-than-v1` emits `LATER_THAN` candidates for clear, affirmative sentence-level comparisons in eligible digital translations from Griffith's Rigveda. A direct negation is `reject`. Questions, uncertain language, reported speech, ambiguous comparisons and ineligible material are `defer` when a cue triggers the rule. In 10.129.6 the sentence about the Gods and the world's production is `accept` and starts as `unreviewed`. In 10.129.7 “or perhaps he knows not” is `defer` with `uncertain` modality. Each record carries the translator and edition, exact quote, zero-based half-open character offsets in the passage, local source checks and a reason for the decision.
 
-Start with a narrow relation and a few digital passages. A useful pilot is temporal order in Griffith's Rigveda. In 10.129.6, passage `rigveda_griffith_rayudu:13155-13155`, the sentence “The Gods are later than this world's production.” provides a candidate ordering. Preserve the speaker's wording and the surrounding questions. In 10.129.7, the phrase “or perhaps he knows not” tests whether the extractor preserves uncertainty.
+Main studies and follow-ups each expose `analysis.propositions` in selected passage and span order. HTML links the records to their passages, and the graph includes their rule decisions and reviews. A mixed `--reviews` snapshot accepts legacy reading rows without `kind` and proposition rows with `"kind": "proposition"` that identify the accepted candidate and its exact quote. Proposition decisions of `confirm` and `reject` affect the candidate's review status, with `disputed` for conflicting decisions. The full input snapshot is fingerprinted for replay. [CLI commands and review fields](README.md#temporal-proposition-pilot)
 
-1. Define a versioned proposition record with a stable ID, subject, relation, object, polarity, modality, attribution, passage ID, exact quotation, offsets, source edition, rule ID and review status.
-2. Create positive, negative and ambiguous fixtures. Include negation, questions, quoted opposing views, mixed commentary and repeated references. Keep evaluation examples separate from rule development.
-3. Implement deterministic extraction with explicit reasons for accepting, rejecting or deferring a candidate. Keep extracted candidates separate from reviewed assertions. Reuse the existing verifier for source checks.
-4. Surface candidates, rule matches and review decisions in study JSON, HTML and the evidence graph. Preserve the ability to inspect the originating text and replay the run.
-5. Measure precision, recall and abstentions by relation and source type. Require reproducible output across fresh builds, correct quotation spans and visible uncertainty before expanding coverage.
+```sh
+python3 -m research_engine build corpus.db
+python3 -m research_engine research corpus.db "Does the Rigveda express uncertainty about creation?" --work Rigveda --reference 10.129.6 --limit 3 > temporal-study.json
+python3 -m research_engine replay corpus.db temporal-study.json
+python3 -m tests.proposition_metrics
+```
 
-### Subsequent work in dependency order
+The 16 digital fixture cases yielded seven exact matches, zero false positives, one false negative and seven abstentions, for 100% precision and 87.5% recall. Both mixed cases and both OCR cases were abstentions. Each group had zero accepted predictions and zero labeled positives, so precision and recall are undefined. This local synthetic diagnostic uses a quote-presence check and leaves held-out performance, edition accuracy and OCR fidelity open. [Scoring details](README.md#temporal-extraction-evaluation)
+
+## Remaining milestones in dependency order
 
 1. **Ontology and storage** — Introduce stable entity and concept IDs, spelling variants, definitions and school-specific meanings. Persist reviewed propositions with provenance across studies.
 2. **Reasoning** — Add typed rules, explicit premises, proof traces and counterexample searches. Apply transitivity only where the relation and source context permit it. Separate temporal order from causation.
