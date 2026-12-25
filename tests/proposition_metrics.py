@@ -13,7 +13,7 @@ def _key(record):
 
 
 def score(cases, extract):
-    """Return exact-match LATER_THAN metrics by observed passage group."""
+    """Return exact-match PRECEDES metrics by observed passage group."""
     groups = {}
     for case in cases:
         row = case["row"]
@@ -30,7 +30,7 @@ def score(cases, extract):
         predicted = Counter(
             _key(record)
             for record in records
-            if record["decision"] == "accept" and record["relation"] == "LATER_THAN"
+            if record["decision"] == "accept" and record["relation"] == "PRECEDES"
         )
         matches = (expected & predicted).total()
 
@@ -49,7 +49,7 @@ def score(cases, extract):
         counts["precision"] = tp / predictions if predictions else None
         counts["recall"] = tp / positives if positives else None
 
-    return {"LATER_THAN": dict(sorted(groups.items()))}
+    return {"PRECEDES": dict(sorted(groups.items()))}
 
 
 def main():
