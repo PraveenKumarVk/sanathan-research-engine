@@ -35,6 +35,7 @@ def details(title, content):
 def section(run, prefix):
     a = run["analysis"]
     req = run["request"]
+    prefix = e(prefix)
     refs = {r["passage"]["id"]: i for i, r in enumerate(run["evidence"], 1)}
 
     def links(ids):
@@ -43,12 +44,16 @@ def section(run, prefix):
     def heading(key, text):
         return f'<h2 id="{prefix}-{key}">{text}</h2>'
 
-    sections = {"plan": "Readings", "compare": "Comparison", "passages": "Evidence",
-                "graph": "Graph", "science": "Literature", "trace": "Search log"}
+    has_propositions = "propositions" in a
+    sections = [("plan", "Readings"), ("compare", "Comparison")]
+    if has_propositions:
+        sections.append(("propositions", "Propositions"))
+    sections.extend([("passages", "Evidence"), ("graph", "Graph"),
+                     ("science", "Literature"), ("trace", "Search log")])
     scope = run["searches"][0].get("guide", {}).get("effective_work", req["work"]) or "All works"
     parts = [f'<header id="{prefix}"><b>Scripture research &nbsp; / &nbsp; {e(scope)}</b>',
              f'<h1>{e(req["question"])}</h1><nav>']
-    for key, text in sections.items():
+    for key, text in sections:
         parts.append(f'<a href="#{prefix}-{key}">{text}</a>')
     parts.append('</nav><div class="stats">')
     for n, label in [(len(run["searches"]), "Searches"), (len(refs), "Passages"),
@@ -95,6 +100,32 @@ def section(run, prefix):
     for issue in a["issues"]:
         parts.append(f'<p>{e(issue["reason"])} {links(issue["ids"])}</p>')
     parts.append('</aside>')
+    if has_propositions:
+        parts.append(heading("propositions", "Temporal propositions"))
+        parts.append('<p>Wording checks flag how the passage expresses temporal order. '
+                     'An accept decision identifies a candidate relation in the wording. '
+                     'Interpretation asks what that wording means in context.</p>')
+        for prop in a["propositions"]:
+            parts.append(f'<article><h3>Wording check · {e(prop["decision"])}</h3>')
+            if prop["decision"] == "accept":
+                parts.append(f'<p><strong>{e(prop["subject"])} {e(prop["relation"])} '
+                             f'{e(prop["object"])}</strong></p>')
+            parts.append(f'<p>{e(prop["reason"])}</p>'
+                         f'<p>Rule <code>{e(prop["rule_id"])}</code> · Polarity {e(prop["polarity"])} '
+                         f'· Modality {e(prop["modality"])} · Review status {e(prop["review_status"])}</p>'
+                         f'<blockquote>{e(prop["quote"])}</blockquote>'
+                         f'<p>Passage character offsets [{e(str(prop["start"]))},{e(str(prop["end"]))})<br>'
+                         f'Attribution {e(prop["attribution"])} · Edition {e(prop["edition"])}<br>'
+                         f'Evidence {links([prop["passage_id"]])}</p>')
+            if prop["reviews"]:
+                parts.append('<h4>Review history</h4>')
+                for rev in prop["reviews"]:
+                    parts.append(f'<p><b>{e(rev["reviewer"])}</b> · {e(rev["decision"])} '
+                                 f'· Version {e(rev["version"])}<br>{e(rev["note"])}</p>')
+            parts.append(details("Full record and checks", metadata(prop)))
+            parts.append('</article>')
+        if not a["propositions"]:
+            parts.append('<p>No temporal propositions found.</p>')
     parts.append(heading("passages", "Evidence and source checks"))
     parts.append('<p>Each excerpt matches the local transcription and its source checksum. '
                  'Printed editions, interpretation and OCR accuracy require independent review.</p>')
