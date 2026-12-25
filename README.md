@@ -62,7 +62,7 @@ A changed reading, missing citation or mismatched quotation stops the review imp
 
 ### Temporal proposition pilot
 
-The deterministic `later-than-v1` rule examines unique selected passages from Griffith's Rigveda in evidence order and sentences in passage order. Surrounding passages enter extraction only when selected as evidence in their own right. The rule accepts a direct affirmative comparison of the form “X is/are/was/were later than Y” with two clear noun phrases in an eligible digital translation. It rejects a clear negation and defers questions, hedges, reported speech, conditionals, unclear argument boundaries and ineligible material such as flagged duplicates, mixed commentary or unverified OCR. The specific uncertainty phrase “or perhaps he knows not” also generates a deferral.
+The deterministic `later-than` rule (version 1) examines unique selected passages from Griffith's Rigveda in evidence order and sentences in passage order. Surrounding passages enter extraction only when selected as evidence in their own right. The rule accepts a direct affirmative comparison of the form “X is/are/was/were later than Y” with two clear noun phrases in an eligible digital translation. It rejects a clear negation and defers questions, hedges, reported speech, conditionals, unclear argument boundaries and ineligible material such as flagged duplicates, mixed commentary or unverified OCR. The specific uncertainty phrase “or perhaps he knows not” also generates a deferral. A match “X is later than Y” is stored in canonical order as Y `PRECEDES` X.
 
 ```sh
 question="Does the Rigveda express uncertainty about creation?"
@@ -72,9 +72,9 @@ python3 -m research_engine replay corpus.db temporal-study.json
 uv run --with pytest python3 -m pytest -q tests/test_proposition_study.py
 ```
 
-In 10.129.6 the rule accepts “The Gods are later than this world's production.” The surrounding questions remain in the evidence passage. The uncertainty in 10.129.7 appears as a `defer` decision with `uncertain` modality. Each main study and follow-up has its own `analysis.propositions` list, which can be empty. The offline HTML shows the same records under **Temporal propositions** with links to the selected passage. Each record also has a node in the evidence graph.
+In 10.129.6 the rule accepts “The Gods are later than this world's production.” as this world's production `PRECEDES` The Gods. The surrounding questions remain in the evidence passage. The uncertainty in 10.129.7 appears as a `defer` decision with `uncertain` modality. Each main study and follow-up has its own `analysis.propositions` list, which can be empty. The offline HTML shows the same records under **Temporal propositions** with links to the selected passage. Each record also has a node in the evidence graph.
 
-Each versioned record has a stable ID, a rule decision and reason, polarity, modality, edition, translator, exact quote and source checks. `start` and `end` are zero-based, half-open Python character offsets in the selected passage's `text`, so `text[start:end]` recovers the quote. The source checks separately record one-based source line numbers and verify the local transcription. Only `accept` supplies a subject and object for `LATER_THAN`. Its initial `unreviewed` status marks a candidate drawn from the wording. Graph confidence applies to the rule match alone.
+Each versioned record has a stable ID, a rule decision and reason, polarity, modality, edition, translator, exact quote and source checks. `start` and `end` are zero-based, half-open Python character offsets in the selected passage's `text`, so `text[start:end]` recovers the quote. The source checks separately record one-based source line numbers and verify the local transcription. Only `accept` supplies a subject and object for `PRECEDES`. Records carry `rule_id` and `rule_version`, and modality is `asserted`, `questioned`, `uncertain` or `reported`. Its initial `unreviewed` status marks a candidate drawn from the wording. Graph confidence applies to the rule match alone.
 
 ### Proposition reviews
 
@@ -162,7 +162,7 @@ See the [retrieval results](examples/guided-evaluation.json) and [research audit
 python3 -m tests.proposition_metrics
 ```
 
-| `LATER_THAN` source type | Cases | True positives | False positives | False negatives | Precision | Recall | Abstentions |
+| `PRECEDES` source type | Cases | True positives | False positives | False negatives | Precision | Recall | Abstentions |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Digital translation | 16 | 7 | 0 | 1 | 100% | 87.5% | 7 |
 | Mixed or secondary content | 2 | 0 | 0 | 0 | Undefined | Undefined | 2 |
