@@ -61,3 +61,53 @@ def connections(graph):
             pid = edge["evidence"][0]
             links.setdefault(concept, {}).setdefault(works[pid], []).append(pid)
     return {tag: refs for tag, refs in links.items() if len(refs) > 1}
+
+
+def add_propositions(graph, propositions):
+    """Append extraction decisions and their attributed reviews to the run graph."""
+    if not propositions:
+        return None
+
+    for prop in propositions:
+        decision = prop["decision"]
+        reason = prop["reason"]
+        if decision == "accept":
+            description = f"{prop['subject']} LATER_THAN {prop['object']}"
+            relation = "HAS_CANDIDATE"
+        else:
+            description = reason
+            relation = "EXTRACTION_DECISION"
+
+        node_id = f"proposition:{prop['id']}"
+        reviews = [review.copy() for review in prop["reviews"]]
+        graph["nodes"].append({
+            "id": node_id,
+            "kind": "proposition",
+            "label": f"{decision} ({prop['review_status']}) · {description}",
+            "reviews": reviews,
+        })
+
+        rule_id = prop["rule_id"]
+        basis_parts = [
+            f"{rule_id} · Quote: {prop['quote']}",
+            f"Modality: {prop['modality']}",
+            f"Decision: {decision}",
+            f"Reason: {reason}",
+            "Confidence covers rule matching only.",
+        ]
+        for review in reviews:
+            basis_parts.append(
+                f"Review by {review['reviewer']} ({review['version']}): "
+                f"{review['decision']} · {review['note']}"
+            )
+
+        passage_id = prop["passage_id"]
+        graph["edges"].append({
+            "source": f"passage:{passage_id}",
+            "relation": relation,
+            "target": node_id,
+            "evidence": [passage_id],
+            "attribution": rule_id,
+            "basis": " · ".join(basis_parts),
+            "confidence": 1.0,
+        })
