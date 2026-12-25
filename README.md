@@ -56,7 +56,8 @@ Literature uses a separate keyword ranking and never affects scripture scores. E
 | `passage_id`, `quote` | Selected passage ID and a verbatim excerpt including source whitespace |
 | `relation` | SUPPORTS, CONTRADICTS, DISPUTES or INTERPRETS |
 | `reviewer`, `version`, `note` | Nonempty attribution, version and rationale |
-| `confidence`, `school` | Numeric reviewer confidence from 0 to 1. A school name is optional. |
+| `confidence` | Numeric reviewer confidence from 0 to 1 |
+| `school` | Optional school name |
 
 A changed reading, missing citation or mismatched quotation stops the review import for that question. The named reviewer is responsible for meaning and attribution. The software cannot authenticate the reviewer. No expert judgments are bundled.
 
@@ -78,7 +79,7 @@ Each versioned record has a stable ID, a rule decision and reason, polarity, mod
 
 ### Proposition reviews
 
-The same `--reviews` JSONL file can contain both formats. Legacy reading reviews omit `kind`. Proposition reviews use `"kind": "proposition"` and the fields below. Every value in a proposition review is a nonblank string.
+The same `--reviews` JSONL file can contain both formats. Legacy reading reviews omit `kind`. Proposition reviews use `"kind": "proposition"` and the fields below. Required values are nonblank strings.
 
 | Proposition review field | Requirement |
 |---|---|
@@ -87,8 +88,69 @@ The same `--reviews` JSONL file can contain both formats. Legacy reading reviews
 | `proposition_id`, `passage_id`, `quote` | Copy the `id`, `passage_id` and exact `quote` from the `accept` record in that run's JSON |
 | `decision` | `confirm` or `reject` |
 | `reviewer`, `version`, `note` | Named reviewer, review version and rationale |
+| `school` | Optional school name. Omit it or use an empty string if the school is unknown. |
 
 Reviews set the candidate's `review_status` to `confirmed`, `rejected` or `disputed` when both decisions occur. The original rule decision and the attributed review history remain visible. Proposition notes attach to the candidate. Reading stance, rankings and conclusions use the existing reading workflow. Use the same full `--reviews reviews.jsonl` file when replaying a study that used it.
+
+## Build an offline claim explorer
+
+```sh
+python3 -m research_engine build corpus.db
+question="Does the Rigveda express uncertainty about creation?"
+python3 -m research_engine.explore corpus.db claims.db "$question" \
+  --work Rigveda --reference 10.129.6 --limit 3 --output explorer.html
+```
+
+The first three arguments are the existing corpus index, the SQLite graph to create or reuse, and the question. `--output` is required and its parent directory must exist. The database, graph and report paths must be distinct. The graph and report paths must also be distinct from all input JSONL files. The command exits with status 2 for invalid arguments, files or SQLite errors.
+
+`--follow` sets a budget of 0–3 follow-up questions and defaults to 0. `--limit` accepts 1–20 passages per search and defaults to 5. `--work` restricts searches to a work and `--reference` prioritizes a reference in the main search.
+
+Open the UTF-8 report in a browser. **Review history** includes accepted temporal candidates and their review versions. Copy the displayed **Claim ID** as the `proposition_id` when reviewing an extracted candidate. The entry shows its exact quote and links to **Passages**, where you can copy the **Passage ID** and inspect the full text. Use the exact main or follow-up question shown in the report. After confirmation, copy the **Claim ID** from **Claim graph** for comparisons. For an exact quote offset, use `start` from the matching proposition in the [study JSON](#temporal-proposition-pilot) or count characters in the original passage text from zero.
+
+### Explorer inputs
+
+The examples below show one object per line in UTF-8 JSONL. Replace `COPY_ID_FROM_REPORT` with the corresponding ID from the report. The reviewer names, school attributions and paper metadata are illustrative.
+
+**`--reviews reviews.jsonl`** accepts both [reading rows](#optional-local-inputs) and [proposition rows](#proposition-reviews). For a reading review, use the matching hypothesis ID and text from the study.
+
+```jsonl
+{"question":"Does the Rigveda express uncertainty about creation?","reading":"H2","reading_text":"The account leaves the origin uncertain.","passage_id":"rigveda_griffith_rayudu:13155-13155","quote":"Who verily knows","relation":"SUPPORTS","reviewer":"Example reviewer","version":"r1","note":"The verse asks who knows the origin.","confidence":0.8,"school":"Advaita"}
+{"kind":"proposition","question":"Does the Rigveda express uncertainty about creation?","proposition_id":"COPY_ID_FROM_REPORT","passage_id":"rigveda_griffith_rayudu:13155-13155","quote":"The Gods are later than this world's production.","decision":"confirm","reviewer":"Example reviewer","version":"r1","note":"The sentence states an explicit temporal order.","school":"Advaita"}
+```
+
+**`--annotations annotations.jsonl`** accepts attributed manual `PRECEDES` claims on passages selected by the main study or a follow-up. Supply `passage_id`, `quote`, `subject`, `object`, `relation`, `school`, `reviewer`, `version` and `note` as nonblank strings, plus `start` as a nonnegative integer. The quote must match the passage starting at that zero-based character offset. The subject and object must occur verbatim in the quote and be distinct. Put the earlier phrase in `subject` and the later phrase in `object`.
+
+```jsonl
+{"passage_id":"rigveda_griffith_rayudu:13155-13155","quote":"The Gods are later than this world's production.","start":100,"subject":"this world's production","object":"The Gods","relation":"PRECEDES","school":"Advaita","reviewer":"Example annotator","version":"a1","note":"The production is placed earlier in the sentence's temporal ordering."}
+```
+
+**`--papers papers.jsonl`** uses the [local bibliography format](#optional-local-inputs). Each paper has a single version per snapshot. You can add `abstract_sha256` to require a particular checksum.
+
+```jsonl
+{"id":"example-paper","version":"v1","title":"Staged emergence","authors":"A. Example","citation":"A. Example, Staged emergence (illustrative record).","study_type":"observational","abstract":"We describe staged emergence in a model of early structure."}
+```
+
+**`--comparisons comparisons.jsonl`** takes nonblank strings for `claim_id`, `paper_id`, `paper_version`, `excerpt`, `method`, `finding`, `limitation`, `reviewer`, `note` and `category`. The claim must be confirmed in the current graph snapshot. Supply the matching paper and version through `--papers`. The excerpt must occur verbatim in that paper's abstract. Categories are `analogy`, `prediction`, `supports`, `challenges` and `inconclusive`.
+
+```jsonl
+{"claim_id":"COPY_ID_FROM_REPORT","paper_id":"example-paper","paper_version":"v1","excerpt":"staged emergence","method":"Review of a model of early structure","finding":"The model describes an ordering of stages.","limitation":"The model and the verse refer to different entities.","reviewer":"Example reviewer","note":"Both descriptions include an ordering.","category":"analogy"}
+```
+
+Run with reviews and optional annotations first to obtain confirmed claim IDs, then supply the comparison rows.
+
+```sh
+python3 -m research_engine.explore corpus.db claims.db "$question" \
+  --work Rigveda --reference 10.129.6 --limit 3 --reviews reviews.jsonl \
+  --annotations annotations.jsonl --output explorer.html
+python3 -m research_engine.explore corpus.db claims.db "$question" \
+  --work Rigveda --reference 10.129.6 --limit 3 --reviews reviews.jsonl \
+  --annotations annotations.jsonl --papers papers.jsonl \
+  --comparisons comparisons.jsonl --output explorer.html
+```
+
+The graph accumulates study evidence and review history across runs. The report analyzes the resulting snapshot, including earlier ingested claims. Study ingestion persists even if later comparison validation fails. The report is written only after analysis and rendering succeed.
+
+Proof chains use confirmed temporal claims within the same source ID and known school. An unknown school excludes the claim from derivation, and opposing directions in one scope are flagged for review as potential conflicts. Temporal order alone cannot establish causation. Cross-work recurrence is a lead for review and may reflect shared wording or textual dependence. Comparisons present the reviewer's stated method, finding, limitation and category. A local quotation or abstract check verifies the supplied text. Interpretation, edition accuracy and empirical support require independent review.
 
 ## Inspect a standalone search
 
@@ -170,4 +232,4 @@ python3 -m tests.proposition_metrics
 
 The diagnostic matches accepted subject, object and both offsets exactly. An abstention is a case with at least one `defer` and zero `accept` decisions. The digital miss was a comparison whose subject contains a comma-delimited modifier. The mixed and OCR groups have zero accepted predictions and zero labeled positives, so both ratios are undefined. The 20 local synthetic cases use a stand-in verifier that checks only quote presence. These measurements describe the fixture and leave generalization, interpretation and edition or scan accuracy open. [Temporal fixture](tests/temporal_eval.jsonl)
 
-The next milestone is stable entity and concept identifiers and storage for reviewed propositions with their provenance across studies. Broader rule coverage requires held-out judgments and source checks. [Project context](PROJECT_CONTEXT.md)
+Broader rule coverage requires held-out judgments and source checks. The offline explorer stores reviewed propositions with their provenance across studies. [Project context](PROJECT_CONTEXT.md)
