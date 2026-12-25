@@ -109,9 +109,9 @@ class ScoreTests(unittest.TestCase):
             self.assertEqual((s["tp"], s["fp"], s["fn"]), (0, 0, 1))
 
     def test_abstention_is_one_per_row_with_defer_and_no_accept(self):
-        defers = [rec(decision="defer", subject=None, object=None), rec(decision="defer", subject=None, object=None)]
+        defers = [rec(decision="defer", subject=None, obj=None), rec(decision="defer", subject=None, obj=None)]
         result = score([case("a"), case("b"), case("c", [exp()]), case("d", [exp()])],
-                       scorer({"a": defers, "b": [rec(decision="reject", subject=None, object=None)],
+                       scorer({"a": defers, "b": [rec(decision="reject", subject=None, obj=None)],
                                "c": defers + [rec()], "d": defers}))
         s = stats(result, "digital")
         self.assertEqual(s["abstentions"], 2)  # a and d; c has an accept, b only a reject
