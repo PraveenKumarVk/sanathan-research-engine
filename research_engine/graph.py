@@ -72,7 +72,7 @@ def add_propositions(graph, propositions):
         decision = prop["decision"]
         reason = prop["reason"]
         if decision == "accept":
-            description = f"{prop['subject']} LATER_THAN {prop['object']}"
+            description = f"{prop['subject']} {prop['relation']} {prop['object']}"
             relation = "HAS_CANDIDATE"
         else:
             description = reason
@@ -87,7 +87,7 @@ def add_propositions(graph, propositions):
             "reviews": reviews,
         })
 
-        rule_id = prop["rule_id"]
+        rule_id = f"{prop['rule_id']} v{prop['rule_version']}"
         basis_parts = [
             f"{rule_id} · Quote: {prop['quote']}",
             f"Modality: {prop['modality']}",
