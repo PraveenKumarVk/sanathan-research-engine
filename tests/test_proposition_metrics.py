@@ -49,8 +49,8 @@ def exp(subject="Fire", obj="the sun", start=3, end=31):
 
 
 def rec(subject="Fire", obj="the sun", start=3, end=31, decision="accept"):
-    return dict(version=1, id="a" * 16, rule_id="later-than-v1", decision=decision, subject=subject,
-                object=obj, start=start, end=end, relation="LATER_THAN")
+    return dict(version=1, id="a" * 16, rule_id="later-than", rule_version=1, decision=decision, subject=subject,
+                object=obj, start=start, end=end, relation="PRECEDES")
 
 
 def scorer(table):
@@ -60,18 +60,18 @@ def scorer(table):
 
 
 def stats(result, group):
-    return result["LATER_THAN"][group]
+    return result["PRECEDES"][group]
 
 
 class ScoreTests(unittest.TestCase):
     def test_empty_input(self):
-        self.assertEqual(score([], scorer({})), {"LATER_THAN": {}})
+        self.assertEqual(score([], scorer({})), {"PRECEDES": {}})
 
     def test_exact_match(self):
         result = score([case("a", [exp()])], scorer({"a": [rec()]}))
         self.assertEqual(stats(result, "digital"), dict(cases=1, tp=1, fp=0, fn=0, abstentions=0,
                                                          precision=1.0, recall=1.0))
-        self.assertEqual(set(result["LATER_THAN"]), {"digital"})
+        self.assertEqual(set(result["PRECEDES"]), {"digital"})
 
     def test_duplicate_predictions_count_once(self):
         result = score([case("a", [exp()])], scorer({"a": [rec(), rec()]}))
@@ -137,13 +137,13 @@ class ScoreTests(unittest.TestCase):
                  case("m", content_type="commentary", quality_flags=["mixed_or_secondary_content"]),
                  case("d", [exp()])]
         result = score(cases, scorer({"d": [rec()]}))
-        self.assertEqual(list(result), ["LATER_THAN"])
-        self.assertEqual(list(result["LATER_THAN"]), ["digital", "mixed", "ocr"])
+        self.assertEqual(list(result), ["PRECEDES"])
+        self.assertEqual(list(result["PRECEDES"]), ["digital", "mixed", "ocr"])
         for group in GROUPS:
             self.assertEqual(set(stats(result, group)), STAT_KEYS)
             self.assertEqual(stats(result, group)["cases"], 1)
         only = score([cases[1]], scorer({}))
-        self.assertEqual(list(only["LATER_THAN"]), ["mixed"])
+        self.assertEqual(list(only["PRECEDES"]), ["mixed"])
 
     def test_statistics_sum_across_cases(self):
         cases = [case("a", [exp()]), case("b", [exp()]), case("c")]

@@ -10,7 +10,7 @@ SOURCE = dict(
     language="en", source_url="https://github.com/SanonRa/rigveda-text",
     license="Underlying translation public domain; Wikisource transcription CC BY-SA 3.0; Rayudu corpus formatting MIT.",
     source_file="sources/rigveda_griffith_rayudu.txt", reference_granularity="verse")
-FIELDS = {"version", "id", "rule_id", "passage_id", "reference", "source_id", "edition", "attribution",
+FIELDS = {"version", "id", "rule_id", "rule_version", "passage_id", "reference", "source_id", "edition", "attribution",
           "quote", "start", "end", "checks", "subject", "relation", "object", "polarity", "modality",
           "decision", "reason", "review_status", "reviews"}
 V6 = ("6. Who verily knows and who can here declare it, whence it was born and whence comes this "
@@ -68,8 +68,8 @@ class AcceptTests(unittest.TestCase):
         self.assertEqual(rec["decision"], "accept")
         self.assertEqual(rec["quote"], sentence)
         self.assertEqual(row["text"][rec["start"]:rec["end"]], sentence)
-        self.assertEqual((rec["subject"], rec["object"]), ("The Gods", "this world's production"))
-        self.assertEqual((rec["polarity"], rec["modality"]), ("positive", "declarative"))
+        self.assertEqual((rec["subject"], rec["object"]), ("this world's production", "The Gods"))
+        self.assertEqual((rec["polarity"], rec["modality"]), ("positive", "asserted"))
         self.assertEqual(rec["passage_id"], "rigveda_griffith_rayudu:13155-13155")
         self.assertEqual(rec["reference"], "10.129.6")
         self.assertEqual(rec["attribution"], "Ralph T. H. Griffith")
@@ -83,8 +83,9 @@ class AcceptTests(unittest.TestCase):
         rec = records[0]
         self.assertEqual(set(rec), FIELDS)
         self.assertEqual(rec["version"], 1)
-        self.assertEqual(rec["rule_id"], "later-than-v1")
-        self.assertEqual(rec["relation"], "LATER_THAN")
+        self.assertEqual(rec["rule_id"], "later-than")
+        self.assertEqual(rec["rule_version"], 1)
+        self.assertEqual(rec["relation"], "PRECEDES")
         self.assertEqual(rec["review_status"], "unreviewed")
         self.assertEqual(rec["reviews"], [])
         self.assertRegex(rec["id"], r"^[0-9a-f]{16,}$")
@@ -93,10 +94,10 @@ class AcceptTests(unittest.TestCase):
 
     def test_verb_forms_and_verse_numbers(self):
         cases = {
-            "7. Mortals are later than the Gods.": ("Mortals", "the Gods"),
-            "8. The hymn was later than the rite.": ("The hymn", "the rite"),
-            "9. The seers were later than the sages.": ("The seers", "the sages"),
-            "10. The Gods are later than this world's production": ("The Gods", "this world's production"),
+            "7. Mortals are later than the Gods.": ("the Gods", "Mortals"),
+            "8. The hymn was later than the rite.": ("the rite", "The hymn"),
+            "9. The seers were later than the sages.": ("the sages", "The seers"),
+            "10. The Gods are later than this world's production": ("this world's production", "The Gods"),
         }
         for text, (subject, obj) in cases.items():
             with self.subTest(text=text):
@@ -112,13 +113,13 @@ class AcceptTests(unittest.TestCase):
         text = "3. The poet's hymn was later than the priest's rite."
         row, records, _ = run(text)
         self.assertEqual([(r["subject"], r["object"]) for r in accepted(records)],
-                         [("The poet's hymn", "the priest's rite")])
+                         [("the priest's rite", "The poet's hymn")])
 
     def test_unicode_offsets_are_code_points(self):
         text = "4. Agní is praised. The Ādityas are later than Ṛta's ordinance."
         row, records, _ = run(text)
         rec = accepted(records)[0]
-        self.assertEqual((rec["subject"], rec["object"]), ("The Ādityas", "Ṛta's ordinance"))
+        self.assertEqual((rec["subject"], rec["object"]), ("Ṛta's ordinance", "The Ādityas"))
         self.assertEqual(rec["start"], text.index("The Ādityas"))
         self.assertEqual(row["text"][rec["start"]:rec["end"]], "The Ādityas are later than Ṛta's ordinance.")
 
@@ -127,8 +128,8 @@ class AcceptTests(unittest.TestCase):
         row, records, _ = run(text)
         rec = accepted(records)[0]
         self.assertEqual(row["text"][rec["start"]:rec["end"]], rec["quote"])
-        self.assertEqual(squash(rec["subject"]), "The Gods")
-        self.assertEqual(squash(rec["object"]), "this world's production")
+        self.assertEqual(squash(rec["subject"]), "this world's production")
+        self.assertEqual(squash(rec["object"]), "The Gods")
         self.assertIn("\n", rec["quote"])
 
     def test_duplicate_spans_and_repeated_references(self):
@@ -152,7 +153,7 @@ class AcceptTests(unittest.TestCase):
         _, records, _ = run(text)
         starts = [r["start"] for r in records]
         self.assertEqual(starts, sorted(starts))
-        self.assertEqual([r["subject"] for r in accepted(records)], ["Fire", "Wind"])
+        self.assertEqual([r["subject"] for r in accepted(records)], ["the sun", "fire"])
 
     def test_stable_ids(self):
         text = "1. The sacrifice was later than the hymn."
@@ -232,7 +233,7 @@ class RejectAndDeferTests(unittest.TestCase):
         for text in ("1. Are the Gods later than the waters?", "2. Is the sun later than the moon?"):
             with self.subTest(text=text):
                 for rec in self.assert_not_accepted(text):
-                    self.assertEqual(rec["modality"], "question")
+                    self.assertEqual(rec["modality"], "questioned")
 
     def test_perhaps_and_whether(self):
         for text in ("1. Perhaps the rite is later than the hymn.",
@@ -265,7 +266,9 @@ class RejectAndDeferTests(unittest.TestCase):
         for text in ("1. The Gods and the sages are later than the world and the rite.",
                      "2. That which is later than the Gods is later than the world."):
             with self.subTest(text=text):
-                self.assert_not_accepted(text)
+                for rec in self.assert_not_accepted(text):
+                    self.assertEqual(rec["decision"], "defer")
+                    self.assertEqual((rec["modality"], rec["polarity"]), ("asserted", "unknown"))
 
     def test_mixed_content_defers(self):
         text = "Note. The commentator holds that the Gods are later than the world. Fire is later than the sun."
@@ -304,7 +307,7 @@ class RejectAndDeferTests(unittest.TestCase):
         self.assertEqual(len(records), 4)
         self.assertEqual([r["decision"] for r in records][:2], ["accept", "reject"])
         self.assertEqual(records[3]["decision"], "accept")
-        self.assertEqual(records[2]["modality"], "question")
+        self.assertEqual(records[2]["modality"], "questioned")
         self.assertNotEqual(records[2]["decision"], "accept")
 
 

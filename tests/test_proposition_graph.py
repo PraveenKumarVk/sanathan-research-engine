@@ -33,12 +33,12 @@ def base_graph():
 
 def record(n, passage, decision="accept", status="unreviewed", reviews=(), **over):
     quote = f"Fire {n} is later than the sun."
-    base = dict(version=1, id=f"{n:02d}" * 16, rule_id="later-than-v1", passage_id=passage,
+    base = dict(version=1, id=f"{n:02d}" * 16, rule_id="later-than", rule_version=1, passage_id=passage,
                 reference="1.1.1", source_id="src", edition="Edition", attribution="A Translator",
                 quote=quote, start=3, end=3 + len(quote), checks=dict(quote_start=1, quote_end=1),
-                subject=f"Fire {n}" if decision == "accept" else None, relation="LATER_THAN",
-                object="the sun" if decision == "accept" else None,
-                polarity="positive" if decision == "accept" else "unknown", modality="declarative",
+                subject="the sun" if decision == "accept" else None, relation="PRECEDES",
+                object=f"Fire {n}" if decision == "accept" else None,
+                polarity="positive" if decision == "accept" else "unknown", modality="asserted",
                 decision=decision, reason=f"Reason text number {n}.", review_status=status,
                 reviews=[dict(r) for r in reviews])
     base.update(over)
@@ -106,7 +106,7 @@ class AddPropositionsTests(unittest.TestCase):
         add_propositions(graph, props)
         for prop in props:
             link = edges_to(graph, find_node(graph, prop))[0]
-            for expected in (prop["rule_id"], prop["quote"], prop["reason"]):
+            for expected in (f'{prop["rule_id"]} v{prop["rule_version"]}', prop["quote"], prop["reason"]):
                 self.assertIn(expected, link["basis"])
             self.assertIsInstance(link["attribution"], str)
 
@@ -118,6 +118,8 @@ class AddPropositionsTests(unittest.TestCase):
             self.assertIn(prop["review_status"], node["label"])
             self.assertEqual(node["reviews"], prop["reviews"])
         self.assertEqual(find_node(graph, props[0])["reviews"], [])
+        accepted = props[0]
+        self.assertIn(f"{accepted['subject']} PRECEDES {accepted['object']}", find_node(graph, accepted)["label"])
 
     def test_each_attributed_review_is_in_the_edge_basis(self):
         graph, props = base_graph(), sample()

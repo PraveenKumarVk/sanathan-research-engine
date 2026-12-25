@@ -86,9 +86,10 @@ class PropositionStudyTests(unittest.TestCase):
         item = self.evidence(self.run6, P6)
         text = item["passage"]["text"]
         self.assertEqual(rec["quote"], SENTENCE)
-        self.assertEqual((rec["subject"], rec["object"]), ("The Gods", "this world's production"))
+        self.assertEqual((rec["subject"], rec["object"]), ("this world's production", "The Gods"))
         self.assertEqual(text[rec["start"]:rec["end"]], SENTENCE)
-        self.assertEqual(rec["relation"], "LATER_THAN")
+        self.assertEqual(rec["relation"], "PRECEDES")
+        self.assertEqual((rec["rule_id"], rec["rule_version"]), ("later-than", 1))
         self.assertEqual(rec["review_status"], "unreviewed")
         self.assertEqual(rec["reviews"], [])
         self.assertEqual((rec["source_id"], rec["reference"]), ("rigveda_griffith_rayudu", "10.129.6"))
@@ -336,8 +337,8 @@ class PropositionStudyTests(unittest.TestCase):
                               capture_output=True, text=True, encoding="utf-8")
         self.assertEqual(done.returncode, 0, done.stderr)
         result = json.loads(done.stdout)
-        self.assertEqual(list(result), ["LATER_THAN"])
-        groups = result["LATER_THAN"]
+        self.assertEqual(list(result), ["PRECEDES"])
+        groups = result["PRECEDES"]
         self.assertEqual(list(groups), sorted(groups))
         self.assertEqual(set(groups), {"digital", "mixed", "ocr"})
         fixture = [json.loads(line) for line in (ROOT / "tests/temporal_eval.jsonl").read_text(
