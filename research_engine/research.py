@@ -3,7 +3,10 @@ import json
 from pathlib import Path
 from .analysis import extract, analyze, validate_reviews
 from .corpus import DEFAULT_CORPUS, digest
+from .graph import add_propositions
 from .planner import make_plan
+from .proposition_reviews import apply_reviews
+from .propositions import extract_propositions
 from .retrieval import run_search
 from .verify import Verifier
 from .literature import match_papers
@@ -50,8 +53,23 @@ def investigate(database, question, *, limit=5, work=None, reference=None,
                       probe={"anchors": plan["anchors"], "cues": h["cues"]}))
     evidence = list(records.values())
     verifier.check_records(evidence, primary["index"])
-    checked = validate_reviews(reviews, evidence, question, verifier)
+    propositions = [prop for item in evidence
+                    for prop in extract_propositions(item["passage"], verifier)]
+    reading_reviews, proposition_reviews = [], []
+    for number, entry in enumerate(reviews, 1):
+        if not isinstance(entry, dict):
+            raise ValueError(f"Review entry {number} must be an object")
+        if "kind" not in entry:
+            reading_reviews.append(entry)
+        elif entry["kind"] == "proposition":
+            proposition_reviews.append(entry)
+        else:
+            raise ValueError(f"Unknown review kind {entry['kind']!r} at entry {number}. "
+                             "Use 'proposition' or omit kind for a reading review.")
+    checked = validate_reviews(reading_reviews, evidence, question, verifier)
     analysis = analyze(plan, evidence, checked)
+    analysis["propositions"] = apply_reviews(proposition_reviews, question, propositions)
+    add_propositions(analysis["graph"], analysis["propositions"])
     version = {p.name: digest(p.read_bytes()) for p in sorted(Path(__file__).parent.glob("*.py"))}
     return dict(kind="research", version=1, engine=version, runtime=primary["runtime"],
                 index=primary["index"], request=dict(question=question, limit=limit, work=work,
