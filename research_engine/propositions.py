@@ -1,4 +1,7 @@
-"""Extract auditable sentence-level temporal candidates from Griffith's Rigveda."""
+"""Extract auditable sentence-level temporal candidates from Griffith's Rigveda.
+
+'X is later than Y' is stored as 'Y PRECEDES X'.
+"""
 
 import json
 import re
@@ -6,7 +9,8 @@ import re
 from .corpus import digest
 
 
-RULE_ID = "later-than-v1"
+RULE_ID = "later-than"
+RULE_VERSION = 1
 _SOURCE_ID = "rigveda_griffith_rayudu"
 
 _LEADING = re.compile(r"\s*(?:\d+[.)]\s+)*")
@@ -125,11 +129,11 @@ def _material_issue(row):
 
 def _classify(quote, cue_count, quoted, grouped, material_issue):
     subject = obj = None
-    decision, polarity, modality = "defer", "unknown", "unknown"
+    decision, polarity, modality = "defer", "unknown", "asserted"
     if _UNCERTAIN_PHRASE.search(quote):
         modality, reason = "uncertain", "The sentence explicitly leaves the account uncertain."
     elif "?" in quote:
-        modality, reason = "question", "The comparison occurs in a question."
+        modality, reason = "questioned", "The comparison occurs in a question."
     elif quoted:
         modality, reason = "reported", "The comparison occurs in quoted speech."
     elif _CONDITIONAL.search(quote):
@@ -149,11 +153,11 @@ def _classify(quote, cue_count, quoted, grouped, material_issue):
         elif not (_clear_argument(match["subject"]) and _clear_argument(match["object"])):
             reason = "The comparison has unclear argument or clause boundaries."
         elif match["negation"] or match["contraction"]:
-            decision, polarity, modality = "reject", "negative", "declarative"
+            decision, polarity, modality = "reject", "negative", "asserted"
             reason = "The sentence directly negates the temporal comparison."
         else:
-            decision, polarity, modality = "accept", "positive", "declarative"
-            subject, obj = match["subject"], match["object"]
+            decision, polarity, modality = "accept", "positive", "asserted"
+            subject, obj = match["object"], match["subject"]
             reason = "The sentence directly affirms a temporal comparison between two noun phrases."
 
     if material_issue:
@@ -180,9 +184,9 @@ def extract_propositions(row, verifier):
             quote, cue_count, quoted, grouped, material_issue,
         )
         record = dict(
-            version=1, rule_id=RULE_ID, passage_id=row["id"], reference=row["reference"],
+            version=1, rule_id=RULE_ID, rule_version=RULE_VERSION, passage_id=row["id"], reference=row["reference"],
             source_id=row["source_id"], edition=row["edition"], attribution=row["translator"],
-            quote=quote, start=start, end=end, subject=subject, relation="LATER_THAN",
+            quote=quote, start=start, end=end, subject=subject, relation="PRECEDES",
             object=obj, polarity=polarity, modality=modality, decision=decision, reason=reason,
         )
         identity = json.dumps(record, sort_keys=True, separators=(",", ":"), ensure_ascii=False)

@@ -211,8 +211,8 @@ class FixtureTests(unittest.TestCase):
                 sentence = text[e["start"]:e["end"]]
                 self.assertTrue(sentence.endswith("."), sentence)
                 self.assertIn(" later than ", sentence)
-                self.assertTrue(sentence.startswith(e["subject"]))
-                self.assertTrue(sentence.rstrip(".").endswith(e["object"]))
+                self.assertTrue(sentence.startswith(e["object"]))
+                self.assertTrue(sentence.rstrip(".").endswith(e["subject"]))
                 self.assertNotIn((e["start"], e["end"]), seen)
                 seen.add((e["start"], e["end"]))
 
