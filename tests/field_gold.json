@@ -1,0 +1,2520 @@
+{
+ "extraction": [
+  {
+   "case": "real-cause-sentences",
+   "expected": [
+    [
+     "mahabharata_ganguli_v2:52357-52358",
+     54,
+     89,
+     "Anger",
+     "CAUSES",
+     "men's sorrow"
+    ],
+    [
+     "mahabharata_ganguli_v3:45647-45648",
+     55,
+     96,
+     "The Understanding",
+     "CAUSES",
+     "Consciousness"
+    ],
+    [
+     "mahabharata_ganguli_v4:9491-9492",
+     102,
+     145,
+     "A gift of drink",
+     "CAUSES",
+     "eternal happiness"
+    ],
+    [
+     "mahabharata_ganguli_v1:50689-50690",
+     74,
+     135,
+     "That fierce-looking spirit",
+     "CAUSES",
+     "abortion in women"
+    ],
+    [
+     "vishnu_purana_dutt:4454-4454",
+     0,
+     61,
+     "divine Hari",
+     "CAUSES",
+     "the developments of the universe"
+    ]
+   ],
+   "passages": {
+    "mahabharata_ganguli_v1:50689-50690": {
+     "content_type": "translation",
+     "edition": "1883–1896; PG volume 1, books 1–3",
+     "id": "mahabharata_ganguli_v1:50689-50690",
+     "line_end": 50690,
+     "line_start": 50689,
+     "quality": "digital_transcription",
+     "quality_flags": [
+      "source_line_reference"
+     ],
+     "reference": "source lines 50689-50690",
+     "source_id": "mahabharata_ganguli_v1",
+     "text": "Rakshasa of a hideous appearance is also called the pisacha, Sita Putana.\nThat fierce-looking spirit is the cause of abortion in women. Aditi is",
+     "translator": "Kisari Mohan Ganguli",
+     "work": "Mahabharata"
+    },
+    "mahabharata_ganguli_v2:52357-52358": {
+     "content_type": "translation",
+     "edition": "1883–1896; PG volume 2, books 4–7",
+     "id": "mahabharata_ganguli_v2:52357-52358",
+     "line_end": 52358,
+     "line_start": 52357,
+     "quality": "digital_transcription",
+     "quality_flags": [
+      "source_line_reference"
+     ],
+     "reference": "source lines 52357-52358",
+     "source_id": "mahabharata_ganguli_v2",
+     "text": "happened. Therefore, we should not give way to wrath. Anger is the cause\nof men's sorrow. It was ordained that Bhurisravas would be slain by the",
+     "translator": "Kisari Mohan Ganguli",
+     "work": "Mahabharata"
+    },
+    "mahabharata_ganguli_v3:45647-45648": {
+     "content_type": "translation",
+     "edition": "1883–1896; PG volume 3, books 8–12",
+     "id": "mahabharata_ganguli_v3:45647-45648",
+     "line_end": 45648,
+     "line_start": 45647,
+     "quality": "digital_transcription",
+     "quality_flags": [
+      "source_line_reference"
+     ],
+     "reference": "source lines 45647-45648",
+     "source_id": "mahabharata_ganguli_v3",
+     "text": "Unmanifest flows the Understanding determined by acts. The Understanding\nproduces Consciousness. From Consciousness proceeds Space. From Space",
+     "translator": "Kisari Mohan Ganguli",
+     "work": "Mahabharata"
+    },
+    "mahabharata_ganguli_v4:9491-9492": {
+     "content_type": "translation",
+     "edition": "1883–1896; PG volume 4, books 13–18",
+     "id": "mahabharata_ganguli_v4:9491-9492",
+     "line_end": 9492,
+     "line_start": 9491,
+     "quality": "digital_transcription",
+     "quality_flags": [
+      "source_line_reference"
+     ],
+     "reference": "source lines 9491-9492",
+     "source_id": "mahabharata_ganguli_v4",
+     "text": "unending days in the next world. Water, especially in the other world, is\ndifficult to obtain, O son. A gift of drink produces eternal happiness.",
+     "translator": "Kisari Mohan Ganguli",
+     "work": "Mahabharata"
+    },
+    "vishnu_purana_dutt:4454-4454": {
+     "content_type": "translation",
+     "edition": "1896 prose English translation",
+     "id": "vishnu_purana_dutt:4454-4454",
+     "line_end": 4454,
+     "line_start": 4454,
+     "quality": "digital_transcription",
+     "quality_flags": [
+      "source_line_reference"
+     ],
+     "reference": "source lines 4454-4454",
+     "source_id": "vishnu_purana_dutt",
+     "text": "divine Hari is the cause of the developments of the universe. As all the",
+     "translator": "Manmatha Nath Dutt; based on H. H. Wilson",
+     "work": "Vishnu Purana"
+    }
+   }
+  },
+  {
+   "case": "real-abstentions",
+   "expected": [],
+   "passages": {
+    "bhagavad_gita_arnold:560-562": {
+     "content_type": "translation",
+     "edition": "1885 poetic translation",
+     "id": "bhagavad_gita_arnold:560-562",
+     "line_end": 562,
+     "line_start": 560,
+     "quality": "digital_transcription",
+     "quality_flags": [
+      "source_line_reference"
+     ],
+     "reference": "source lines 560-562",
+     "source_id": "bhagavad_gita_arnold",
+     "text": "Bears wisdom's plainest mark! He who shall draw\n  As the wise tortoise draws its four feet safe\n  Under its shield, his five frail senses back",
+     "translator": "Edwin Arnold",
+     "work": "Bhagavad Gita"
+    },
+    "mahabharata_ganguli_v1:31830-31831": {
+     "content_type": "translation",
+     "edition": "1883–1896; PG volume 1, books 1–3",
+     "id": "mahabharata_ganguli_v1:31830-31831",
+     "line_end": 31831,
+     "line_start": 31830,
+     "quality": "digital_transcription",
+     "quality_flags": [
+      "source_line_reference"
+     ],
+     "reference": "source lines 31830-31831",
+     "source_id": "mahabharata_ganguli_v1",
+     "text": "giveth way to anger, reapeth adversity from his fierce anger. It is seen\nin this world that anger is the cause of destruction of every creature.",
+     "translator": "Kisari Mohan Ganguli",
+     "work": "Mahabharata"
+    },
+    "mahabharata_ganguli_v3:60442-60443": {
+     "content_type": "translation",
+     "edition": "1883–1896; PG volume 3, books 8–12",
+     "id": "mahabharata_ganguli_v3:60442-60443",
+     "line_end": 60443,
+     "line_start": 60442,
+     "quality": "digital_transcription",
+     "quality_flags": [
+      "source_line_reference"
+     ],
+     "reference": "source lines 60442-60443",
+     "source_id": "mahabharata_ganguli_v3",
+     "text": "winds. The wind is the cause of the different functions of all living\ncreatures, and because living creatures are enabled to live by it,",
+     "translator": "Kisari Mohan Ganguli",
+     "work": "Mahabharata"
+    },
+    "vishnu_purana_dutt:3052-3054": {
+     "content_type": "translation",
+     "edition": "1896 prose English translation",
+     "id": "vishnu_purana_dutt:3052-3054",
+     "line_end": 3054,
+     "line_start": 3052,
+     "quality": "digital_transcription",
+     "quality_flags": [
+      "source_line_reference"
+     ],
+     "reference": "source lines 3052-3054",
+     "source_id": "vishnu_purana_dutt",
+     "text": "bones. The agreeableness of fire is produced by cold; of water by\nthirst; of food by hunger; and thus all other things are rendered\nagreeable by their contraries. O children of Daityas, he, who will take",
+     "translator": "Manmatha Nath Dutt; based on H. H. Wilson",
+     "work": "Vishnu Purana"
+    },
+    "vishnu_purana_dutt:804-805": {
+     "content_type": "translation",
+     "edition": "1896 prose English translation",
+     "id": "vishnu_purana_dutt:804-805",
+     "line_end": 805,
+     "line_start": 804,
+     "quality": "digital_transcription",
+     "quality_flags": [
+      "source_line_reference"
+     ],
+     "reference": "source lines 804-805",
+     "source_id": "vishnu_purana_dutt",
+     "text": "established. He is the cause of the creation, maintenance and\ndestruction thereof, and He is the universe\".",
+     "translator": "Manmatha Nath Dutt; based on H. H. Wilson",
+     "work": "Vishnu Purana"
+    },
+    "yoga_sutras_johnston:1932-1932": {
+     "content_type": "translation_with_commentary",
+     "edition": "1912 translation and commentary",
+     "id": "yoga_sutras_johnston:1932-1932",
+     "line_end": 1932,
+     "line_start": 1932,
+     "quality": "digital_transcription",
+     "quality_flags": [
+      "mixed_or_secondary_content",
+      "source_line_reference"
+     ],
+     "reference": "source lines 1932-1932",
+     "source_id": "yoga_sutras_johnston",
+     "text": "15. Difference in stage is the cause of difference in development.",
+     "translator": "Charles Johnston",
+     "work": "Yoga Sutras"
+    }
+   }
+  },
+  {
+   "case": "synthetic-causal-forms",
+   "expected": [
+    [
+     "syn:causal",
+     0,
+     20,
+     "Hunger",
+     "CAUSES",
+     "anger"
+    ],
+    [
+     "syn:causal",
+     21,
+     47,
+     "Greed",
+     "CAUSES",
+     "sorrow"
+    ],
+    [
+     "syn:causal",
+     75,
+     101,
+     "greed",
+     "CAUSES",
+     "Sorrow"
+    ]
+   ],
+   "passages": {
+    "syn:causal": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "syn:causal",
+     "line_end": 1,
+     "line_start": 1,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 1",
+     "source_id": "fixture_synthetic",
+     "text": "Hunger causes anger. Greed has produced sorrow. Rain did not cause famine. Sorrow is caused by greed.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    }
+   }
+  },
+  {
+   "case": "synthetic-temporal-forms",
+   "expected": [
+    [
+     "syn:temporal",
+     0,
+     19,
+     "Dawn",
+     "PRECEDES",
+     "noon"
+    ],
+    [
+     "syn:temporal",
+     20,
+     38,
+     "noon",
+     "PRECEDES",
+     "Dusk"
+    ],
+    [
+     "syn:temporal",
+     39,
+     64,
+     "dusk",
+     "PRECEDES",
+     "Night"
+    ]
+   ],
+   "passages": {
+    "syn:temporal": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "syn:temporal",
+     "line_end": 1,
+     "line_start": 1,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 1",
+     "source_id": "fixture_synthetic",
+     "text": "Dawn precedes noon. Dusk follows noon. Night is later than dusk. Noon is not earlier than dawn.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    }
+   }
+  },
+  {
+   "case": "synthetic-structure-forms",
+   "expected": [
+    [
+     "syn:structure",
+     0,
+     30,
+     "The wheel",
+     "PART_OF",
+     "the cart"
+    ],
+    [
+     "syn:structure",
+     31,
+     59,
+     "the wheel",
+     "PART_OF",
+     "The cart"
+    ],
+    [
+     "syn:structure",
+     60,
+     82,
+     "Fruit",
+     "DEPENDS_ON",
+     "seed"
+    ],
+    [
+     "syn:structure",
+     83,
+     111,
+     "Seed",
+     "IS_DISTINCT_FROM",
+     "fruit"
+    ]
+   ],
+   "passages": {
+    "syn:structure": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "syn:structure",
+     "line_end": 1,
+     "line_start": 1,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 1",
+     "source_id": "fixture_synthetic",
+     "text": "The wheel is part of the cart. The cart contains the wheel. Fruit depends on seed. Seed is distinct from fruit.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    }
+   }
+  },
+  {
+   "case": "synthetic-abstentions",
+   "expected": [],
+   "passages": {
+    "syn:abstain": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "syn:abstain",
+     "line_end": 1,
+     "line_start": 1,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 1",
+     "source_id": "fixture_synthetic",
+     "text": "Fire possibly causes smoke. Does rain cause floods? If wind causes dust, ash follows. Arjuna said, \"Heat causes thirst.\" (Cold causes shivers.) Frost causes ice and ice causes cold.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    }
+   }
+  },
+  {
+   "case": "synthetic-continuity",
+   "expected": [
+    [
+     "syn:chain-1",
+     0,
+     24,
+     "Famine",
+     "CAUSES",
+     "migration"
+    ],
+    [
+     "syn:chain-2",
+     0,
+     18,
+     "migration",
+     "CAUSES",
+     "disease"
+    ],
+    [
+     "syn:chain-2",
+     19,
+     40,
+     "Disease",
+     "CAUSES",
+     "death"
+    ],
+    [
+     "syn:chain-3",
+     0,
+     16,
+     "death",
+     "CAUSES",
+     "grief"
+    ]
+   ],
+   "passages": {
+    "syn:chain-1": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "syn:chain-1",
+     "line_end": 1,
+     "line_start": 1,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 1",
+     "source_id": "fixture_synthetic",
+     "text": "Famine causes migration.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    },
+    "syn:chain-2": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "syn:chain-2",
+     "line_end": 2,
+     "line_start": 2,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 2",
+     "source_id": "fixture_synthetic",
+     "text": "It causes disease. Disease causes death.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    },
+    "syn:chain-3": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "syn:chain-3",
+     "line_end": 3,
+     "line_start": 3,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 3",
+     "source_id": "fixture_synthetic",
+     "text": "It causes grief.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    },
+    "syn:chain-5": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "syn:chain-5",
+     "line_end": 5,
+     "line_start": 5,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 5",
+     "source_id": "fixture_synthetic",
+     "text": "It causes ruin.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    }
+   }
+  },
+  {
+   "case": "synthetic-repeats",
+   "expected": [
+    [
+     "syn:repeat-a",
+     0,
+     19,
+     "Sloth",
+     "CAUSES",
+     "decay"
+    ],
+    [
+     "syn:repeat-a",
+     20,
+     39,
+     "Sloth",
+     "CAUSES",
+     "decay"
+    ],
+    [
+     "syn:repeat-b",
+     0,
+     19,
+     "Sloth",
+     "CAUSES",
+     "decay"
+    ]
+   ],
+   "passages": {
+    "syn:repeat-a": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "syn:repeat-a",
+     "line_end": 1,
+     "line_start": 1,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 1",
+     "source_id": "fixture_synthetic",
+     "text": "Sloth causes decay. Sloth causes decay.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    },
+    "syn:repeat-b": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "syn:repeat-b",
+     "line_end": 4,
+     "line_start": 4,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 4",
+     "source_id": "fixture_synthetic",
+     "text": "Sloth causes decay.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    }
+   }
+  }
+ ],
+ "reasoning": [
+  {
+   "case": "alternative-causal-routes",
+   "expected": [
+    [
+     "fixture_synthetic",
+     "Advaita",
+     "entity:hunger",
+     "CAUSAL_PATH",
+     "entity:sorrow",
+     [
+      "alt-1",
+      "alt-2",
+      "alt-5"
+     ]
+    ],
+    [
+     "fixture_synthetic",
+     "Advaita",
+     "entity:hunger",
+     "CAUSAL_PATH",
+     "entity:sorrow",
+     [
+      "alt-3",
+      "alt-4",
+      "alt-5"
+     ]
+    ]
+   ],
+   "passages": {
+    "alternative-causal-routes:p1": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "alternative-causal-routes:p1",
+     "line_end": 1,
+     "line_start": 1,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 1",
+     "source_id": "fixture_synthetic",
+     "text": "Hunger causes anger.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    },
+    "alternative-causal-routes:p2": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "alternative-causal-routes:p2",
+     "line_end": 2,
+     "line_start": 2,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 2",
+     "source_id": "fixture_synthetic",
+     "text": "Anger causes ruin.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    },
+    "alternative-causal-routes:p3": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "alternative-causal-routes:p3",
+     "line_end": 3,
+     "line_start": 3,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 3",
+     "source_id": "fixture_synthetic",
+     "text": "Hunger causes theft.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    },
+    "alternative-causal-routes:p4": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "alternative-causal-routes:p4",
+     "line_end": 4,
+     "line_start": 4,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 4",
+     "source_id": "fixture_synthetic",
+     "text": "Theft causes ruin.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    },
+    "alternative-causal-routes:p5": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "alternative-causal-routes:p5",
+     "line_end": 5,
+     "line_start": 5,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 5",
+     "source_id": "fixture_synthetic",
+     "text": "Ruin causes sorrow.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    }
+   },
+   "records": [
+    {
+     "analysis": {
+      "left": "Hunger",
+      "negative": false,
+      "predicate": "causes",
+      "relation": "CAUSES",
+      "reverse": false,
+      "right": "Anger",
+      "simple": true
+     },
+     "attribution": "none",
+     "checks": {
+      "quote_end": 1,
+      "quote_start": 1,
+      "transcription_match": true
+     },
+     "decision": "accept",
+     "edition": "manual fixture",
+     "end": 20,
+     "id": "alt-1",
+     "modality": "asserted",
+     "object": "Anger",
+     "passage_id": "alternative-causal-routes:p1",
+     "polarity": "positive",
+     "quote": "Hunger causes anger.",
+     "reason": "The sentence directly affirms the relation.",
+     "reference": "fixture line 1",
+     "relation": "CAUSES",
+     "review_status": "unreviewed",
+     "reviews": [],
+     "rule_id": "clause-v1",
+     "rule_version": 1,
+     "source_id": "fixture_synthetic",
+     "speaker": null,
+     "start": 0,
+     "subject": "Hunger",
+     "version": 1
+    },
+    {
+     "analysis": {
+      "left": "Anger",
+      "negative": false,
+      "predicate": "causes",
+      "relation": "CAUSES",
+      "reverse": false,
+      "right": "Ruin",
+      "simple": true
+     },
+     "attribution": "none",
+     "checks": {
+      "quote_end": 1,
+      "quote_start": 1,
+      "transcription_match": true
+     },
+     "decision": "accept",
+     "edition": "manual fixture",
+     "end": 18,
+     "id": "alt-2",
+     "modality": "asserted",
+     "object": "Ruin",
+     "passage_id": "alternative-causal-routes:p2",
+     "polarity": "positive",
+     "quote": "Anger causes ruin.",
+     "reason": "The sentence directly affirms the relation.",
+     "reference": "fixture line 2",
+     "relation": "CAUSES",
+     "review_status": "unreviewed",
+     "reviews": [],
+     "rule_id": "clause-v1",
+     "rule_version": 1,
+     "source_id": "fixture_synthetic",
+     "speaker": null,
+     "start": 0,
+     "subject": "Anger",
+     "version": 1
+    },
+    {
+     "analysis": {
+      "left": "Hunger",
+      "negative": false,
+      "predicate": "causes",
+      "relation": "CAUSES",
+      "reverse": false,
+      "right": "Theft",
+      "simple": true
+     },
+     "attribution": "none",
+     "checks": {
+      "quote_end": 1,
+      "quote_start": 1,
+      "transcription_match": true
+     },
+     "decision": "accept",
+     "edition": "manual fixture",
+     "end": 20,
+     "id": "alt-3",
+     "modality": "asserted",
+     "object": "Theft",
+     "passage_id": "alternative-causal-routes:p3",
+     "polarity": "positive",
+     "quote": "Hunger causes theft.",
+     "reason": "The sentence directly affirms the relation.",
+     "reference": "fixture line 3",
+     "relation": "CAUSES",
+     "review_status": "unreviewed",
+     "reviews": [],
+     "rule_id": "clause-v1",
+     "rule_version": 1,
+     "source_id": "fixture_synthetic",
+     "speaker": null,
+     "start": 0,
+     "subject": "Hunger",
+     "version": 1
+    },
+    {
+     "analysis": {
+      "left": "Theft",
+      "negative": false,
+      "predicate": "causes",
+      "relation": "CAUSES",
+      "reverse": false,
+      "right": "Ruin",
+      "simple": true
+     },
+     "attribution": "none",
+     "checks": {
+      "quote_end": 1,
+      "quote_start": 1,
+      "transcription_match": true
+     },
+     "decision": "accept",
+     "edition": "manual fixture",
+     "end": 18,
+     "id": "alt-4",
+     "modality": "asserted",
+     "object": "Ruin",
+     "passage_id": "alternative-causal-routes:p4",
+     "polarity": "positive",
+     "quote": "Theft causes ruin.",
+     "reason": "The sentence directly affirms the relation.",
+     "reference": "fixture line 4",
+     "relation": "CAUSES",
+     "review_status": "unreviewed",
+     "reviews": [],
+     "rule_id": "clause-v1",
+     "rule_version": 1,
+     "source_id": "fixture_synthetic",
+     "speaker": null,
+     "start": 0,
+     "subject": "Theft",
+     "version": 1
+    },
+    {
+     "analysis": {
+      "left": "Ruin",
+      "negative": false,
+      "predicate": "causes",
+      "relation": "CAUSES",
+      "reverse": false,
+      "right": "Sorrow",
+      "simple": true
+     },
+     "attribution": "none",
+     "checks": {
+      "quote_end": 1,
+      "quote_start": 1,
+      "transcription_match": true
+     },
+     "decision": "accept",
+     "edition": "manual fixture",
+     "end": 19,
+     "id": "alt-5",
+     "modality": "asserted",
+     "object": "Sorrow",
+     "passage_id": "alternative-causal-routes:p5",
+     "polarity": "positive",
+     "quote": "Ruin causes sorrow.",
+     "reason": "The sentence directly affirms the relation.",
+     "reference": "fixture line 5",
+     "relation": "CAUSES",
+     "review_status": "unreviewed",
+     "reviews": [],
+     "rule_id": "clause-v1",
+     "rule_version": 1,
+     "source_id": "fixture_synthetic",
+     "speaker": null,
+     "start": 0,
+     "subject": "Ruin",
+     "version": 1
+    }
+   ],
+   "votes": [
+    {
+     "decision": "confirm",
+     "id": "alt-1",
+     "quote": "Hunger causes anger.",
+     "reviewer": "Reviewer A",
+     "school": "Advaita"
+    },
+    {
+     "decision": "confirm",
+     "id": "alt-2",
+     "quote": "Anger causes ruin.",
+     "reviewer": "Reviewer A",
+     "school": "Advaita"
+    },
+    {
+     "decision": "confirm",
+     "id": "alt-3",
+     "quote": "Hunger causes theft.",
+     "reviewer": "Reviewer A",
+     "school": "Advaita"
+    },
+    {
+     "decision": "confirm",
+     "id": "alt-4",
+     "quote": "Theft causes ruin.",
+     "reviewer": "Reviewer A",
+     "school": "Advaita"
+    },
+    {
+     "decision": "confirm",
+     "id": "alt-5",
+     "quote": "Ruin causes sorrow.",
+     "reviewer": "Reviewer A",
+     "school": "Advaita"
+    }
+   ]
+  },
+  {
+   "case": "temporal-chain-with-variant-spelling",
+   "expected": [
+    [
+     "fixture_synthetic",
+     "Advaita",
+     "entity:dawn",
+     "PRECEDES",
+     "entity:dusk",
+     [
+      "tmp-1",
+      "tmp-2"
+     ]
+    ],
+    [
+     "fixture_synthetic",
+     "Advaita",
+     "entity:krishna",
+     "PRECEDES",
+     "entity:night",
+     [
+      "tmp-2",
+      "tmp-3"
+     ]
+    ],
+    [
+     "fixture_synthetic",
+     "Advaita",
+     "entity:dawn",
+     "PRECEDES",
+     "entity:night",
+     [
+      "tmp-1",
+      "tmp-2",
+      "tmp-3"
+     ]
+    ]
+   ],
+   "passages": {
+    "temporal-chain-with-variant-spelling:p1": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "temporal-chain-with-variant-spelling:p1",
+     "line_end": 1,
+     "line_start": 1,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 1",
+     "source_id": "fixture_synthetic",
+     "text": "Dawn precedes Krishna.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    },
+    "temporal-chain-with-variant-spelling:p2": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "temporal-chain-with-variant-spelling:p2",
+     "line_end": 2,
+     "line_start": 2,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 2",
+     "source_id": "fixture_synthetic",
+     "text": "Kṛṣṇa precedes dusk.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    },
+    "temporal-chain-with-variant-spelling:p3": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "temporal-chain-with-variant-spelling:p3",
+     "line_end": 3,
+     "line_start": 3,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 3",
+     "source_id": "fixture_synthetic",
+     "text": "Dusk precedes night.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    }
+   },
+   "records": [
+    {
+     "analysis": {
+      "left": "Dawn",
+      "negative": false,
+      "predicate": "precedes",
+      "relation": "PRECEDES",
+      "reverse": false,
+      "right": "Krishna",
+      "simple": true
+     },
+     "attribution": "none",
+     "checks": {
+      "quote_end": 1,
+      "quote_start": 1,
+      "transcription_match": true
+     },
+     "decision": "accept",
+     "edition": "manual fixture",
+     "end": 22,
+     "id": "tmp-1",
+     "modality": "asserted",
+     "object": "Krishna",
+     "passage_id": "temporal-chain-with-variant-spelling:p1",
+     "polarity": "positive",
+     "quote": "Dawn precedes Krishna.",
+     "reason": "The sentence directly affirms the relation.",
+     "reference": "fixture line 1",
+     "relation": "PRECEDES",
+     "review_status": "unreviewed",
+     "reviews": [],
+     "rule_id": "clause-v1",
+     "rule_version": 1,
+     "source_id": "fixture_synthetic",
+     "speaker": null,
+     "start": 0,
+     "subject": "Dawn",
+     "version": 1
+    },
+    {
+     "analysis": {
+      "left": "Kṛṣṇa",
+      "negative": false,
+      "predicate": "precedes",
+      "relation": "PRECEDES",
+      "reverse": false,
+      "right": "Dusk",
+      "simple": true
+     },
+     "attribution": "none",
+     "checks": {
+      "quote_end": 1,
+      "quote_start": 1,
+      "transcription_match": true
+     },
+     "decision": "accept",
+     "edition": "manual fixture",
+     "end": 20,
+     "id": "tmp-2",
+     "modality": "asserted",
+     "object": "Dusk",
+     "passage_id": "temporal-chain-with-variant-spelling:p2",
+     "polarity": "positive",
+     "quote": "Kṛṣṇa precedes dusk.",
+     "reason": "The sentence directly affirms the relation.",
+     "reference": "fixture line 2",
+     "relation": "PRECEDES",
+     "review_status": "unreviewed",
+     "reviews": [],
+     "rule_id": "clause-v1",
+     "rule_version": 1,
+     "source_id": "fixture_synthetic",
+     "speaker": null,
+     "start": 0,
+     "subject": "Kṛṣṇa",
+     "version": 1
+    },
+    {
+     "analysis": {
+      "left": "Dusk",
+      "negative": false,
+      "predicate": "precedes",
+      "relation": "PRECEDES",
+      "reverse": false,
+      "right": "Night",
+      "simple": true
+     },
+     "attribution": "none",
+     "checks": {
+      "quote_end": 1,
+      "quote_start": 1,
+      "transcription_match": true
+     },
+     "decision": "accept",
+     "edition": "manual fixture",
+     "end": 20,
+     "id": "tmp-3",
+     "modality": "asserted",
+     "object": "Night",
+     "passage_id": "temporal-chain-with-variant-spelling:p3",
+     "polarity": "positive",
+     "quote": "Dusk precedes night.",
+     "reason": "The sentence directly affirms the relation.",
+     "reference": "fixture line 3",
+     "relation": "PRECEDES",
+     "review_status": "unreviewed",
+     "reviews": [],
+     "rule_id": "clause-v1",
+     "rule_version": 1,
+     "source_id": "fixture_synthetic",
+     "speaker": null,
+     "start": 0,
+     "subject": "Dusk",
+     "version": 1
+    }
+   ],
+   "votes": [
+    {
+     "decision": "confirm",
+     "id": "tmp-1",
+     "quote": "Dawn precedes Krishna.",
+     "reviewer": "Reviewer A",
+     "school": "Advaita"
+    },
+    {
+     "decision": "confirm",
+     "id": "tmp-2",
+     "quote": "Kṛṣṇa precedes dusk.",
+     "reviewer": "Reviewer A",
+     "school": "Advaita"
+    },
+    {
+     "decision": "confirm",
+     "id": "tmp-3",
+     "quote": "Dusk precedes night.",
+     "reviewer": "Reviewer A",
+     "school": "Advaita"
+    }
+   ]
+  },
+  {
+   "case": "invalid-joins",
+   "expected": [
+    [
+     "fixture_synthetic",
+     "Advaita",
+     "entity:seed",
+     "CAUSE_THEN_ORDER",
+     "entity:tree",
+     [
+      "inv-a1",
+      "inv-a2"
+     ]
+    ]
+   ],
+   "passages": {
+    "invalid-joins:p1": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "invalid-joins:p1",
+     "line_end": 1,
+     "line_start": 1,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 1",
+     "source_id": "fixture_synthetic",
+     "text": "Seed causes sprout.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    },
+    "invalid-joins:p11": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "invalid-joins:p11",
+     "line_end": 10,
+     "line_start": 10,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 10",
+     "source_id": "fixture_synthetic",
+     "text": "Rust causes decay.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    },
+    "invalid-joins:p12": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "invalid-joins:p12",
+     "line_end": 11,
+     "line_start": 11,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 11",
+     "source_id": "fixture_synthetic",
+     "text": "Decay causes collapse.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    },
+    "invalid-joins:p13": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "invalid-joins:p13",
+     "line_end": 12,
+     "line_start": 12,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 12",
+     "source_id": "fixture_synthetic",
+     "text": "Collapse causes dust.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    },
+    "invalid-joins:p14": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "invalid-joins:p14",
+     "line_end": 13,
+     "line_start": 13,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 13",
+     "source_id": "fixture_synthetic",
+     "text": "Ox precedes cow.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    },
+    "invalid-joins:p15": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "invalid-joins:p15",
+     "line_end": 14,
+     "line_start": 14,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 14",
+     "source_id": "fixture_other",
+     "text": "Cow precedes calf.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    },
+    "invalid-joins:p2": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "invalid-joins:p2",
+     "line_end": 2,
+     "line_start": 2,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 2",
+     "source_id": "fixture_synthetic",
+     "text": "Sprout precedes tree.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    },
+    "invalid-joins:p3": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "invalid-joins:p3",
+     "line_end": 3,
+     "line_start": 3,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 3",
+     "source_id": "fixture_synthetic",
+     "text": "Tree causes fruit.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    },
+    "invalid-joins:p4": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "invalid-joins:p4",
+     "line_end": 4,
+     "line_start": 4,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 4",
+     "source_id": "fixture_synthetic",
+     "text": "Mist causes rain.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    },
+    "invalid-joins:p5": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "invalid-joins:p5",
+     "line_end": 5,
+     "line_start": 5,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 5",
+     "source_id": "fixture_synthetic",
+     "text": "Rain causes flood.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    },
+    "invalid-joins:p6": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "invalid-joins:p6",
+     "line_end": 6,
+     "line_start": 6,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 6",
+     "source_id": "fixture_synthetic",
+     "text": "Flood causes famine.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    },
+    "invalid-joins:p7": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "invalid-joins:p7",
+     "line_end": 7,
+     "line_start": 7,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 7",
+     "source_id": "fixture_synthetic",
+     "text": "Ash precedes smoke.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    },
+    "invalid-joins:p8": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "invalid-joins:p8",
+     "line_end": 8,
+     "line_start": 8,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 8",
+     "source_id": "fixture_synthetic",
+     "text": "Smoke precedes ash.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    },
+    "invalid-joins:same": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "invalid-joins:same",
+     "line_end": 9,
+     "line_start": 9,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 9",
+     "source_id": "fixture_synthetic",
+     "text": "Dew precedes frost. Frost precedes ice.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    }
+   },
+   "records": [
+    {
+     "analysis": {
+      "left": "Seed",
+      "negative": false,
+      "predicate": "causes",
+      "relation": "CAUSES",
+      "reverse": false,
+      "right": "Sprout",
+      "simple": true
+     },
+     "attribution": "none",
+     "checks": {
+      "quote_end": 1,
+      "quote_start": 1,
+      "transcription_match": true
+     },
+     "decision": "accept",
+     "edition": "manual fixture",
+     "end": 19,
+     "id": "inv-a1",
+     "modality": "asserted",
+     "object": "Sprout",
+     "passage_id": "invalid-joins:p1",
+     "polarity": "positive",
+     "quote": "Seed causes sprout.",
+     "reason": "The sentence directly affirms the relation.",
+     "reference": "fixture line 1",
+     "relation": "CAUSES",
+     "review_status": "unreviewed",
+     "reviews": [],
+     "rule_id": "clause-v1",
+     "rule_version": 1,
+     "source_id": "fixture_synthetic",
+     "speaker": null,
+     "start": 0,
+     "subject": "Seed",
+     "version": 1
+    },
+    {
+     "analysis": {
+      "left": "Sprout",
+      "negative": false,
+      "predicate": "precedes",
+      "relation": "PRECEDES",
+      "reverse": false,
+      "right": "Tree",
+      "simple": true
+     },
+     "attribution": "none",
+     "checks": {
+      "quote_end": 1,
+      "quote_start": 1,
+      "transcription_match": true
+     },
+     "decision": "accept",
+     "edition": "manual fixture",
+     "end": 21,
+     "id": "inv-a2",
+     "modality": "asserted",
+     "object": "Tree",
+     "passage_id": "invalid-joins:p2",
+     "polarity": "positive",
+     "quote": "Sprout precedes tree.",
+     "reason": "The sentence directly affirms the relation.",
+     "reference": "fixture line 2",
+     "relation": "PRECEDES",
+     "review_status": "unreviewed",
+     "reviews": [],
+     "rule_id": "clause-v1",
+     "rule_version": 1,
+     "source_id": "fixture_synthetic",
+     "speaker": null,
+     "start": 0,
+     "subject": "Sprout",
+     "version": 1
+    },
+    {
+     "analysis": {
+      "left": "Tree",
+      "negative": false,
+      "predicate": "causes",
+      "relation": "CAUSES",
+      "reverse": false,
+      "right": "Fruit",
+      "simple": true
+     },
+     "attribution": "none",
+     "checks": {
+      "quote_end": 1,
+      "quote_start": 1,
+      "transcription_match": true
+     },
+     "decision": "accept",
+     "edition": "manual fixture",
+     "end": 18,
+     "id": "inv-a3",
+     "modality": "asserted",
+     "object": "Fruit",
+     "passage_id": "invalid-joins:p3",
+     "polarity": "positive",
+     "quote": "Tree causes fruit.",
+     "reason": "The sentence directly affirms the relation.",
+     "reference": "fixture line 3",
+     "relation": "CAUSES",
+     "review_status": "unreviewed",
+     "reviews": [],
+     "rule_id": "clause-v1",
+     "rule_version": 1,
+     "source_id": "fixture_synthetic",
+     "speaker": null,
+     "start": 0,
+     "subject": "Tree",
+     "version": 1
+    },
+    {
+     "analysis": {
+      "left": "Mist",
+      "negative": false,
+      "predicate": "causes",
+      "relation": "CAUSES",
+      "reverse": false,
+      "right": "Rain",
+      "simple": true
+     },
+     "attribution": "none",
+     "checks": {
+      "quote_end": 1,
+      "quote_start": 1,
+      "transcription_match": true
+     },
+     "decision": "accept",
+     "edition": "manual fixture",
+     "end": 17,
+     "id": "inv-b1",
+     "modality": "asserted",
+     "object": "Rain",
+     "passage_id": "invalid-joins:p4",
+     "polarity": "positive",
+     "quote": "Mist causes rain.",
+     "reason": "The sentence directly affirms the relation.",
+     "reference": "fixture line 4",
+     "relation": "CAUSES",
+     "review_status": "unreviewed",
+     "reviews": [],
+     "rule_id": "clause-v1",
+     "rule_version": 1,
+     "source_id": "fixture_synthetic",
+     "speaker": null,
+     "start": 0,
+     "subject": "Mist",
+     "version": 1
+    },
+    {
+     "analysis": {
+      "left": "Rain",
+      "negative": false,
+      "predicate": "causes",
+      "relation": "CAUSES",
+      "reverse": false,
+      "right": "Flood",
+      "simple": true
+     },
+     "attribution": "none",
+     "checks": {
+      "quote_end": 1,
+      "quote_start": 1,
+      "transcription_match": true
+     },
+     "decision": "accept",
+     "edition": "manual fixture",
+     "end": 18,
+     "id": "inv-b2",
+     "modality": "asserted",
+     "object": "Flood",
+     "passage_id": "invalid-joins:p5",
+     "polarity": "positive",
+     "quote": "Rain causes flood.",
+     "reason": "The sentence directly affirms the relation.",
+     "reference": "fixture line 5",
+     "relation": "CAUSES",
+     "review_status": "unreviewed",
+     "reviews": [],
+     "rule_id": "clause-v1",
+     "rule_version": 1,
+     "source_id": "fixture_synthetic",
+     "speaker": null,
+     "start": 0,
+     "subject": "Rain",
+     "version": 1
+    },
+    {
+     "analysis": {
+      "left": "Flood",
+      "negative": false,
+      "predicate": "causes",
+      "relation": "CAUSES",
+      "reverse": false,
+      "right": "Famine",
+      "simple": true
+     },
+     "attribution": "none",
+     "checks": {
+      "quote_end": 1,
+      "quote_start": 1,
+      "transcription_match": true
+     },
+     "decision": "accept",
+     "edition": "manual fixture",
+     "end": 20,
+     "id": "inv-b3",
+     "modality": "asserted",
+     "object": "Famine",
+     "passage_id": "invalid-joins:p6",
+     "polarity": "positive",
+     "quote": "Flood causes famine.",
+     "reason": "The sentence directly affirms the relation.",
+     "reference": "fixture line 6",
+     "relation": "CAUSES",
+     "review_status": "unreviewed",
+     "reviews": [],
+     "rule_id": "clause-v1",
+     "rule_version": 1,
+     "source_id": "fixture_synthetic",
+     "speaker": null,
+     "start": 0,
+     "subject": "Flood",
+     "version": 1
+    },
+    {
+     "analysis": {
+      "left": "Ash",
+      "negative": false,
+      "predicate": "precedes",
+      "relation": "PRECEDES",
+      "reverse": false,
+      "right": "Smoke",
+      "simple": true
+     },
+     "attribution": "none",
+     "checks": {
+      "quote_end": 1,
+      "quote_start": 1,
+      "transcription_match": true
+     },
+     "decision": "accept",
+     "edition": "manual fixture",
+     "end": 19,
+     "id": "inv-c1",
+     "modality": "asserted",
+     "object": "Smoke",
+     "passage_id": "invalid-joins:p7",
+     "polarity": "positive",
+     "quote": "Ash precedes smoke.",
+     "reason": "The sentence directly affirms the relation.",
+     "reference": "fixture line 7",
+     "relation": "PRECEDES",
+     "review_status": "unreviewed",
+     "reviews": [],
+     "rule_id": "clause-v1",
+     "rule_version": 1,
+     "source_id": "fixture_synthetic",
+     "speaker": null,
+     "start": 0,
+     "subject": "Ash",
+     "version": 1
+    },
+    {
+     "analysis": {
+      "left": "Smoke",
+      "negative": false,
+      "predicate": "precedes",
+      "relation": "PRECEDES",
+      "reverse": false,
+      "right": "Ash",
+      "simple": true
+     },
+     "attribution": "none",
+     "checks": {
+      "quote_end": 1,
+      "quote_start": 1,
+      "transcription_match": true
+     },
+     "decision": "accept",
+     "edition": "manual fixture",
+     "end": 19,
+     "id": "inv-c2",
+     "modality": "asserted",
+     "object": "Ash",
+     "passage_id": "invalid-joins:p8",
+     "polarity": "positive",
+     "quote": "Smoke precedes ash.",
+     "reason": "The sentence directly affirms the relation.",
+     "reference": "fixture line 8",
+     "relation": "PRECEDES",
+     "review_status": "unreviewed",
+     "reviews": [],
+     "rule_id": "clause-v1",
+     "rule_version": 1,
+     "source_id": "fixture_synthetic",
+     "speaker": null,
+     "start": 0,
+     "subject": "Smoke",
+     "version": 1
+    },
+    {
+     "analysis": {
+      "left": "Dew",
+      "negative": false,
+      "predicate": "precedes",
+      "relation": "PRECEDES",
+      "reverse": false,
+      "right": "Frost",
+      "simple": true
+     },
+     "attribution": "none",
+     "checks": {
+      "quote_end": 1,
+      "quote_start": 1,
+      "transcription_match": true
+     },
+     "decision": "accept",
+     "edition": "manual fixture",
+     "end": 19,
+     "id": "inv-d1",
+     "modality": "asserted",
+     "object": "Frost",
+     "passage_id": "invalid-joins:same",
+     "polarity": "positive",
+     "quote": "Dew precedes frost.",
+     "reason": "The sentence directly affirms the relation.",
+     "reference": "fixture line 9",
+     "relation": "PRECEDES",
+     "review_status": "unreviewed",
+     "reviews": [],
+     "rule_id": "clause-v1",
+     "rule_version": 1,
+     "source_id": "fixture_synthetic",
+     "speaker": null,
+     "start": 0,
+     "subject": "Dew",
+     "version": 1
+    },
+    {
+     "analysis": {
+      "left": "Frost",
+      "negative": false,
+      "predicate": "precedes",
+      "relation": "PRECEDES",
+      "reverse": false,
+      "right": "Ice",
+      "simple": true
+     },
+     "attribution": "none",
+     "checks": {
+      "quote_end": 1,
+      "quote_start": 1,
+      "transcription_match": true
+     },
+     "decision": "accept",
+     "edition": "manual fixture",
+     "end": 39,
+     "id": "inv-d2",
+     "modality": "asserted",
+     "object": "Ice",
+     "passage_id": "invalid-joins:same",
+     "polarity": "positive",
+     "quote": "Frost precedes ice.",
+     "reason": "The sentence directly affirms the relation.",
+     "reference": "fixture line 9",
+     "relation": "PRECEDES",
+     "review_status": "unreviewed",
+     "reviews": [],
+     "rule_id": "clause-v1",
+     "rule_version": 1,
+     "source_id": "fixture_synthetic",
+     "speaker": null,
+     "start": 20,
+     "subject": "Frost",
+     "version": 1
+    },
+    {
+     "analysis": {
+      "left": "Rust",
+      "negative": false,
+      "predicate": "causes",
+      "relation": "CAUSES",
+      "reverse": false,
+      "right": "Decay",
+      "simple": true
+     },
+     "attribution": "none",
+     "checks": {
+      "quote_end": 1,
+      "quote_start": 1,
+      "transcription_match": true
+     },
+     "decision": "accept",
+     "edition": "manual fixture",
+     "end": 18,
+     "id": "inv-e1",
+     "modality": "asserted",
+     "object": "Decay",
+     "passage_id": "invalid-joins:p11",
+     "polarity": "positive",
+     "quote": "Rust causes decay.",
+     "reason": "The sentence directly affirms the relation.",
+     "reference": "fixture line 10",
+     "relation": "CAUSES",
+     "review_status": "unreviewed",
+     "reviews": [],
+     "rule_id": "clause-v1",
+     "rule_version": 1,
+     "source_id": "fixture_synthetic",
+     "speaker": null,
+     "start": 0,
+     "subject": "Rust",
+     "version": 1
+    },
+    {
+     "analysis": {
+      "left": "Decay",
+      "negative": false,
+      "predicate": "causes",
+      "relation": "CAUSES",
+      "reverse": false,
+      "right": "Collapse",
+      "simple": true
+     },
+     "attribution": "none",
+     "checks": {
+      "quote_end": 1,
+      "quote_start": 1,
+      "transcription_match": true
+     },
+     "decision": "accept",
+     "edition": "manual fixture",
+     "end": 22,
+     "id": "inv-e2",
+     "modality": "asserted",
+     "object": "Collapse",
+     "passage_id": "invalid-joins:p12",
+     "polarity": "positive",
+     "quote": "Decay causes collapse.",
+     "reason": "The sentence directly affirms the relation.",
+     "reference": "fixture line 11",
+     "relation": "CAUSES",
+     "review_status": "unreviewed",
+     "reviews": [],
+     "rule_id": "clause-v1",
+     "rule_version": 1,
+     "source_id": "fixture_synthetic",
+     "speaker": null,
+     "start": 0,
+     "subject": "Decay",
+     "version": 1
+    },
+    {
+     "analysis": {
+      "left": "Collapse",
+      "negative": false,
+      "predicate": "causes",
+      "relation": "CAUSES",
+      "reverse": false,
+      "right": "Dust",
+      "simple": true
+     },
+     "attribution": "none",
+     "checks": {
+      "quote_end": 1,
+      "quote_start": 1,
+      "transcription_match": true
+     },
+     "decision": "accept",
+     "edition": "manual fixture",
+     "end": 21,
+     "id": "inv-e3",
+     "modality": "asserted",
+     "object": "Dust",
+     "passage_id": "invalid-joins:p13",
+     "polarity": "positive",
+     "quote": "Collapse causes dust.",
+     "reason": "The sentence directly affirms the relation.",
+     "reference": "fixture line 12",
+     "relation": "CAUSES",
+     "review_status": "unreviewed",
+     "reviews": [],
+     "rule_id": "clause-v1",
+     "rule_version": 1,
+     "source_id": "fixture_synthetic",
+     "speaker": null,
+     "start": 0,
+     "subject": "Collapse",
+     "version": 1
+    },
+    {
+     "analysis": {
+      "left": "Ox",
+      "negative": false,
+      "predicate": "precedes",
+      "relation": "PRECEDES",
+      "reverse": false,
+      "right": "Cow",
+      "simple": true
+     },
+     "attribution": "none",
+     "checks": {
+      "quote_end": 1,
+      "quote_start": 1,
+      "transcription_match": true
+     },
+     "decision": "accept",
+     "edition": "manual fixture",
+     "end": 16,
+     "id": "inv-f1",
+     "modality": "asserted",
+     "object": "Cow",
+     "passage_id": "invalid-joins:p14",
+     "polarity": "positive",
+     "quote": "Ox precedes cow.",
+     "reason": "The sentence directly affirms the relation.",
+     "reference": "fixture line 13",
+     "relation": "PRECEDES",
+     "review_status": "unreviewed",
+     "reviews": [],
+     "rule_id": "clause-v1",
+     "rule_version": 1,
+     "source_id": "fixture_synthetic",
+     "speaker": null,
+     "start": 0,
+     "subject": "Ox",
+     "version": 1
+    },
+    {
+     "analysis": {
+      "left": "Cow",
+      "negative": false,
+      "predicate": "precedes",
+      "relation": "PRECEDES",
+      "reverse": false,
+      "right": "Calf",
+      "simple": true
+     },
+     "attribution": "none",
+     "checks": {
+      "quote_end": 1,
+      "quote_start": 1,
+      "transcription_match": true
+     },
+     "decision": "accept",
+     "edition": "manual fixture",
+     "end": 18,
+     "id": "inv-f2",
+     "modality": "asserted",
+     "object": "Calf",
+     "passage_id": "invalid-joins:p15",
+     "polarity": "positive",
+     "quote": "Cow precedes calf.",
+     "reason": "The sentence directly affirms the relation.",
+     "reference": "fixture line 14",
+     "relation": "PRECEDES",
+     "review_status": "unreviewed",
+     "reviews": [],
+     "rule_id": "clause-v1",
+     "rule_version": 1,
+     "source_id": "fixture_other",
+     "speaker": null,
+     "start": 0,
+     "subject": "Cow",
+     "version": 1
+    }
+   ],
+   "votes": [
+    {
+     "decision": "confirm",
+     "id": "inv-a1",
+     "quote": "Seed causes sprout.",
+     "reviewer": "Reviewer A",
+     "school": "Advaita"
+    },
+    {
+     "decision": "confirm",
+     "id": "inv-a2",
+     "quote": "Sprout precedes tree.",
+     "reviewer": "Reviewer A",
+     "school": "Advaita"
+    },
+    {
+     "decision": "confirm",
+     "id": "inv-a3",
+     "quote": "Tree causes fruit.",
+     "reviewer": "Reviewer A",
+     "school": "Advaita"
+    },
+    {
+     "decision": "confirm",
+     "id": "inv-b1",
+     "quote": "Mist causes rain.",
+     "reviewer": "Reviewer A",
+     "school": "Advaita"
+    },
+    {
+     "decision": "confirm",
+     "id": "inv-b3",
+     "quote": "Flood causes famine.",
+     "reviewer": "Reviewer A",
+     "school": "Advaita"
+    },
+    {
+     "decision": "confirm",
+     "id": "inv-c1",
+     "quote": "Ash precedes smoke.",
+     "reviewer": "Reviewer A",
+     "school": "Advaita"
+    },
+    {
+     "decision": "confirm",
+     "id": "inv-c2",
+     "quote": "Smoke precedes ash.",
+     "reviewer": "Reviewer A",
+     "school": "Advaita"
+    },
+    {
+     "decision": "confirm",
+     "id": "inv-d1",
+     "quote": "Dew precedes frost.",
+     "reviewer": "Reviewer A",
+     "school": "Advaita"
+    },
+    {
+     "decision": "confirm",
+     "id": "inv-d2",
+     "quote": "Frost precedes ice.",
+     "reviewer": "Reviewer A",
+     "school": "Advaita"
+    },
+    {
+     "decision": "confirm",
+     "id": "inv-e1",
+     "quote": "Rust causes decay.",
+     "reviewer": "Reviewer A",
+     "school": "Advaita"
+    },
+    {
+     "decision": "confirm",
+     "id": "inv-e3",
+     "quote": "Collapse causes dust.",
+     "reviewer": "Reviewer A",
+     "school": "Advaita"
+    },
+    {
+     "decision": "confirm",
+     "id": "inv-f1",
+     "quote": "Ox precedes cow.",
+     "reviewer": "Reviewer A",
+     "school": "Advaita"
+    },
+    {
+     "decision": "confirm",
+     "id": "inv-f2",
+     "quote": "Cow precedes calf.",
+     "reviewer": "Reviewer A",
+     "school": "Advaita"
+    },
+    {
+     "decision": "confirm",
+     "id": "inv-b2",
+     "quote": "Rain causes flood.",
+     "reviewer": "Reviewer A",
+     "school": "Samkhya"
+    },
+    {
+     "decision": "confirm",
+     "id": "inv-e2",
+     "quote": "Decay causes collapse.",
+     "reviewer": "Reviewer A",
+     "school": "Advaita"
+    },
+    {
+     "decision": "reject",
+     "id": "inv-e2",
+     "quote": "Decay causes collapse.",
+     "reviewer": "Reviewer B",
+     "school": "Advaita"
+    }
+   ]
+  },
+  {
+   "case": "part-of-cause-alternatives",
+   "expected": [
+    [
+     "fixture_synthetic",
+     "Advaita",
+     "entity:wheel",
+     "PART_OF_CAUSE",
+     "entity:motion",
+     [
+      "par-1",
+      "par-2"
+     ]
+    ],
+    [
+     "fixture_synthetic",
+     "Advaita",
+     "entity:wheel",
+     "PART_OF_CAUSE",
+     "entity:motion",
+     [
+      "par-3",
+      "par-4"
+     ]
+    ]
+   ],
+   "passages": {
+    "part-of-cause-alternatives:p1": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "part-of-cause-alternatives:p1",
+     "line_end": 1,
+     "line_start": 1,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 1",
+     "source_id": "fixture_synthetic",
+     "text": "Wheel is part of cart.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    },
+    "part-of-cause-alternatives:p2": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "part-of-cause-alternatives:p2",
+     "line_end": 2,
+     "line_start": 2,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 2",
+     "source_id": "fixture_synthetic",
+     "text": "Cart causes motion.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    },
+    "part-of-cause-alternatives:p3": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "part-of-cause-alternatives:p3",
+     "line_end": 3,
+     "line_start": 3,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 3",
+     "source_id": "fixture_synthetic",
+     "text": "Wheel is part of chariot.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    },
+    "part-of-cause-alternatives:p4": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "part-of-cause-alternatives:p4",
+     "line_end": 4,
+     "line_start": 4,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 4",
+     "source_id": "fixture_synthetic",
+     "text": "Chariot causes motion.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    },
+    "part-of-cause-alternatives:p5": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "part-of-cause-alternatives:p5",
+     "line_end": 5,
+     "line_start": 5,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 5",
+     "source_id": "fixture_synthetic",
+     "text": "Motion depends on force.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    },
+    "part-of-cause-alternatives:p6": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "part-of-cause-alternatives:p6",
+     "line_end": 6,
+     "line_start": 6,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 6",
+     "source_id": "fixture_synthetic",
+     "text": "Force is distinct from matter.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    }
+   },
+   "records": [
+    {
+     "analysis": {
+      "left": "Wheel",
+      "negative": false,
+      "predicate": "part_of",
+      "relation": "PART_OF",
+      "reverse": false,
+      "right": "Cart",
+      "simple": true
+     },
+     "attribution": "none",
+     "checks": {
+      "quote_end": 1,
+      "quote_start": 1,
+      "transcription_match": true
+     },
+     "decision": "accept",
+     "edition": "manual fixture",
+     "end": 22,
+     "id": "par-1",
+     "modality": "asserted",
+     "object": "Cart",
+     "passage_id": "part-of-cause-alternatives:p1",
+     "polarity": "positive",
+     "quote": "Wheel is part of cart.",
+     "reason": "The sentence directly affirms the relation.",
+     "reference": "fixture line 1",
+     "relation": "PART_OF",
+     "review_status": "unreviewed",
+     "reviews": [],
+     "rule_id": "clause-v1",
+     "rule_version": 1,
+     "source_id": "fixture_synthetic",
+     "speaker": null,
+     "start": 0,
+     "subject": "Wheel",
+     "version": 1
+    },
+    {
+     "analysis": {
+      "left": "Cart",
+      "negative": false,
+      "predicate": "causes",
+      "relation": "CAUSES",
+      "reverse": false,
+      "right": "Motion",
+      "simple": true
+     },
+     "attribution": "none",
+     "checks": {
+      "quote_end": 1,
+      "quote_start": 1,
+      "transcription_match": true
+     },
+     "decision": "accept",
+     "edition": "manual fixture",
+     "end": 19,
+     "id": "par-2",
+     "modality": "asserted",
+     "object": "Motion",
+     "passage_id": "part-of-cause-alternatives:p2",
+     "polarity": "positive",
+     "quote": "Cart causes motion.",
+     "reason": "The sentence directly affirms the relation.",
+     "reference": "fixture line 2",
+     "relation": "CAUSES",
+     "review_status": "unreviewed",
+     "reviews": [],
+     "rule_id": "clause-v1",
+     "rule_version": 1,
+     "source_id": "fixture_synthetic",
+     "speaker": null,
+     "start": 0,
+     "subject": "Cart",
+     "version": 1
+    },
+    {
+     "analysis": {
+      "left": "Wheel",
+      "negative": false,
+      "predicate": "part_of",
+      "relation": "PART_OF",
+      "reverse": false,
+      "right": "Chariot",
+      "simple": true
+     },
+     "attribution": "none",
+     "checks": {
+      "quote_end": 1,
+      "quote_start": 1,
+      "transcription_match": true
+     },
+     "decision": "accept",
+     "edition": "manual fixture",
+     "end": 25,
+     "id": "par-3",
+     "modality": "asserted",
+     "object": "Chariot",
+     "passage_id": "part-of-cause-alternatives:p3",
+     "polarity": "positive",
+     "quote": "Wheel is part of chariot.",
+     "reason": "The sentence directly affirms the relation.",
+     "reference": "fixture line 3",
+     "relation": "PART_OF",
+     "review_status": "unreviewed",
+     "reviews": [],
+     "rule_id": "clause-v1",
+     "rule_version": 1,
+     "source_id": "fixture_synthetic",
+     "speaker": null,
+     "start": 0,
+     "subject": "Wheel",
+     "version": 1
+    },
+    {
+     "analysis": {
+      "left": "Chariot",
+      "negative": false,
+      "predicate": "causes",
+      "relation": "CAUSES",
+      "reverse": false,
+      "right": "Motion",
+      "simple": true
+     },
+     "attribution": "none",
+     "checks": {
+      "quote_end": 1,
+      "quote_start": 1,
+      "transcription_match": true
+     },
+     "decision": "accept",
+     "edition": "manual fixture",
+     "end": 22,
+     "id": "par-4",
+     "modality": "asserted",
+     "object": "Motion",
+     "passage_id": "part-of-cause-alternatives:p4",
+     "polarity": "positive",
+     "quote": "Chariot causes motion.",
+     "reason": "The sentence directly affirms the relation.",
+     "reference": "fixture line 4",
+     "relation": "CAUSES",
+     "review_status": "unreviewed",
+     "reviews": [],
+     "rule_id": "clause-v1",
+     "rule_version": 1,
+     "source_id": "fixture_synthetic",
+     "speaker": null,
+     "start": 0,
+     "subject": "Chariot",
+     "version": 1
+    },
+    {
+     "analysis": {
+      "left": "Motion",
+      "negative": false,
+      "predicate": "depends_on",
+      "relation": "DEPENDS_ON",
+      "reverse": false,
+      "right": "Force",
+      "simple": true
+     },
+     "attribution": "none",
+     "checks": {
+      "quote_end": 1,
+      "quote_start": 1,
+      "transcription_match": true
+     },
+     "decision": "accept",
+     "edition": "manual fixture",
+     "end": 24,
+     "id": "par-5",
+     "modality": "asserted",
+     "object": "Force",
+     "passage_id": "part-of-cause-alternatives:p5",
+     "polarity": "positive",
+     "quote": "Motion depends on force.",
+     "reason": "The sentence directly affirms the relation.",
+     "reference": "fixture line 5",
+     "relation": "DEPENDS_ON",
+     "review_status": "unreviewed",
+     "reviews": [],
+     "rule_id": "clause-v1",
+     "rule_version": 1,
+     "source_id": "fixture_synthetic",
+     "speaker": null,
+     "start": 0,
+     "subject": "Motion",
+     "version": 1
+    },
+    {
+     "analysis": {
+      "left": "Force",
+      "negative": false,
+      "predicate": "is_distinct_from",
+      "relation": "IS_DISTINCT_FROM",
+      "reverse": false,
+      "right": "Matter",
+      "simple": true
+     },
+     "attribution": "none",
+     "checks": {
+      "quote_end": 1,
+      "quote_start": 1,
+      "transcription_match": true
+     },
+     "decision": "accept",
+     "edition": "manual fixture",
+     "end": 30,
+     "id": "par-6",
+     "modality": "asserted",
+     "object": "Matter",
+     "passage_id": "part-of-cause-alternatives:p6",
+     "polarity": "positive",
+     "quote": "Force is distinct from matter.",
+     "reason": "The sentence directly affirms the relation.",
+     "reference": "fixture line 6",
+     "relation": "IS_DISTINCT_FROM",
+     "review_status": "unreviewed",
+     "reviews": [],
+     "rule_id": "clause-v1",
+     "rule_version": 1,
+     "source_id": "fixture_synthetic",
+     "speaker": null,
+     "start": 0,
+     "subject": "Force",
+     "version": 1
+    }
+   ],
+   "votes": [
+    {
+     "decision": "confirm",
+     "id": "par-1",
+     "quote": "Wheel is part of cart.",
+     "reviewer": "Reviewer A",
+     "school": "Advaita"
+    },
+    {
+     "decision": "confirm",
+     "id": "par-2",
+     "quote": "Cart causes motion.",
+     "reviewer": "Reviewer A",
+     "school": "Advaita"
+    },
+    {
+     "decision": "confirm",
+     "id": "par-3",
+     "quote": "Wheel is part of chariot.",
+     "reviewer": "Reviewer A",
+     "school": "Advaita"
+    },
+    {
+     "decision": "confirm",
+     "id": "par-4",
+     "quote": "Chariot causes motion.",
+     "reviewer": "Reviewer A",
+     "school": "Advaita"
+    },
+    {
+     "decision": "confirm",
+     "id": "par-5",
+     "quote": "Motion depends on force.",
+     "reviewer": "Reviewer A",
+     "school": "Advaita"
+    },
+    {
+     "decision": "confirm",
+     "id": "par-6",
+     "quote": "Force is distinct from matter.",
+     "reviewer": "Reviewer A",
+     "school": "Advaita"
+    }
+   ]
+  },
+  {
+   "case": "direct-edges-only",
+   "expected": [],
+   "passages": {
+    "direct-edges-only:p1": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "direct-edges-only:p1",
+     "line_end": 1,
+     "line_start": 1,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 1",
+     "source_id": "fixture_synthetic",
+     "text": "Seed precedes sprout.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    },
+    "direct-edges-only:p2": {
+     "content_type": "translation",
+     "edition": "manual fixture",
+     "id": "direct-edges-only:p2",
+     "line_end": 2,
+     "line_start": 2,
+     "quality": "digital_transcription",
+     "quality_flags": [],
+     "reference": "fixture line 2",
+     "source_id": "fixture_synthetic",
+     "text": "Mist causes rain.",
+     "translator": "none",
+     "work": "Synthetic fixture"
+    }
+   },
+   "records": [
+    {
+     "analysis": {
+      "left": "Seed",
+      "negative": false,
+      "predicate": "precedes",
+      "relation": "PRECEDES",
+      "reverse": false,
+      "right": "Sprout",
+      "simple": true
+     },
+     "attribution": "none",
+     "checks": {
+      "quote_end": 1,
+      "quote_start": 1,
+      "transcription_match": true
+     },
+     "decision": "accept",
+     "edition": "manual fixture",
+     "end": 21,
+     "id": "dir-1",
+     "modality": "asserted",
+     "object": "Sprout",
+     "passage_id": "direct-edges-only:p1",
+     "polarity": "positive",
+     "quote": "Seed precedes sprout.",
+     "reason": "The sentence directly affirms the relation.",
+     "reference": "fixture line 1",
+     "relation": "PRECEDES",
+     "review_status": "unreviewed",
+     "reviews": [],
+     "rule_id": "clause-v1",
+     "rule_version": 1,
+     "source_id": "fixture_synthetic",
+     "speaker": null,
+     "start": 0,
+     "subject": "Seed",
+     "version": 1
+    },
+    {
+     "analysis": {
+      "left": "Mist",
+      "negative": false,
+      "predicate": "causes",
+      "relation": "CAUSES",
+      "reverse": false,
+      "right": "Rain",
+      "simple": true
+     },
+     "attribution": "none",
+     "checks": {
+      "quote_end": 1,
+      "quote_start": 1,
+      "transcription_match": true
+     },
+     "decision": "accept",
+     "edition": "manual fixture",
+     "end": 17,
+     "id": "dir-2",
+     "modality": "asserted",
+     "object": "Rain",
+     "passage_id": "direct-edges-only:p2",
+     "polarity": "positive",
+     "quote": "Mist causes rain.",
+     "reason": "The sentence directly affirms the relation.",
+     "reference": "fixture line 2",
+     "relation": "CAUSES",
+     "review_status": "unreviewed",
+     "reviews": [],
+     "rule_id": "clause-v1",
+     "rule_version": 1,
+     "source_id": "fixture_synthetic",
+     "speaker": null,
+     "start": 0,
+     "subject": "Mist",
+     "version": 1
+    }
+   ],
+   "votes": [
+    {
+     "decision": "confirm",
+     "id": "dir-1",
+     "quote": "Seed precedes sprout.",
+     "reviewer": "Reviewer A",
+     "school": "Advaita"
+    },
+    {
+     "decision": "confirm",
+     "id": "dir-2",
+     "quote": "Mist causes rain.",
+     "reviewer": "Reviewer A",
+     "school": "Advaita"
+    }
+   ]
+  }
+ ]
+}
