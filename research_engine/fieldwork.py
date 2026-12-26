@@ -1,57 +1,179 @@
-"""Extract clause-level relation records from population passage rows."""
+"""Extract verified clause-level relations and link adjacent sentence evidence."""
 
-from . import propositions as p
+import json
+from collections import defaultdict
+from string import whitespace
+
+from . import continuity, propositions as p, speech
 from .clause import parse
+from .corpus import digest
 from .relations import _record
-from .speech import contexts
 from .terminology import resolve
+
+
+_PROVENANCE = ("source_id", "work", "edition", "translator")
+_QUOTE_MARKS = "".join(p._QUOTE_PAIRS) + "".join(p._QUOTE_PAIRS.values())
+_GROUP_MARKS = "".join(p._GROUP_PAIRS) + "".join(p._GROUP_PAIRS.values())
+
+
+def _analysis_body(context):
+    body = context["body"].strip()
+    marks = (_QUOTE_MARKS if context["quoted"] else "") + (_GROUP_MARKS if context["grouped"] else "")
+    if not marks:
+        return body
+
+    body = body.lstrip(marks + whitespace)
+    # Retain sentence punctuation for parse(), especially the question guard.
+    core = body.rstrip(marks + whitespace + ".!?")
+    ending = "".join(char for char in body[len(core):] if char in ".!?")
+    return core + ending
+
+
+def _classify(context, analysis, material_issue):
+    quote = context["quote"]
+    left, right = analysis["left"], analysis["right"]
+    subject, obj = (right, left) if analysis["reverse"] else (left, right)
+
+    modality = "asserted"
+    if "?" in quote:
+        modality, reason = "questioned", "The relation occurs in a question."
+    elif context["quoted"] or p._REPORTED.search(quote):
+        modality, reason = "reported", "The relation occurs in quoted or reported speech."
+    elif p._HEDGE.search(quote) or p._CONDITIONAL.search(quote):
+        modality, reason = "uncertain", "The sentence qualifies the relation with a condition or hedge."
+    elif context["grouped"]:
+        reason = "Brackets make the relation's scope unclear."
+    elif material_issue:
+        reason = material_issue
+    elif not analysis["simple"] or left.casefold() in speech._PRONOUNS or right.casefold() in speech._PRONOUNS:
+        reason = "The sentence lacks a single simple relation between distinct arguments."
+    elif resolve(subject) == resolve(obj):
+        reason = "The arguments resolve to the same entity."
+    elif analysis["negative"]:
+        return None, None, "reject", "negative", modality, "The sentence directly negates the relation."
+    else:
+        return subject, obj, "accept", "positive", modality, "The sentence directly affirms the relation."
+
+    return None, None, "defer", "unknown", modality, reason
+
+
+def _link_record(previous, record, across, context, body, material_issue):
+    connection = continuity.link(previous, record, across)
+    if connection is None:
+        return
+    if connection["kind"] == "shared":
+        record["link"] = connection
+        return
+
+    analysis = record["analysis"]
+    resolved = parse(connection["subject"] + body[len(analysis["left"]):])
+    if resolved is None or resolved["predicate"] != analysis["predicate"] or resolved["reverse"]:
+        return
+    subject, obj, decision, polarity, modality, _ = _classify(context, resolved, material_issue)
+    if decision != "accept":
+        return
+
+    identity = json.dumps(
+        dict(previous_id=connection["previous_id"], current_id=record["id"],
+             subject=subject, relation=record["relation"], object=obj),
+        sort_keys=True, separators=(",", ":"), ensure_ascii=False,
+    )
+    record.update(
+        subject=subject, object=obj, decision=decision, polarity=polarity, modality=modality,
+        reason="The sentence affirms the relation with the preceding sentence's object as its subject.",
+        id=digest(identity.encode("utf-8")), link=connection,
+    )
+
+
+def _record_key(record):
+    subject, obj = record["subject"], record["object"]
+    return (
+        record["passage_id"], record["start"], record["end"], record["relation"], record["analysis"]["reverse"],
+        resolve(subject) if subject is not None else None, resolve(obj) if obj is not None else None,
+        record["polarity"],
+    )
+
+
+def extract_passage(row, verifier, previous=None):
+    """Return verified records and the accepted record for the final sentence, if any."""
+    if not isinstance(row, dict) or not isinstance(row.get("text"), str):
+        raise ValueError("row must be a passage dict with text")
+
+    material_issue = p._material_issue(row)
+    records = {}
+    for index, context in enumerate(speech.contexts(row["text"])):
+        body = _analysis_body(context)
+        analysis = parse(body)
+        if analysis is None:
+            previous = None
+            continue
+
+        classification = _classify(context, analysis, material_issue)
+        record = _record(row, verifier, context["start"], context["end"], context["quote"],
+                         analysis["relation"], "clause-v1", classification)
+        record["analysis"] = analysis
+        record["speaker"] = context["speaker"]
+        _link_record(previous, record, index == 0, context, body, material_issue)
+
+        record = records.setdefault(_record_key(record), record)
+        previous = record if record["decision"] == "accept" else None
+
+    return list(records.values()), previous if records else None
 
 
 def extract(row, verifier):
     """Return verified clause-v1 records in passage order."""
-    if not isinstance(row, dict) or "text" not in row:
-        raise ValueError("row must be a passage dict with text")
-
-    material_issue = p._material_issue(row)
-    records = []
-    for context in contexts(row["text"]):
-        analysis = parse(context["body"])
-        if analysis is None:
-            continue
-
-        left, right = analysis["left"], analysis["right"]
-        subject, obj = (right, left) if analysis["reverse"] else (left, right)
-        quote = context["quote"]
-
-        decision, polarity, modality = "defer", "unknown", "asserted"
-        if "?" in quote:
-            modality, reason = "questioned", "The relation occurs in a question."
-        elif context["quoted"] or p._REPORTED.search(quote):
-            modality, reason = "reported", "The relation occurs in quoted or reported speech."
-        elif p._HEDGE.search(quote) or p._CONDITIONAL.search(quote):
-            modality, reason = "uncertain", "The sentence qualifies the relation with a condition or hedge."
-        elif context["grouped"]:
-            reason = "Brackets make the relation's scope unclear."
-        elif material_issue:
-            reason = material_issue
-        elif not analysis["simple"]:
-            reason = "The sentence lacks a single simple relation between distinct arguments."
-        elif resolve(subject) == resolve(obj):
-            reason = "The arguments resolve to the same entity."
-        elif analysis["negative"]:
-            decision, polarity = "reject", "negative"
-            reason = "The sentence directly negates the relation."
-        else:
-            decision, polarity = "accept", "positive"
-            reason = "The sentence directly affirms the relation."
-
-        if decision != "accept":
-            subject = obj = None
-        classification = (subject, obj, decision, polarity, modality, reason)
-        record = _record(row, verifier, context["start"], context["end"], quote,
-                         analysis["relation"], "clause-v1", classification)
-        record["analysis"] = analysis
-        record["speaker"] = context["speaker"]
-        records.append(record)
-
+    records, _ = extract_passage(row, verifier)
     return records
+
+
+def _line_range(row):
+    start, end = row.get("line_start"), row.get("line_end")
+    if type(start) is int and type(end) is int and 1 <= start <= end:
+        return start, end
+    return None
+
+
+def predecessor_ids(passages):
+    """Map each passage to its preceding passage at an unambiguous contiguous boundary."""
+    if not isinstance(passages, dict):
+        raise ValueError("passages must be a dict of passage IDs to rows")
+
+    predecessors = dict.fromkeys(passages)
+    groups = defaultdict(list)
+    for pid, row in passages.items():
+        if not isinstance(pid, str) or not isinstance(row, dict) or row.get("id") != pid:
+            raise ValueError("each passage must be a row keyed by its ID")
+        location = _line_range(row)
+        provenance = tuple(row.get(field) for field in _PROVENANCE)
+        if location and all(isinstance(value, str) and value.strip() for value in provenance):
+            groups[provenance].append((*location, pid))
+
+    for ranges in groups.values():
+        ranges.sort()
+        max_end = 0
+        previous = None
+        for index, (start, end, pid) in enumerate(ranges):
+            # Check both sides, including ranges nested inside an earlier range.
+            overlaps_next = index + 1 < len(ranges) and ranges[index + 1][0] <= end
+            unambiguous = start > max_end and not overlaps_next
+            if unambiguous and not p._material_issue(passages[pid]):
+                if previous is not None and start == max_end + 1:
+                    predecessors[pid] = previous
+                previous = pid
+            else:
+                previous = None
+            max_end = max(max_end, end)
+    return predecessors
+
+
+def extract_all(passages, verifier):
+    """Extract in source order for continuity and return records in passage ID order."""
+    predecessors = predecessor_ids(passages)
+    tails = {}
+    records_by_passage = {}
+    for pid in sorted(passages, key=lambda pid: (_line_range(passages[pid]) or (0, 0), pid)):
+        records_by_passage[pid], tails[pid] = extract_passage(
+            passages[pid], verifier, tails.get(predecessors[pid]),
+        )
+    return [record for pid in sorted(records_by_passage) for record in records_by_passage[pid]]
