@@ -6,7 +6,7 @@ from . import corpus, judgments, terminology
 
 
 _TRIPLE_FIELDS = ("subject", "relation", "object")
-_CORRECTION_RELATIONS = ("PRECEDES", "CAUSES", "PART_OF")
+_CORRECTION_RELATIONS = ("PRECEDES", "CAUSES", "PART_OF", "DEPENDS_ON", "IS_DISTINCT_FROM")
 
 
 def _corrected_triple(vote):
