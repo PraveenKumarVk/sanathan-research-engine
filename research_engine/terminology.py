@@ -16,11 +16,25 @@ CANONICAL_MAP = {
     "purusha": "purusha",
     "śiva": "shiva",
     "shiva": "shiva",
+    "māyā": "maya",
+    "maya": "maya",
+    "mokṣa": "moksha",
+    "moksha": "moksha",
+    "moksa": "moksha",
+    "dharma": "dharma",
+    "dharmaḥ": "dharma",
+    "viṣṇu": "vishnu",
+    "vishnu": "vishnu",
+    "visnu": "vishnu",
 }
 
 
 def resolve(text) -> str:
     """Return a canonical entity ID for a known spelling or the original ID."""
+    if not isinstance(text, str):
+        raise ValueError("resolve requires a string")
+    if not text.strip():
+        raise ValueError("resolve requires non-empty text")
     entity_result = entity_id(text)
     suffix = entity_result.removeprefix("entity:")
     canonical = CANONICAL_MAP.get(unicodedata.normalize("NFC", suffix))
