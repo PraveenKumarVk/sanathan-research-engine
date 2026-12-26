@@ -7,7 +7,7 @@ from .propositions import _MARK, _QUOTE_PAIRS, _context, _sentence_spans
 
 _SPEECH_CUE = re.compile(
     r"\b(?P<name>[^\W\d_]+(?:[-‐‑'’][^\W\d_]+)*)\s+"
-    r"(?i:said|says|spake)\b\s*[:,]?\s*"
+    r"(?i:said|says|spake|replied|answered|asked|spoke)\b\s*[:,]?\s*"
     rf"(?P<opener>[{re.escape(''.join(_QUOTE_PAIRS))}])?"
 )
 _PRONOUNS = frozenset("""
