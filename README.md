@@ -152,6 +152,47 @@ The graph accumulates study evidence and review history across runs. The report 
 
 Proof chains use confirmed temporal claims within the same source ID and known school. An unknown school excludes the claim from derivation, and opposing directions in one scope are flagged for review as potential conflicts. Temporal order alone cannot establish causation. Cross-work recurrence is a lead for review and may reflect shared wording or textual dependence. Comparisons present the reviewer's stated method, finding, limitation and category. A local quotation or abstract check verifies the supplied text. Interpretation, edition accuracy and empirical support require independent review.
 
+## Build and review the Research Atlas
+
+```sh
+python3 -m research_engine build corpus.db --corpus hindu_scriptures_v1
+python3 -m research_engine.atlas corpus.db --corpus hindu_scriptures_v1 > candidates.json
+python3 -m research_engine.atlas corpus.db --votes votes.json > reviewed-atlas.json
+python3 -m research_engine.atlas corpus.db --votes votes.json --queries queries.json \
+  --html atlas.html > atlas.json
+```
+
+Use the same corpus directory for the build and Atlas runs. Both commands default to the bundled `hindu_scriptures_v1` corpus. Atlas verifies that the index matches the corpus and checks eligible passages against their local transcriptions. In `candidates.json`, use `graph.records` to find an accepted candidate, inspect its passage in `graph.passages`, and copy its ID and exact quote into a vote. Use the canonical subject and object IDs from `graph.edges` in hypothesis queries.
+
+Each optional input is a UTF-8 JSON array.
+
+| Flag | Array contents |
+|---|---|
+| `--votes votes.json` | Objects with nonblank strings `id`, `quote`, `reviewer`, `school`, and `decision` (`confirm` or `reject`). Vote only on accepted records and copy the exact quote. Each reviewer may vote once per record, and all votes on that record must agree on the school. |
+| `--queries queries.json` | Objects with the five nonblank string selectors `source_id`, `school`, `subject`, `relation`, and `object`. Use distinct canonical entity IDs for subject and object. Valid relations are `PRECEDES`, `CAUSES`, `PART_OF`, `CAUSE_THEN_ORDER`, and `PART_OF_CAUSE`. |
+| `--heldout heldout.json` | Unique record IDs in packet order. The records must have no review votes. |
+| `--ratings ratings.json` | Objects with `id`, `reviewer`, `label` (`valid`, `invalid`, or `unsure`), and a nonblank `note`. Supply `--heldout` and one rating from each of the same two reviewers for every packet item. |
+
+Atlas prints sorted-key UTF-8 JSON with the graph, proofs, query and assessment pairs in input order, and up to ten research leads. The optional HTML workspace contains the graph, proofs, assessments, and leads. The destination directory must exist, and the file must be distinct from the inputs, including symlink and hardlink aliases. Atlas writes HTML after validation and leaves opening it to the reader. Input errors exit with status 2 and a diagnostic on stderr.
+
+Atlas extracts explicit relations from eligible translations. It skips unverified OCR, mixed or secondary content, and duplicate verse or sutra references. A wording match establishes a candidate for review. Proofs use confirmed edges with a school attribution, within one source and school. Two-step proofs require distinct passages and use only temporal chaining, cause followed by temporal order, or part-of followed by cause. Temporal order alone cannot establish causation. Query assessments report support and alternatives within this graph, where a reversed `PRECEDES` can count as counterevidence. An unresolved query leaves the claim open. Leads are questions for further research, and transcription checks leave edition accuracy and interpretation to reviewers.
+
+### P13 independent scholarly evaluation
+
+1. Before tuning, an independent coordinator reserves unseen passages outside the development cases and records the sampling and exclusion criteria. Keep those passages out of rule development and review votes. Freeze the code, index, and corpus snapshot before producing the held-out record IDs from the reserved passages.
+2. Generate the packet with the command below. The coordinator privately distributes only `evaluation.packet` and access to the cited sources to two independent scholars. The full Atlas JSON and HTML contain extraction and review information and stay with the coordinator.
+3. Collect each scholar's judgments separately before either scholar sees the other's labels. Document each scholar's qualifications and record the labels, notes, disagreements, and exclusions. Keep the original judgments for scoring.
+4. Run the scoring command after both sets of ratings arrive. Report aggregate and per-relation results, including sample sizes, agreement, disagreements, exclusions, and precision and recall denominators. Scoring excludes disagreements and any item marked `unsure`. Per-relation results can be obtained by scoring matching subsets of the held-out IDs and ratings. Candidate-only recall measures agreed-valid records accepted by the rules among the packet's agreed-valid candidates. It cannot count valid relations for which extraction produced no record. Estimating passage-level recall would require independent annotation of the reserved passages. Never invent participants or results.
+
+```sh
+python3 -m research_engine.atlas corpus.db --votes votes.json \
+  --heldout heldout.json > atlas-packet-run.json
+python3 -m research_engine.atlas corpus.db --votes votes.json \
+  --heldout heldout.json --ratings ratings.json > atlas-evaluation-run.json
+```
+
+Without `--heldout`, the JSON's `packet` and `evaluation` are null. With `--heldout`, the packet is also available under `evaluation.packet`. When ratings are supplied, `evaluation.score` includes counts, precision and recall, with null for ratios whose denominators are zero.
+
 ## Inspect a standalone search
 
 To see a new search, run the following commands and open `search.html` in a browser. The file works offline. Each stage shows its query, ordering, top candidates and decisions. Follow a result number to inspect the original passage, context, source lines, translator, license and quality flags.
