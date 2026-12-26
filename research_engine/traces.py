@@ -2,7 +2,8 @@
 
 from copy import deepcopy
 
-from research_engine.inference import derive
+from .inference import derive
+from .paths import three
 
 
 def trace(edges, records):
@@ -11,18 +12,14 @@ def trace(edges, records):
         return []
 
     proofs = derive(edges)
-    if not proofs:
-        return []
+    by_edge_id = {edge["id"]: edge for edge in edges}
+    proofs.extend(three(list(by_edge_id.values())))
+    proofs.sort(key=lambda proof: proof["steps"])
 
     # Build lookup by original_id
     by_original_id = {}
     for record in records:
         by_original_id[record["id"]] = record
-
-    # Build lookup by edge id
-    by_edge_id = {}
-    for edge in edges:
-        by_edge_id[edge["id"]] = edge
 
     result = []
     for proof in proofs:
