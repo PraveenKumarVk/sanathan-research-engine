@@ -1,6 +1,6 @@
 """Derive restricted multi-step proofs from confirmed, school-attributed edges."""
 
-_RELATIONS = {"PRECEDES", "CAUSES", "PART_OF"}
+_RELATIONS = {"PRECEDES", "CAUSES", "PART_OF", "DEPENDS_ON", "IS_DISTINCT_FROM"}
 _COMPOSITIONS = {
     ("PRECEDES", "PRECEDES"): "PRECEDES",
     ("CAUSES", "PRECEDES"): "CAUSE_THEN_ORDER",
