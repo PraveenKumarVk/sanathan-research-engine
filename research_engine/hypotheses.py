@@ -1,6 +1,6 @@
 def assess(proofs, source_id, school, subject, relation, object):
     """Return support, alternatives and status for one directed hypothesis."""
-    valid_relations = {"PRECEDES", "CAUSES", "PART_OF", "CAUSE_THEN_ORDER", "PART_OF_CAUSE"}
+    valid_relations = {"PRECEDES", "CAUSES", "PART_OF", "CAUSE_THEN_ORDER", "PART_OF_CAUSE", "DEPENDS_ON", "IS_DISTINCT_FROM", "CAUSAL_PATH"}
 
     if not isinstance(source_id, str) or source_id.strip() == "":
         raise ValueError("source_id must be a nonblank string")
