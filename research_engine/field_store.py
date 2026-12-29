@@ -12,7 +12,7 @@ from .corpus import digest
 
 _APPLICATION_ID = 0x4641544C  # FATL
 _SCHEMA_VERSION = 1
-_EXTRACTION_VERSION = 2
+_EXTRACTION_VERSION = 3
 
 _SCHEMA = {
     "passages": """CREATE TABLE passages (
