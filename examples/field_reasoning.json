@@ -1,0 +1,181 @@
+{
+  "extraction": [],
+  "reasoning": [
+    {
+      "case": "arnold-gita-manual-causal-path",
+      "passages": {
+        "bhagavad_gita_arnold:576-576": {
+          "id": "bhagavad_gita_arnold:576-576",
+          "source_id": "bhagavad_gita_arnold",
+          "reference": "Chapter II, source line 576 (manual fragment)",
+          "line_start": 576,
+          "line_end": 576,
+          "quality_flags": [],
+          "text": "Attraction; from attraction grows desire,",
+          "work": "Bhagavad Gita",
+          "edition": "1885 poetic translation",
+          "translator": "Edwin Arnold",
+          "quality": "digital_transcription",
+          "content_type": "translation"
+        },
+        "bhagavad_gita_arnold:577-577": {
+          "id": "bhagavad_gita_arnold:577-577",
+          "source_id": "bhagavad_gita_arnold",
+          "reference": "Chapter II, source line 577 (manual fragment)",
+          "line_start": 577,
+          "line_end": 577,
+          "quality_flags": [],
+          "text": "Desire flames to fierce passion, passion breeds",
+          "work": "Bhagavad Gita",
+          "edition": "1885 poetic translation",
+          "translator": "Edwin Arnold",
+          "quality": "digital_transcription",
+          "content_type": "translation"
+        },
+        "bhagavad_gita_arnold:578-578": {
+          "id": "bhagavad_gita_arnold:578-578",
+          "source_id": "bhagavad_gita_arnold",
+          "reference": "Chapter II, source line 578 (manual fragment)",
+          "line_start": 578,
+          "line_end": 578,
+          "quality_flags": [],
+          "text": "Recklessness; then the memory--all betrayed--",
+          "work": "Bhagavad Gita",
+          "edition": "1885 poetic translation",
+          "translator": "Edwin Arnold",
+          "quality": "digital_transcription",
+          "content_type": "translation"
+        }
+      },
+      "records": [
+        {
+          "id": "arnold-gita-manual-576",
+          "version": 1,
+          "rule_id": "manual-interpretation-v1",
+          "rule_version": 1,
+          "passage_id": "bhagavad_gita_arnold:576-576",
+          "reference": "Chapter II, source line 576 (manual fragment)",
+          "source_id": "bhagavad_gita_arnold",
+          "edition": "1885 poetic translation",
+          "attribution": "Edwin Arnold",
+          "quote": "from attraction grows desire",
+          "start": 12,
+          "end": 40,
+          "subject": "attraction",
+          "relation": "CAUSES",
+          "object": "desire",
+          "polarity": "positive",
+          "modality": "asserted",
+          "decision": "accept",
+          "reason": "Illustrative interpretive decision. The wording describes desire growing from attraction.",
+          "checks": {
+            "quote_start": 576,
+            "quote_end": 576,
+            "transcription_match": true
+          },
+          "reviews": [],
+          "review_status": "unreviewed",
+          "analysis": null,
+          "speaker": null
+        },
+        {
+          "id": "arnold-gita-manual-577",
+          "version": 1,
+          "rule_id": "manual-interpretation-v1",
+          "rule_version": 1,
+          "passage_id": "bhagavad_gita_arnold:577-577",
+          "reference": "Chapter II, source line 577 (manual fragment)",
+          "source_id": "bhagavad_gita_arnold",
+          "edition": "1885 poetic translation",
+          "attribution": "Edwin Arnold",
+          "quote": "Desire flames to fierce passion",
+          "start": 0,
+          "end": 31,
+          "subject": "Desire",
+          "relation": "CAUSES",
+          "object": "passion",
+          "polarity": "positive",
+          "modality": "asserted",
+          "decision": "accept",
+          "reason": "Illustrative interpretive decision. The link uses the noun passion within fierce passion.",
+          "checks": {
+            "quote_start": 577,
+            "quote_end": 577,
+            "transcription_match": true
+          },
+          "reviews": [],
+          "review_status": "unreviewed",
+          "analysis": null,
+          "speaker": null
+        },
+        {
+          "id": "arnold-gita-manual-578",
+          "version": 1,
+          "rule_id": "manual-interpretation-v1",
+          "rule_version": 1,
+          "passage_id": "bhagavad_gita_arnold:578-578",
+          "reference": "Chapter II, source line 578 (manual fragment)",
+          "source_id": "bhagavad_gita_arnold",
+          "edition": "1885 poetic translation",
+          "attribution": "Edwin Arnold",
+          "quote": "Recklessness",
+          "start": 0,
+          "end": 12,
+          "subject": "passion",
+          "relation": "CAUSES",
+          "object": "Recklessness",
+          "polarity": "positive",
+          "modality": "asserted",
+          "decision": "accept",
+          "reason": "Illustrative interpretive decision. The preceding line ends with 'passion breeds' and this line supplies its object.",
+          "checks": {
+            "quote_start": 578,
+            "quote_end": 578,
+            "transcription_match": true
+          },
+          "reviews": [],
+          "review_status": "unreviewed",
+          "analysis": null,
+          "speaker": null
+        }
+      ],
+      "votes": [
+        {
+          "id": "arnold-gita-manual-576",
+          "quote": "from attraction grows desire",
+          "reviewer": "Illustrative demo",
+          "school": "Illustrative reading",
+          "decision": "confirm"
+        },
+        {
+          "id": "arnold-gita-manual-577",
+          "quote": "Desire flames to fierce passion",
+          "reviewer": "Illustrative demo",
+          "school": "Illustrative reading",
+          "decision": "confirm"
+        },
+        {
+          "id": "arnold-gita-manual-578",
+          "quote": "Recklessness",
+          "reviewer": "Illustrative demo",
+          "school": "Illustrative reading",
+          "decision": "confirm"
+        }
+      ],
+      "expected": [
+        [
+          "bhagavad_gita_arnold",
+          "Illustrative reading",
+          "entity:attraction",
+          "CAUSAL_PATH",
+          "entity:recklessness",
+          [
+            "arnold-gita-manual-576",
+            "arnold-gita-manual-577",
+            "arnold-gita-manual-578"
+          ]
+        ]
+      ]
+    }
+  ]
+}
