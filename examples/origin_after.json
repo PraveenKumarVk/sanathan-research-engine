@@ -1,0 +1,1518 @@
+{
+  "cases": [
+    {
+      "id": "D01",
+      "conclusion": "Insufficient evidence to decide between readings.",
+      "ids": [
+        "mahabharata_ganguli_v3:65876-65915",
+        "mahabharata_ganguli_v3:73270-73309",
+        "mahabharata_ganguli_v3:46510-46537",
+        "mahabharata_ganguli_v2:11648-11671",
+        "mahabharata_ganguli_v3:69494-69523",
+        "mahabharata_ganguli_v2:10716-10745",
+        "mahabharata_ganguli_v3:68920-68954",
+        "mahabharata_ganguli_v3:42868-42896",
+        "mahabharata_ganguli_v2:10742-10768",
+        "mahabharata_ganguli_v3:58410-58435",
+        "mahabharata_ganguli_v3:46183-46211",
+        "mahabharata_ganguli_v1:56365-56392",
+        "mahabharata_ganguli_v3:52944-52971",
+        "mahabharata_ganguli_v3:46662-46691",
+        "mahabharata_ganguli_v3:45641-45668",
+        "mahabharata_ganguli_v3:68720-68751",
+        "mahabharata_ganguli_v3:45826-45859",
+        "mahabharata_ganguli_v4:29130-29150"
+      ],
+      "proposed": [
+        "Space"
+      ],
+      "clauses": {
+        "mahabharata_ganguli_v3:45641-45668": [
+          {
+            "quote": "When primordial matter produces\nexistences through the action of the primal energy, the universe with all\nits potencies begins to flow from it.",
+            "subject": "When primordial matter",
+            "predicate": "produces",
+            "object": "existences through the action of the primal energy, the universe with all\nits potencies begins to flow from it",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "production",
+            "flags": [
+              "ambiguous"
+            ],
+            "start": 38,
+            "end": 181,
+            "checks": {
+              "quote_start": 45641,
+              "quote_end": 45643,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "After the same manner,\nprimordial matter produces thousands of existent things.",
+            "subject": "After the same manner,\nprimordial matter",
+            "predicate": "produces",
+            "object": "thousands of existent things",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "production",
+            "flags": [
+              "ambiguous"
+            ],
+            "start": 259,
+            "end": 338,
+            "checks": {
+              "quote_start": 45644,
+              "quote_end": 45645,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "The Understanding\nproduces Consciousness.",
+            "subject": "The Understanding",
+            "predicate": "produces",
+            "object": "Consciousness",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "production",
+            "flags": [],
+            "start": 480,
+            "end": 521,
+            "checks": {
+              "quote_start": 45647,
+              "quote_end": 45648,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "From Consciousness proceeds Space.",
+            "subject": "Consciousness",
+            "predicate": "proceeds",
+            "object": "Space",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "origin",
+            "flags": [],
+            "start": 522,
+            "end": 556,
+            "checks": {
+              "quote_start": 45648,
+              "quote_end": 45648,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "From Space\nproceeds Wind.",
+            "subject": "Space",
+            "predicate": "proceeds",
+            "object": "Wind",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "origin",
+            "flags": [],
+            "start": 557,
+            "end": 582,
+            "checks": {
+              "quote_start": 45648,
+              "quote_end": 45649,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "From the Wind proceeds Heat.",
+            "subject": "the Wind",
+            "predicate": "proceeds",
+            "object": "Heat",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "origin",
+            "flags": [],
+            "start": 583,
+            "end": 611,
+            "checks": {
+              "quote_start": 45649,
+              "quote_end": 45649,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "From Heat proceeds Water",
+            "subject": "Heat",
+            "predicate": "proceeds",
+            "object": "Water",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "origin",
+            "flags": [],
+            "start": 612,
+            "end": 636,
+            "checks": {
+              "quote_start": 45649,
+              "quote_end": 45649,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "D02",
+      "conclusion": "Insufficient evidence to decide between readings.",
+      "ids": [
+        "mahabharata_ganguli_v3:45641-45668",
+        "mahabharata_ganguli_v3:45889-45918",
+        "mahabharata_ganguli_v4:30077-30089",
+        "mahabharata_ganguli_v4:35355-35390",
+        "mahabharata_ganguli_v3:45709-45738",
+        "mahabharata_ganguli_v4:30853-30880",
+        "mahabharata_ganguli_v4:31014-31042",
+        "mahabharata_ganguli_v3:57727-57758",
+        "mahabharata_ganguli_v3:68818-68856",
+        "mahabharata_ganguli_v2:26362-26393",
+        "mahabharata_ganguli_v4:30743-30772",
+        "mahabharata_ganguli_v3:57611-57639"
+      ],
+      "proposed": [],
+      "clauses": {
+        "mahabharata_ganguli_v3:45641-45668": [
+          {
+            "quote": "When primordial matter produces\nexistences through the action of the primal energy, the universe with all\nits potencies begins to flow from it.",
+            "subject": "When primordial matter",
+            "predicate": "produces",
+            "object": "existences through the action of the primal energy, the universe with all\nits potencies begins to flow from it",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "production",
+            "flags": [
+              "ambiguous"
+            ],
+            "start": 38,
+            "end": 181,
+            "checks": {
+              "quote_start": 45641,
+              "quote_end": 45643,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "After the same manner,\nprimordial matter produces thousands of existent things.",
+            "subject": "After the same manner,\nprimordial matter",
+            "predicate": "produces",
+            "object": "thousands of existent things",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "production",
+            "flags": [
+              "ambiguous"
+            ],
+            "start": 259,
+            "end": 338,
+            "checks": {
+              "quote_start": 45644,
+              "quote_end": 45645,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "The Understanding\nproduces Consciousness.",
+            "subject": "The Understanding",
+            "predicate": "produces",
+            "object": "Consciousness",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "production",
+            "flags": [],
+            "start": 480,
+            "end": 521,
+            "checks": {
+              "quote_start": 45647,
+              "quote_end": 45648,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "From Consciousness proceeds Space.",
+            "subject": "Consciousness",
+            "predicate": "proceeds",
+            "object": "Space",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "origin",
+            "flags": [],
+            "start": 522,
+            "end": 556,
+            "checks": {
+              "quote_start": 45648,
+              "quote_end": 45648,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "From Space\nproceeds Wind.",
+            "subject": "Space",
+            "predicate": "proceeds",
+            "object": "Wind",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "origin",
+            "flags": [],
+            "start": 557,
+            "end": 582,
+            "checks": {
+              "quote_start": 45648,
+              "quote_end": 45649,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "From the Wind proceeds Heat.",
+            "subject": "the Wind",
+            "predicate": "proceeds",
+            "object": "Heat",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "origin",
+            "flags": [],
+            "start": 583,
+            "end": 611,
+            "checks": {
+              "quote_start": 45649,
+              "quote_end": 45649,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "From Heat proceeds Water",
+            "subject": "Heat",
+            "predicate": "proceeds",
+            "object": "Water",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "origin",
+            "flags": [],
+            "start": 612,
+            "end": 636,
+            "checks": {
+              "quote_start": 45649,
+              "quote_end": 45649,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "D03",
+      "conclusion": "Insufficient evidence to decide between readings.",
+      "ids": [
+        "mahabharata_ganguli_v3:44818-44840",
+        "mahabharata_ganguli_v2:25295-25322",
+        "mahabharata_ganguli_v2:26444-26471",
+        "mahabharata_ganguli_v1:42911-42937",
+        "mahabharata_ganguli_v2:26416-26447",
+        "mahabharata_ganguli_v2:57739-57770",
+        "mahabharata_ganguli_v3:71521-71559",
+        "mahabharata_ganguli_v1:48169-48196",
+        "mahabharata_ganguli_v2:25816-25846"
+      ],
+      "proposed": [],
+      "clauses": {
+        "mahabharata_ganguli_v3:44818-44840": [],
+        "mahabharata_ganguli_v2:26416-26447": []
+      }
+    },
+    {
+      "id": "D04",
+      "conclusion": "Insufficient evidence to decide between readings.",
+      "ids": [
+        "mahabharata_ganguli_v3:65876-65915",
+        "mahabharata_ganguli_v3:73270-73309",
+        "mahabharata_ganguli_v3:46510-46537",
+        "mahabharata_ganguli_v2:11648-11671",
+        "mahabharata_ganguli_v3:69494-69523",
+        "mahabharata_ganguli_v2:10716-10745",
+        "mahabharata_ganguli_v3:68920-68954",
+        "mahabharata_ganguli_v3:42868-42896",
+        "mahabharata_ganguli_v2:10742-10768",
+        "mahabharata_ganguli_v3:58410-58435",
+        "mahabharata_ganguli_v3:46183-46211",
+        "mahabharata_ganguli_v1:56365-56392",
+        "mahabharata_ganguli_v3:52944-52971",
+        "mahabharata_ganguli_v3:46662-46691"
+      ],
+      "proposed": [],
+      "clauses": {
+        "mahabharata_ganguli_v3:68463-68501": []
+      }
+    },
+    {
+      "id": "D05",
+      "conclusion": "Insufficient evidence to decide between readings.",
+      "ids": [
+        "mahabharata_ganguli_v1:38068-38084",
+        "mahabharata_ganguli_v2:10765-10791",
+        "mahabharata_ganguli_v2:10742-10768",
+        "mahabharata_ganguli_v2:10788-10814",
+        "mahabharata_ganguli_v3:68409-68438",
+        "mahabharata_ganguli_v2:2214-2234",
+        "mahabharata_ganguli_v3:5023-5049",
+        "mahabharata_ganguli_v3:50117-50144",
+        "mahabharata_ganguli_v2:37094-37128",
+        "mahabharata_ganguli_v3:36994-37023"
+      ],
+      "proposed": [],
+      "clauses": {
+        "mahabharata_ganguli_v3:45709-45738": []
+      }
+    },
+    {
+      "id": "D06",
+      "conclusion": "Insufficient evidence to decide between readings.",
+      "ids": [
+        "mahabharata_ganguli_v3:48539-48566",
+        "mahabharata_ganguli_v3:63188-63214",
+        "mahabharata_ganguli_v1:880-912",
+        "mahabharata_ganguli_v4:26864-26895",
+        "mahabharata_ganguli_v4:29087-29100",
+        "mahabharata_ganguli_v2:37094-37128",
+        "mahabharata_ganguli_v3:54846-54874",
+        "mahabharata_ganguli_v3:71521-71559",
+        "mahabharata_ganguli_v2:23566-23597"
+      ],
+      "proposed": [],
+      "clauses": {
+        "mahabharata_ganguli_v3:45592-45620": []
+      }
+    },
+    {
+      "id": "D07",
+      "conclusion": "Insufficient evidence to decide between readings.",
+      "ids": [
+        "mahabharata_ganguli_v2:36668-36713",
+        "mahabharata_ganguli_v3:48354-48383",
+        "mahabharata_ganguli_v4:30743-30772",
+        "mahabharata_ganguli_v3:49952-49980",
+        "mahabharata_ganguli_v3:54743-54774",
+        "mahabharata_ganguli_v3:36994-37023",
+        "mahabharata_ganguli_v2:23566-23597",
+        "mahabharata_ganguli_v3:45641-45668",
+        "mahabharata_ganguli_v1:48006-48032"
+      ],
+      "proposed": [
+        "Wind"
+      ],
+      "clauses": {
+        "mahabharata_ganguli_v3:48354-48383": [
+          {
+            "quote": "From Space, by modification, arises the bearer of all scents, viz., the\npure and mighty Wind.",
+            "subject": "Space, by modification,",
+            "predicate": "arises",
+            "object": "the bearer of all scents, viz., the\npure and mighty Wind",
+            "speaker": "Vyasa",
+            "decision": "unreviewed",
+            "kind": "origin",
+            "flags": [
+              "ambiguous"
+            ],
+            "start": 802,
+            "end": 895,
+            "checks": {
+              "quote_start": 48367,
+              "quote_end": 48368,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "From Light, by modification,\narises Water having Taste for its attribute.",
+            "subject": "Light, by modification,",
+            "predicate": "arises",
+            "object": "Water having Taste for its attribute",
+            "speaker": "Vyasa",
+            "decision": "unreviewed",
+            "kind": "origin",
+            "flags": [
+              "ambiguous"
+            ],
+            "start": 1123,
+            "end": 1196,
+            "checks": {
+              "quote_start": 48371,
+              "quote_end": 48372,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          }
+        ],
+        "mahabharata_ganguli_v3:45641-45668": [
+          {
+            "quote": "When primordial matter produces\nexistences through the action of the primal energy, the universe with all\nits potencies begins to flow from it.",
+            "subject": "When primordial matter",
+            "predicate": "produces",
+            "object": "existences through the action of the primal energy, the universe with all\nits potencies begins to flow from it",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "production",
+            "flags": [
+              "ambiguous"
+            ],
+            "start": 38,
+            "end": 181,
+            "checks": {
+              "quote_start": 45641,
+              "quote_end": 45643,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "After the same manner,\nprimordial matter produces thousands of existent things.",
+            "subject": "After the same manner,\nprimordial matter",
+            "predicate": "produces",
+            "object": "thousands of existent things",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "production",
+            "flags": [
+              "ambiguous"
+            ],
+            "start": 259,
+            "end": 338,
+            "checks": {
+              "quote_start": 45644,
+              "quote_end": 45645,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "The Understanding\nproduces Consciousness.",
+            "subject": "The Understanding",
+            "predicate": "produces",
+            "object": "Consciousness",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "production",
+            "flags": [],
+            "start": 480,
+            "end": 521,
+            "checks": {
+              "quote_start": 45647,
+              "quote_end": 45648,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "From Consciousness proceeds Space.",
+            "subject": "Consciousness",
+            "predicate": "proceeds",
+            "object": "Space",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "origin",
+            "flags": [],
+            "start": 522,
+            "end": 556,
+            "checks": {
+              "quote_start": 45648,
+              "quote_end": 45648,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "From Space\nproceeds Wind.",
+            "subject": "Space",
+            "predicate": "proceeds",
+            "object": "Wind",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "origin",
+            "flags": [],
+            "start": 557,
+            "end": 582,
+            "checks": {
+              "quote_start": 45648,
+              "quote_end": 45649,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "From the Wind proceeds Heat.",
+            "subject": "the Wind",
+            "predicate": "proceeds",
+            "object": "Heat",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "origin",
+            "flags": [],
+            "start": 583,
+            "end": 611,
+            "checks": {
+              "quote_start": 45649,
+              "quote_end": 45649,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "From Heat proceeds Water",
+            "subject": "Heat",
+            "predicate": "proceeds",
+            "object": "Water",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "origin",
+            "flags": [],
+            "start": 612,
+            "end": 636,
+            "checks": {
+              "quote_start": 45649,
+              "quote_end": 45649,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "D08",
+      "conclusion": "Insufficient evidence to decide between readings.",
+      "ids": [
+        "mahabharata_ganguli_v1:48006-48032",
+        "mahabharata_ganguli_v3:45641-45668",
+        "mahabharata_ganguli_v4:34501-34515",
+        "mahabharata_ganguli_v1:36762-36789",
+        "mahabharata_ganguli_v2:24181-24209",
+        "mahabharata_ganguli_v3:16649-16661",
+        "mahabharata_ganguli_v4:30853-30880",
+        "mahabharata_ganguli_v3:73236-73275",
+        "mahabharata_ganguli_v2:13452-13480",
+        "mahabharata_ganguli_v1:15990-16013",
+        "mahabharata_ganguli_v4:35355-35390",
+        "mahabharata_ganguli_v4:28797-28819",
+        "mahabharata_ganguli_v3:16031-16062"
+      ],
+      "proposed": [],
+      "clauses": {
+        "mahabharata_ganguli_v3:48354-48383": [
+          {
+            "quote": "From Space, by modification, arises the bearer of all scents, viz., the\npure and mighty Wind.",
+            "subject": "Space, by modification,",
+            "predicate": "arises",
+            "object": "the bearer of all scents, viz., the\npure and mighty Wind",
+            "speaker": "Vyasa",
+            "decision": "unreviewed",
+            "kind": "origin",
+            "flags": [
+              "ambiguous"
+            ],
+            "start": 802,
+            "end": 895,
+            "checks": {
+              "quote_start": 48367,
+              "quote_end": 48368,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "From Light, by modification,\narises Water having Taste for its attribute.",
+            "subject": "Light, by modification,",
+            "predicate": "arises",
+            "object": "Water having Taste for its attribute",
+            "speaker": "Vyasa",
+            "decision": "unreviewed",
+            "kind": "origin",
+            "flags": [
+              "ambiguous"
+            ],
+            "start": 1123,
+            "end": 1196,
+            "checks": {
+              "quote_start": 48371,
+              "quote_end": 48372,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          }
+        ],
+        "mahabharata_ganguli_v2:36668-36713": [],
+        "mahabharata_ganguli_v3:45641-45668": [
+          {
+            "quote": "When primordial matter produces\nexistences through the action of the primal energy, the universe with all\nits potencies begins to flow from it.",
+            "subject": "When primordial matter",
+            "predicate": "produces",
+            "object": "existences through the action of the primal energy, the universe with all\nits potencies begins to flow from it",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "production",
+            "flags": [
+              "ambiguous"
+            ],
+            "start": 38,
+            "end": 181,
+            "checks": {
+              "quote_start": 45641,
+              "quote_end": 45643,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "After the same manner,\nprimordial matter produces thousands of existent things.",
+            "subject": "After the same manner,\nprimordial matter",
+            "predicate": "produces",
+            "object": "thousands of existent things",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "production",
+            "flags": [
+              "ambiguous"
+            ],
+            "start": 259,
+            "end": 338,
+            "checks": {
+              "quote_start": 45644,
+              "quote_end": 45645,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "The Understanding\nproduces Consciousness.",
+            "subject": "The Understanding",
+            "predicate": "produces",
+            "object": "Consciousness",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "production",
+            "flags": [],
+            "start": 480,
+            "end": 521,
+            "checks": {
+              "quote_start": 45647,
+              "quote_end": 45648,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "From Consciousness proceeds Space.",
+            "subject": "Consciousness",
+            "predicate": "proceeds",
+            "object": "Space",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "origin",
+            "flags": [],
+            "start": 522,
+            "end": 556,
+            "checks": {
+              "quote_start": 45648,
+              "quote_end": 45648,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "From Space\nproceeds Wind.",
+            "subject": "Space",
+            "predicate": "proceeds",
+            "object": "Wind",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "origin",
+            "flags": [],
+            "start": 557,
+            "end": 582,
+            "checks": {
+              "quote_start": 45648,
+              "quote_end": 45649,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "From the Wind proceeds Heat.",
+            "subject": "the Wind",
+            "predicate": "proceeds",
+            "object": "Heat",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "origin",
+            "flags": [],
+            "start": 583,
+            "end": 611,
+            "checks": {
+              "quote_start": 45649,
+              "quote_end": 45649,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "From Heat proceeds Water",
+            "subject": "Heat",
+            "predicate": "proceeds",
+            "object": "Water",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "origin",
+            "flags": [],
+            "start": 612,
+            "end": 636,
+            "checks": {
+              "quote_start": 45649,
+              "quote_end": 45649,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "D09",
+      "conclusion": "Insufficient evidence to decide between readings.",
+      "ids": [
+        "mahabharata_ganguli_v2:25651-25659",
+        "mahabharata_ganguli_v4:28823-28853",
+        "mahabharata_ganguli_v4:29057-29090",
+        "mahabharata_ganguli_v3:56795-56823",
+        "mahabharata_ganguli_v3:68595-68627",
+        "mahabharata_ganguli_v3:36994-37023",
+        "mahabharata_ganguli_v3:57853-57879",
+        "mahabharata_ganguli_v4:23537-23568",
+        "mahabharata_ganguli_v3:49006-49034",
+        "mahabharata_ganguli_v3:45641-45668",
+        "mahabharata_ganguli_v3:45889-45918",
+        "mahabharata_ganguli_v3:40728-40758"
+      ],
+      "proposed": [],
+      "clauses": {
+        "mahabharata_ganguli_v3:45173-45202": []
+      }
+    },
+    {
+      "id": "D10",
+      "conclusion": "Insufficient evidence to decide between readings.",
+      "ids": [
+        "mahabharata_ganguli_v4:2649-2674",
+        "mahabharata_ganguli_v3:74421-74454",
+        "mahabharata_ganguli_v3:43359-43365",
+        "mahabharata_ganguli_v3:48498-48509",
+        "mahabharata_ganguli_v4:26829-26867",
+        "mahabharata_ganguli_v3:48380-48407",
+        "mahabharata_ganguli_v4:3608-3634",
+        "mahabharata_ganguli_v4:2218-2244",
+        "mahabharata_ganguli_v1:314-344",
+        "mahabharata_ganguli_v3:71722-71758",
+        "mahabharata_ganguli_v2:26099-26131",
+        "mahabharata_ganguli_v3:67556-67587",
+        "mahabharata_ganguli_v4:35322-35358"
+      ],
+      "proposed": [],
+      "clauses": {
+        "mahabharata_ganguli_v3:58072-58100": [],
+        "mahabharata_ganguli_v4:21693-21719": []
+      }
+    },
+    {
+      "id": "D11",
+      "conclusion": "Insufficient evidence to decide between readings.",
+      "ids": [
+        "mahabharata_ganguli_v4:3943-3968",
+        "mahabharata_ganguli_v3:63864-63895",
+        "mahabharata_ganguli_v4:37376-37404",
+        "mahabharata_ganguli_v1:46593-46620",
+        "mahabharata_ganguli_v4:39536-39563",
+        "mahabharata_ganguli_v3:36994-37023",
+        "mahabharata_ganguli_v3:16649-16661",
+        "mahabharata_ganguli_v1:15990-16013",
+        "mahabharata_ganguli_v1:20843-20872",
+        "mahabharata_ganguli_v1:19631-19660"
+      ],
+      "proposed": [],
+      "clauses": {}
+    },
+    {
+      "id": "D12",
+      "conclusion": "Insufficient evidence to decide between readings.",
+      "ids": [
+        "mahabharata_ganguli_v4:30900-30925",
+        "mahabharata_ganguli_v4:30142-30172",
+        "mahabharata_ganguli_v4:29820-29831",
+        "mahabharata_ganguli_v4:30716-30739",
+        "mahabharata_ganguli_v4:30990-31018",
+        "mahabharata_ganguli_v3:67417-67454"
+      ],
+      "proposed": [],
+      "clauses": {
+        "mahabharata_ganguli_v4:30900-30925": []
+      }
+    },
+    {
+      "id": "D13",
+      "conclusion": "Insufficient evidence to decide between readings.",
+      "ids": [
+        "mahabharata_ganguli_v3:47600-47626",
+        "mahabharata_ganguli_v4:23842-23870",
+        "mahabharata_ganguli_v4:19250-19278",
+        "mahabharata_ganguli_v4:7123-7135",
+        "mahabharata_ganguli_v4:27052-27099",
+        "mahabharata_ganguli_v3:16626-16652",
+        "mahabharata_ganguli_v3:46441-46468",
+        "mahabharata_ganguli_v1:15990-16013",
+        "mahabharata_ganguli_v3:16649-16661",
+        "mahabharata_ganguli_v3:37370-37396"
+      ],
+      "proposed": [],
+      "clauses": {
+        "mahabharata_ganguli_v1:853-883": []
+      }
+    },
+    {
+      "id": "D14",
+      "conclusion": "Insufficient evidence to decide between readings.",
+      "ids": [
+        "mahabharata_ganguli_v3:48275-48303",
+        "mahabharata_ganguli_v3:48563-48568",
+        "mahabharata_ganguli_v3:48300-48326",
+        "mahabharata_ganguli_v1:37190-37218",
+        "mahabharata_ganguli_v4:16714-16742",
+        "mahabharata_ganguli_v3:16649-16661",
+        "mahabharata_ganguli_v4:16115-16143",
+        "mahabharata_ganguli_v1:51355-51381",
+        "mahabharata_ganguli_v2:11623-11651",
+        "mahabharata_ganguli_v3:71521-71559"
+      ],
+      "proposed": [],
+      "clauses": {
+        "mahabharata_ganguli_v3:48300-48326": [],
+        "mahabharata_ganguli_v2:25968-25995": []
+      }
+    },
+    {
+      "id": "D15",
+      "conclusion": "Insufficient evidence to decide between readings.",
+      "ids": [
+        "bhagavad_gita_arnold:2559-2576",
+        "bhagavad_gita_arnold:594-627",
+        "bhagavad_gita_arnold:1490-1508",
+        "bhagavad_gita_arnold:2449-2456",
+        "bhagavad_gita_arnold:1047-1078",
+        "bhagavad_gita_arnold:881-925",
+        "bhagavad_gita_arnold:3310-3327",
+        "bhagavad_gita_arnold:1396-1450"
+      ],
+      "proposed": [],
+      "clauses": {
+        "bhagavad_gita_arnold:1444-1495": []
+      }
+    },
+    {
+      "id": "D16",
+      "conclusion": "Insufficient evidence to decide between readings.",
+      "ids": [
+        "mahabharata_ganguli_v3:47600-47626",
+        "mahabharata_ganguli_v4:23842-23870",
+        "mahabharata_ganguli_v4:19250-19278",
+        "mahabharata_ganguli_v4:7123-7135",
+        "mahabharata_ganguli_v4:27052-27099",
+        "mahabharata_ganguli_v1:15990-16013",
+        "mahabharata_ganguli_v3:16649-16661",
+        "mahabharata_ganguli_v3:67417-67454",
+        "mahabharata_ganguli_v3:35336-35363",
+        "mahabharata_ganguli_v3:42945-42978"
+      ],
+      "proposed": [],
+      "clauses": {
+        "mahabharata_ganguli_v3:22767-22793": []
+      }
+    },
+    {
+      "id": "D17",
+      "conclusion": "Insufficient evidence to decide between readings.",
+      "ids": [
+        "mahabharata_ganguli_v4:2649-2674",
+        "mahabharata_ganguli_v3:74421-74454",
+        "mahabharata_ganguli_v3:43359-43365",
+        "mahabharata_ganguli_v3:48498-48509",
+        "mahabharata_ganguli_v4:26829-26867",
+        "mahabharata_ganguli_v3:48380-48407",
+        "mahabharata_ganguli_v4:3608-3634",
+        "mahabharata_ganguli_v4:2218-2244",
+        "mahabharata_ganguli_v1:314-344",
+        "mahabharata_ganguli_v3:71722-71758",
+        "mahabharata_ganguli_v2:26099-26131",
+        "mahabharata_ganguli_v3:67556-67587",
+        "mahabharata_ganguli_v4:35322-35358"
+      ],
+      "proposed": [],
+      "clauses": {
+        "mahabharata_ganguli_v3:42945-42978": []
+      }
+    },
+    {
+      "id": "D18",
+      "conclusion": "Insufficient evidence to decide between readings.",
+      "ids": [
+        "yoga_sutras_johnston:2977-2981",
+        "yoga_sutras_johnston:2944-2980",
+        "yoga_sutras_johnston:3359-3374",
+        "yoga_sutras_johnston:1179-1192",
+        "yoga_sutras_johnston:2580-2590",
+        "yoga_sutras_johnston:1812-1846",
+        "yoga_sutras_johnston:2190-2222",
+        "yoga_sutras_johnston:3122-3143"
+      ],
+      "proposed": [],
+      "clauses": {}
+    },
+    {
+      "id": "D19",
+      "conclusion": "Insufficient evidence to decide between readings.",
+      "ids": [
+        "mahabharata_ganguli_v3:46510-46537",
+        "mahabharata_ganguli_v3:46487-46513",
+        "mahabharata_ganguli_v3:68889-68924",
+        "mahabharata_ganguli_v3:68624-68659",
+        "mahabharata_ganguli_v3:73786-73819",
+        "mahabharata_ganguli_v2:37094-37128",
+        "mahabharata_ganguli_v2:11623-11651",
+        "mahabharata_ganguli_v1:20843-20872",
+        "mahabharata_ganguli_v1:32217-32243"
+      ],
+      "proposed": [],
+      "clauses": {
+        "mahabharata_ganguli_v3:46510-46537": []
+      }
+    },
+    {
+      "id": "D20",
+      "conclusion": "Insufficient evidence to decide between readings.",
+      "ids": [
+        "mahabharata_ganguli_v4:34777-34825",
+        "mahabharata_ganguli_v3:68920-68954",
+        "mahabharata_ganguli_v3:52472-52496",
+        "mahabharata_ganguli_v3:46487-46513",
+        "mahabharata_ganguli_v3:67783-67822",
+        "mahabharata_ganguli_v2:37094-37128",
+        "mahabharata_ganguli_v3:49006-49034",
+        "mahabharata_ganguli_v3:71521-71559",
+        "mahabharata_ganguli_v3:73236-73275"
+      ],
+      "proposed": [],
+      "clauses": {
+        "mahabharata_ganguli_v3:68920-68954": []
+      }
+    },
+    {
+      "id": "D21",
+      "conclusion": "Insufficient evidence to decide between readings.",
+      "ids": [
+        "mahabharata_ganguli_v4:38041-38073",
+        "mahabharata_ganguli_v3:25565-25593",
+        "mahabharata_ganguli_v2:10152-10183",
+        "mahabharata_ganguli_v4:34777-34825",
+        "mahabharata_ganguli_v3:22810-22838",
+        "mahabharata_ganguli_v2:2214-2234",
+        "mahabharata_ganguli_v3:5023-5049",
+        "mahabharata_ganguli_v3:50117-50144",
+        "mahabharata_ganguli_v2:37094-37128",
+        "mahabharata_ganguli_v3:36994-37023"
+      ],
+      "proposed": [],
+      "clauses": {
+        "mahabharata_ganguli_v1:49165-49191": []
+      }
+    },
+    {
+      "id": "D22",
+      "conclusion": "Insufficient evidence to decide between readings.",
+      "ids": [
+        "mahabharata_ganguli_v1:45682-45710",
+        "mahabharata_ganguli_v4:35180-35221",
+        "mahabharata_ganguli_v3:58446-58472",
+        "mahabharata_ganguli_v3:45641-45668",
+        "mahabharata_ganguli_v3:72114-72142",
+        "mahabharata_ganguli_v1:32047-32075",
+        "mahabharata_ganguli_v3:16649-16661",
+        "mahabharata_ganguli_v4:25592-25629",
+        "mahabharata_ganguli_v1:15990-16013"
+      ],
+      "proposed": [],
+      "clauses": {
+        "mahabharata_ganguli_v1:45682-45710": []
+      }
+    },
+    {
+      "id": "D23",
+      "conclusion": "Insufficient evidence to decide between readings.",
+      "ids": [
+        "bhagavad_gita_arnold:1652-1672",
+        "bhagavad_gita_arnold:1221-1265",
+        "bhagavad_gita_arnold:2449-2456",
+        "bhagavad_gita_arnold:2559-2576",
+        "bhagavad_gita_arnold:1490-1508",
+        "bhagavad_gita_arnold:3310-3327",
+        "bhagavad_gita_arnold:594-627",
+        "bhagavad_gita_arnold:1047-1078",
+        "bhagavad_gita_arnold:758-790",
+        "bhagavad_gita_arnold:920-959"
+      ],
+      "proposed": [],
+      "clauses": {
+        "bhagavad_gita_arnold:1444-1495": [],
+        "bhagavad_gita_arnold:2461-2516": []
+      }
+    },
+    {
+      "id": "D24",
+      "conclusion": "Insufficient evidence to decide between readings.",
+      "ids": [
+        "mahabharata_ganguli_v3:45641-45668",
+        "mahabharata_ganguli_v3:40755-40784",
+        "mahabharata_ganguli_v2:10209-10239",
+        "mahabharata_ganguli_v4:35385-35424",
+        "mahabharata_ganguli_v3:45173-45202",
+        "mahabharata_ganguli_v2:13352-13379",
+        "mahabharata_ganguli_v3:26094-26122",
+        "mahabharata_ganguli_v3:16649-16661",
+        "mahabharata_ganguli_v4:28823-28853",
+        "mahabharata_ganguli_v3:49976-49998",
+        "mahabharata_ganguli_v4:35355-35390"
+      ],
+      "proposed": [],
+      "clauses": {
+        "mahabharata_ganguli_v3:45173-45202": []
+      }
+    },
+    {
+      "id": "D25",
+      "conclusion": "Insufficient evidence to decide between readings.",
+      "ids": [
+        "brahma_sutras_ramanuja_thibaut:4929-4956",
+        "brahma_sutras_ramanuja_thibaut:3745-3777",
+        "brahma_sutras_ramanuja_thibaut:1634-1665",
+        "brahma_sutras_shankara_thibaut1:13915-13944",
+        "yoga_sutras_johnston:1527-1545",
+        "brahma_sutras_ramanuja_thibaut:1349-1382",
+        "brahma_sutras_ramanuja_thibaut:1234-1267",
+        "brahma_sutras_ramanuja_thibaut:3928-3957",
+        "brahma_sutras_shankara_thibaut1:10599-10628",
+        "brahma_sutras_ramanuja_thibaut:1916-1953",
+        "brahma_sutras_ramanuja_thibaut:2686-2714",
+        "brahma_sutras_ramanuja_thibaut:2711-2736",
+        "yoga_sutras_johnston:234-243",
+        "brahma_sutras_ramanuja_thibaut:18924-18950",
+        "brahma_sutras_ramanuja_thibaut:17790-17834",
+        "mahabharata_ganguli_v3:45641-45668",
+        "brahma_sutras_shankara_thibaut1:18138-18169",
+        "mahabharata_ganguli_v3:68720-68751",
+        "yoga_vasistha_mitra_v2p2:2091-2127",
+        "brahma_sutras_ramanuja_thibaut:1324-1352"
+      ],
+      "proposed": [],
+      "clauses": {
+        "mahabharata_ganguli_v3:45641-45668": [
+          {
+            "quote": "When primordial matter produces\nexistences through the action of the primal energy, the universe with all\nits potencies begins to flow from it.",
+            "subject": "When primordial matter",
+            "predicate": "produces",
+            "object": "existences through the action of the primal energy, the universe with all\nits potencies begins to flow from it",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "production",
+            "flags": [
+              "ambiguous"
+            ],
+            "start": 38,
+            "end": 181,
+            "checks": {
+              "quote_start": 45641,
+              "quote_end": 45643,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "After the same manner,\nprimordial matter produces thousands of existent things.",
+            "subject": "After the same manner,\nprimordial matter",
+            "predicate": "produces",
+            "object": "thousands of existent things",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "production",
+            "flags": [
+              "ambiguous"
+            ],
+            "start": 259,
+            "end": 338,
+            "checks": {
+              "quote_start": 45644,
+              "quote_end": 45645,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "The Understanding\nproduces Consciousness.",
+            "subject": "The Understanding",
+            "predicate": "produces",
+            "object": "Consciousness",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "production",
+            "flags": [],
+            "start": 480,
+            "end": 521,
+            "checks": {
+              "quote_start": 45647,
+              "quote_end": 45648,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "From Consciousness proceeds Space.",
+            "subject": "Consciousness",
+            "predicate": "proceeds",
+            "object": "Space",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "origin",
+            "flags": [],
+            "start": 522,
+            "end": 556,
+            "checks": {
+              "quote_start": 45648,
+              "quote_end": 45648,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "From Space\nproceeds Wind.",
+            "subject": "Space",
+            "predicate": "proceeds",
+            "object": "Wind",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "origin",
+            "flags": [],
+            "start": 557,
+            "end": 582,
+            "checks": {
+              "quote_start": 45648,
+              "quote_end": 45649,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "From the Wind proceeds Heat.",
+            "subject": "the Wind",
+            "predicate": "proceeds",
+            "object": "Heat",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "origin",
+            "flags": [],
+            "start": 583,
+            "end": 611,
+            "checks": {
+              "quote_start": 45649,
+              "quote_end": 45649,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "From Heat proceeds Water",
+            "subject": "Heat",
+            "predicate": "proceeds",
+            "object": "Water",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "origin",
+            "flags": [],
+            "start": 612,
+            "end": 636,
+            "checks": {
+              "quote_start": 45649,
+              "quote_end": 45649,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "D26",
+      "conclusion": "Insufficient evidence to decide between readings.",
+      "ids": [
+        "mahabharata_ganguli_v2:37548-37594",
+        "mahabharata_ganguli_v2:37588-37629",
+        "mahabharata_ganguli_v3:46464-46491",
+        "mahabharata_ganguli_v4:7538-7569",
+        "mahabharata_ganguli_v3:42992-43023",
+        "mahabharata_ganguli_v3:45641-45668",
+        "mahabharata_ganguli_v3:68210-68251",
+        "mahabharata_ganguli_v1:25849-25879",
+        "mahabharata_ganguli_v3:68950-68991",
+        "mahabharata_ganguli_v3:16649-16661"
+      ],
+      "proposed": [],
+      "clauses": {
+        "mahabharata_ganguli_v3:45641-45668": [
+          {
+            "quote": "When primordial matter produces\nexistences through the action of the primal energy, the universe with all\nits potencies begins to flow from it.",
+            "subject": "When primordial matter",
+            "predicate": "produces",
+            "object": "existences through the action of the primal energy, the universe with all\nits potencies begins to flow from it",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "production",
+            "flags": [
+              "ambiguous"
+            ],
+            "start": 38,
+            "end": 181,
+            "checks": {
+              "quote_start": 45641,
+              "quote_end": 45643,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "After the same manner,\nprimordial matter produces thousands of existent things.",
+            "subject": "After the same manner,\nprimordial matter",
+            "predicate": "produces",
+            "object": "thousands of existent things",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "production",
+            "flags": [
+              "ambiguous"
+            ],
+            "start": 259,
+            "end": 338,
+            "checks": {
+              "quote_start": 45644,
+              "quote_end": 45645,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "The Understanding\nproduces Consciousness.",
+            "subject": "The Understanding",
+            "predicate": "produces",
+            "object": "Consciousness",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "production",
+            "flags": [],
+            "start": 480,
+            "end": 521,
+            "checks": {
+              "quote_start": 45647,
+              "quote_end": 45648,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "From Consciousness proceeds Space.",
+            "subject": "Consciousness",
+            "predicate": "proceeds",
+            "object": "Space",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "origin",
+            "flags": [],
+            "start": 522,
+            "end": 556,
+            "checks": {
+              "quote_start": 45648,
+              "quote_end": 45648,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "From Space\nproceeds Wind.",
+            "subject": "Space",
+            "predicate": "proceeds",
+            "object": "Wind",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "origin",
+            "flags": [],
+            "start": 557,
+            "end": 582,
+            "checks": {
+              "quote_start": 45648,
+              "quote_end": 45649,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "From the Wind proceeds Heat.",
+            "subject": "the Wind",
+            "predicate": "proceeds",
+            "object": "Heat",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "origin",
+            "flags": [],
+            "start": 583,
+            "end": 611,
+            "checks": {
+              "quote_start": 45649,
+              "quote_end": 45649,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          },
+          {
+            "quote": "From Heat proceeds Water",
+            "subject": "Heat",
+            "predicate": "proceeds",
+            "object": "Water",
+            "speaker": "The preceptor",
+            "decision": "unreviewed",
+            "kind": "origin",
+            "flags": [],
+            "start": 612,
+            "end": 636,
+            "checks": {
+              "quote_start": 45649,
+              "quote_end": 45649,
+              "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+              "transcription_match": true
+            }
+          }
+        ],
+        "mahabharata_ganguli_v3:45049-45076": []
+      }
+    },
+    {
+      "id": "D27",
+      "conclusion": "Insufficient evidence to decide between readings.",
+      "ids": [
+        "mahabharata_ganguli_v3:45592-45620",
+        "mahabharata_ganguli_v4:21306-21333",
+        "mahabharata_ganguli_v3:62449-62474",
+        "mahabharata_ganguli_v2:15896-15924",
+        "mahabharata_ganguli_v3:62325-62352",
+        "mahabharata_ganguli_v3:48300-48326",
+        "mahabharata_ganguli_v3:48563-48568",
+        "mahabharata_ganguli_v2:25968-25995",
+        "mahabharata_ganguli_v1:47050-47078",
+        "mahabharata_ganguli_v1:46452-46478",
+        "mahabharata_ganguli_v3:57000-57030",
+        "mahabharata_ganguli_v4:2649-2674",
+        "mahabharata_ganguli_v4:3920-3946",
+        "mahabharata_ganguli_v2:30262-30278"
+      ],
+      "proposed": [],
+      "clauses": {
+        "mahabharata_ganguli_v3:45592-45620": []
+      }
+    },
+    {
+      "id": "D28",
+      "conclusion": "Insufficient evidence to decide between readings.",
+      "ids": [
+        "brahma_sutras_ramanuja_thibaut:15244-15270",
+        "brahma_sutras_ramanuja_thibaut:7413-7440",
+        "brahma_sutras_ramanuja_thibaut:7437-7463",
+        "upanishads_paramananda:1416-1468",
+        "upanishads_paramananda:1381-1419",
+        "mahabharata_ganguli_v2:37094-37128",
+        "brahma_sutras_shankara_thibaut1:17236-17267",
+        "brahma_sutras_ramanuja_thibaut:2036-2073"
+      ],
+      "proposed": [],
+      "clauses": {
+        "upanishads_paramananda:521-557": []
+      }
+    },
+    {
+      "id": "D29",
+      "conclusion": "Insufficient evidence to decide between readings.",
+      "ids": [
+        "brahma_sutras_ramanuja_thibaut:19012-19049",
+        "brahma_sutras_shankara_thibaut1:17640-17672",
+        "brahma_sutras_ramanuja_thibaut:6681-6710",
+        "brahma_sutras_ramanuja_thibaut:18972-19015",
+        "brahma_sutras_ramanuja_thibaut:6707-6734",
+        "brahma_sutras_shankara_thibaut1:17320-17352",
+        "yoga_sutras_johnston:2484-2500",
+        "brahma_sutras_shankara_thibaut1:17291-17324"
+      ],
+      "proposed": [],
+      "clauses": {}
+    },
+    {
+      "id": "D30",
+      "conclusion": "Insufficient evidence to decide between readings.",
+      "ids": [
+        "yoga_vasistha_mitra_v3p2:8644-8682",
+        "yoga_vasistha_mitra_v4p1:22217-22253",
+        "yoga_vasistha_mitra_v3p2:6451-6485",
+        "yoga_vasistha_mitra_v2p1:8776-8812",
+        "yoga_vasistha_mitra_v4p1:1315-1356",
+        "yoga_vasistha_mitra_v4p2:22548-22582",
+        "yoga_vasistha_mitra_v4p2:12898-12936",
+        "yoga_vasistha_mitra_v2p1:3310-3352",
+        "yoga_vasistha_mitra_v3p2:21865-21888"
+      ],
+      "proposed": [],
+      "clauses": {
+        "yoga_vasistha_mitra_v2p2:10145-10188": [],
+        "yoga_vasistha_mitra_v3p2:11443-11476": []
+      }
+    }
+  ],
+  "totals": {
+    "before": {
+      "found": 13,
+      "expected": 36,
+      "counter_found": 0,
+      "counter_expected": 1,
+      "duplicates": 0,
+      "abstentions": 30
+    },
+    "after": {
+      "found": 16,
+      "expected": 36,
+      "counter_found": 0,
+      "counter_expected": 1,
+      "duplicates": 0,
+      "abstentions": 28
+    }
+  }
+}

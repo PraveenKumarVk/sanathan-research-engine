@@ -500,3 +500,27 @@ python3 -m tests.proposition_metrics
 The diagnostic matches accepted subject, object and both offsets exactly. An abstention is a case with at least one `defer` and zero `accept` decisions. The digital miss was a comparison whose subject contains a comma-delimited modifier. The mixed and OCR groups have zero accepted predictions and zero labeled positives, so both ratios are undefined. The 20 local synthetic cases use a stand-in verifier that checks only quote presence. These measurements describe the fixture and leave generalization, interpretation and edition or scan accuracy open. [Temporal fixture](tests/temporal_eval.jsonl)
 
 Broader rule coverage requires held-out judgments and source checks. The offline explorer stores reviewed propositions with their provenance across studies. [Project context](PROJECT_CONTEXT.md)
+
+## Origin questions (Q0 and Q1)
+
+Origin questions add an `origins` search and an `analysis.origins` block with `target`, `proposed` and `records`.
+
+```sh
+python3 -m research_engine build corpus.db
+python3 -m research_engine research corpus.db "How do the texts describe the relationship between consciousness and matter?" > q0.json
+python3 -m research_engine research corpus.db "What does the Mahabharata say arises from consciousness?" > q1.json
+```
+
+These use the default settings: `--limit 5`, `--follow 0`, no `--work` and no `--reference`.
+Q0 is a broad comparison. Its `target` is null and `proposed` is empty, so it states no direction.
+Q1 proposes `Space` from "From Consciousness proceeds Space." in `mahabharata_ganguli_v3:45641-45668`, spoken by `The preceptor`.
+
+Limits:
+
+- Proposals report wording only. Every record keeps `interpretation` `unresolved` or `wording` and confers no reviewer approval.
+- Whether "proceeds" means causation is not decided.
+- Only production and origin verbs are extracted. Other causal wording, such as "caused by", is not.
+- Questions that `origin_query.plan` does not recognize run no origin search and propose nothing.
+- Results so far cover 30 provisional development cases. Independent evaluation has not run.
+
+See [LANGUAGE_RESULTS.md](LANGUAGE_RESULTS.md) for the full comparison and [examples/origin_review.json](examples/origin_review.json) for the reviewer worksheet.
