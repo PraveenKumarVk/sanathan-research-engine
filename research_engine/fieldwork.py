@@ -5,7 +5,7 @@ from collections import defaultdict
 from string import whitespace
 
 from . import continuity, propositions as p, speech
-from .clause import parse
+from .clause import _parse_versioned, parse
 from .corpus import digest
 from .relations import _record
 from .terminology import resolve
@@ -103,14 +103,22 @@ def extract_passage(row, verifier, previous=None):
     records = {}
     for index, context in enumerate(speech.contexts(row["text"])):
         body = _analysis_body(context)
-        analysis = parse(body)
-        if analysis is None:
+        parsed = _parse_versioned(body)
+        if parsed is None:
             previous = None
             continue
 
+        analysis, version = parsed
         classification = _classify(context, analysis, material_issue)
         record = _record(row, verifier, context["start"], context["end"], context["quote"],
-                         analysis["relation"], "clause-v1", classification)
+                         analysis["relation"], f"clause-v{version}", classification)
+        if version != record["rule_version"]:
+            record["rule_version"] = version
+            identity = {key: value for key, value in record.items()
+                        if key not in {"id", "checks", "reviews", "review_status"}}
+            record["id"] = digest(json.dumps(
+                identity, sort_keys=True, separators=(",", ":"), ensure_ascii=False,
+            ).encode("utf-8"))
         record["analysis"] = analysis
         record["speaker"] = context["speaker"]
         _link_record(previous, record, index == 0, context, body, material_issue)
@@ -122,7 +130,7 @@ def extract_passage(row, verifier, previous=None):
 
 
 def extract(row, verifier):
-    """Return verified clause-v1 records in passage order."""
+    """Return verified clause records in passage order."""
     records, _ = extract_passage(row, verifier)
     return records
 
