@@ -10,8 +10,8 @@ def _prompt(inp, out, message):
     return None if line == "" else line.strip()
 
 
-def review(records, passages, votes, reviewer, school, inp, out):
-    """Prompt a reviewer over accepted records and return all votes."""
+def review(records, passages, votes, reviewer, school, inp, out, *, review_deferred=False):
+    """Review accepted records and optionally offer deferred records for correction."""
     if not isinstance(reviewer, str) or not reviewer.strip():
         raise ValueError("Reviewer must be a nonblank string")
     if not isinstance(school, str) or not school.strip():
@@ -28,7 +28,8 @@ def review(records, passages, votes, reviewer, school, inp, out):
 
     for record in records:
         record_id = record["id"]
-        if record["decision"] != "accept" or record_id in reviewed_ids:
+        deferred = record["decision"] == "defer"
+        if record_id in reviewed_ids or not (record["decision"] == "accept" or (review_deferred and deferred)):
             continue
 
         passage_id = record.get("passage_id")
@@ -42,8 +43,11 @@ def review(records, passages, votes, reviewer, school, inp, out):
             f"Speaker: {record.get('speaker', '')}\n"
             f"Passage: {passage['text']}\n"
             f"Quote: {quote}\n"
-            f"Triple: ({record['subject']}, {record['relation']}, {record['object']})\n"
         )
+        if deferred:
+            out.write(f"Reason: {record.get('reason', '')}\nAnalysis: {record.get('analysis', {})}\n")
+        else:
+            out.write(f"Triple: ({record['subject']}, {record['relation']}, {record['object']})\n")
         link = record.get("link")
         if link:
             antecedent_id = link["previous_id"]
@@ -53,13 +57,15 @@ def review(records, passages, votes, reviewer, school, inp, out):
                 out.write(f"Antecedent: {by_id[antecedent_id]['quote']}\n")
             out.write(f"Resolved subject: {link['subject']}\n")
 
+        decisions = ("correct",) if deferred else ("confirm", "reject", "correct")
+        commands = ", ".join((*decisions, "skip", "quit"))
         while True:
-            command = _prompt(inp, out, "Commands: confirm, reject, correct, skip, quit\n")
+            command = _prompt(inp, out, f"Commands: {commands}\n")
             if command is None or command == "quit":
                 return accumulated
             if command == "skip":
                 break
-            if command not in ("confirm", "reject", "correct"):
+            if command not in decisions:
                 out.write(f"Error: Unknown command {command!r}\n")
                 continue
 

@@ -41,15 +41,25 @@ def apply(records, votes):
         ):
             raise ValueError("Accepted records must have a string subject, relation and object")
 
-    result = judgments.reviewed(records, votes)
-    for record in result:
+    # Reuse vote validation and aggregation, then enforce correction-only review
+    # for deferred records using their original extraction decisions.
+    reviewable = [
+        dict(record, decision="accept") if record["decision"] == "defer" else record
+        for record in records
+    ]
+    result = judgments.reviewed(reviewable, votes)
+    for extracted, record in zip(records, result):
+        record["decision"] = extracted["decision"]
         record["effective"] = None
         if not record["reviews"]:
             continue
 
-        original = tuple(record[field] for field in _TRIPLE_FIELDS)
+        deferred = record["decision"] == "defer"
+        original = None if deferred else tuple(record[field] for field in _TRIPLE_FIELDS)
         confirmed_triples = set()
         for vote in record["reviews"]:
+            if deferred and (vote["decision"] != "confirm" or "correction" not in vote):
+                raise ValueError("Deferred records require a confirmation with a correction")
             if "correction" in vote:
                 confirmed_triples.add(_corrected_triple(vote))
             elif vote["decision"] == "confirm":
