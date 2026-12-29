@@ -11,11 +11,14 @@ _CUE = re.compile(
     r"(?P<passive>(?:is|are|was|were)\s+(?:not\s+)?(?:caused|produced)\s+by)"
     r"|(?P<causal>is\s+(?:not\s+)?the\s+cause\s+of|(?:does|did)\s+not\s+(?:cause|produce)|"
     r"has\s+(?:caused|produced)|causes|produces|caused|produced)"
-    r"|(?P<later>is\s+(?:not\s+)?(?:preceded\s+by|later\s+than)|follows|followed)"
+    r"|(?P<later>is\s+(?:not\s+)?(?:preceded\s+by|later\s+than))"
+    r"|(?P<plural_later>(?:are(?:\s+(?:not|no|never))?|aren['’]t)\s+later\s+than)"
+    r"|(?P<follow>follows|followed)"
     r"|(?P<earlier>is\s+(?:not\s+)?earlier\s+than|precedes|preceded)"
     r"|(?P<part>is\s+(?:not\s+)?(?:a\s+)?part\s+of)"
     r"|(?P<contains>contains|contained)"
     r"|(?P<depends>(?:depends|depended)\s+on)"
+    r"|(?P<origin>^from\s+(?P<source>[^.!?]+?)\s+(?P<proceeds>proceeds))"
     r"|(?P<distinct>is\s+(?:not\s+)?distinct\s+from)"
     r")\b",
     re.IGNORECASE,
@@ -24,10 +27,13 @@ _RELATIONS = {
     "passive": ("CAUSES", True),
     "causal": ("CAUSES", False),
     "later": ("PRECEDES", True),
+    "plural_later": ("PRECEDES", True),
+    "follow": ("PRECEDES", True),
     "earlier": ("PRECEDES", False),
     "part": ("PART_OF", False),
     "contains": ("PART_OF", True),
     "depends": ("DEPENDS_ON", False),
+    "origin": ("DEPENDS_ON", True),
     "distinct": ("IS_DISTINCT_FROM", False),
 }
 _BARE_PAST = frozenset({"caused", "produced", "preceded", "followed", "contained"})
@@ -37,32 +43,66 @@ _AUXILIARY_END = re.compile(
     re.IGNORECASE,
 )
 _NEGATOR = re.compile(r"(?:^|\s)(?:no|\w+n['’]t)(?=\s|$)", re.IGNORECASE)
+_EDITORIAL = re.compile(r"\b(?:edition|text|printing)\s+contains\s+(?:a\s+)?misprints?\b", re.IGNORECASE)
+_CLOSELY = re.compile(r"\s+closely$", re.IGNORECASE)
+_NAME = re.compile(rf"(?:[^\W\d_]\.\s+)*{p._WORD}")
+_IMITATION = re.compile(r"^(?:the\s+)?(?:example|lead)\b", re.IGNORECASE)
 _QUOTES = {'"': '"', "“": "”", "‘": "’"}
 
 
 def parse(sentence):
     """Return the first cue analysis of a sentence, or None."""
+    parsed = _parse_versioned(sentence)
+    return parsed[0] if parsed is not None else None
+
+
+def _parse_versioned(sentence):
+    """Return the analysis and the version of the rule that produced it."""
     if not isinstance(sentence, str):
         raise ValueError("Input must be a string")
 
     text = sentence.strip().rstrip(".!?").rstrip()
     if len(text) >= 2 and _QUOTES.get(text[0]) == text[-1]:
         text = text[1:-1].strip().rstrip(".!?").rstrip()
+    if _EDITORIAL.search(text):
+        return None
 
     matches = _CUE.finditer(text)
     match = next(matches, None)
     if match is None:
         return None
 
+    cue = match.lastgroup
     left = text[:match.start()].strip()
     right = text[match.end():].strip()
     predicate = match.group()
+    version = 2 if cue in {"plural_later", "origin"} else 1
+    ambiguous = cue == "origin"
+    if cue == "origin":
+        left = match["source"].strip()
+        predicate = match["proceeds"]
+    elif cue == "follow":
+        left, modifiers = _CLOSELY.subn("", left)
+        # Following a person or an example can describe adherence or imitation.
+        ambiguous = bool(_IMITATION.match(right)) or all(
+            phrase[:1].isupper() and _NAME.fullmatch(phrase) for phrase in (left, right)
+        )
+        if modifiers or ambiguous:
+            version = 2
+
     if predicate.casefold() in _BARE_PAST and _AUXILIARY_END.search(left):
         return None
 
-    relation, reverse = _RELATIONS[match.lastgroup]
+    relation, reverse = _RELATIONS[cue]
+    predicate_words = predicate.casefold().split()
+    negative = "not" in predicate_words or (
+        cue == "plural_later" and bool(
+            {"no", "never"}.intersection(predicate_words) or _NEGATOR.search(predicate)
+        )
+    )
     simple = (
         next(matches, None) is None
+        and not ambiguous
         and r._clear_argument(left)
         and r._clear_argument(right)
         and not (_NEGATOR.search(left) or _NEGATOR.search(right))
@@ -76,6 +116,6 @@ def parse(sentence):
         right=right,
         relation=relation,
         reverse=reverse,
-        negative="not" in predicate.casefold().split(),
+        negative=negative,
         simple=simple,
-    )
+    ), version
