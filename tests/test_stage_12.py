@@ -249,10 +249,11 @@ def test_empty_passages_clear_active_state(tmp_path, log):
     open_session(path, passages, votes=[vote(find(records, "Fire causes smoke."))])
     empty_records, empty_votes, _ = open_session(path, {}, votes=[])
     assert empty_records == [] and empty_votes == []
+    expected = fieldwork.extract_all(passages, Verifier())
     log.clear()
     again, saved, _ = open_session(path, passages)
-    assert saved == [] and again == fieldwork.extract_all(passages, Verifier())
     assert len(log) == 3
+    assert saved == [] and again == expected
 
 
 def test_exception_inside_context_rolls_everything_back(tmp_path, log):
