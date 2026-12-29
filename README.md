@@ -222,14 +222,20 @@ This candidate-only development example locates a causal cue in Ganguli's *Mahab
 
 ### Review real candidates and replay votes
 
-Set `REVIEWER_NAME` and `SCHOOL_NAME` to the actual reviewer's name and school attribution. Supply both flags together. If you are running a P13 evaluation, prepare `heldout.json` first and pass `--heldout heldout.json` during every interactive review.
+Set `REVIEWER_NAME` and `SCHOOL_NAME` to the actual reviewer's name and school attribution. Supply both flags together. For P13, freeze the reserve before tuning and pass the same `--reserve` file throughout review and replay. The reserve can protect passages before any held-out candidate IDs exist.
 
 ```sh
 python3 -m research_engine.field_atlas corpus.db \
   --reviewer "$REVIEWER_NAME" --school "$SCHOOL_NAME" > field-reviewed.json
 ```
 
-The interview reads stdin and shows accepted candidates, their passages, and their proposed triples on stderr. Use `confirm`, `reject`, `correct`, `skip`, or `quit`. For `correct`, enter the subject, relation, and object in that order. Arguments must be distinct verbatim spans from the quote. Supported correction relations are `PRECEDES`, `CAUSES`, `PART_OF`, `DEPENDS_ON`, and `IS_DISTINCT_FROM`. Existing votes go in a UTF-8 JSON array passed with `--votes`. Each vote contains `id`, the exact `quote`, `reviewer`, `school`, and `decision` (`confirm` or `reject`), with an optional `correction` on a confirmation. A reviewer may vote once per accepted record. Reviewers of the same record must use the same school attribution. Conflicting decisions or corrections can leave a record disputed.
+The interview reads stdin and shows accepted candidates, their passages, and their proposed triples on stderr. Use `confirm`, `reject`, `correct`, `skip`, or `quit`. Add `--review-deferred` with both reviewer flags to see deferred candidates with their reason and analysis. For those candidates the available commands are `correct`, `skip`, and `quit`. For a correction, enter the subject, relation, and object in that order. Arguments must be verbatim spans of the quote that identify distinct entities. Supported correction relations are `PRECEDES`, `CAUSES`, `PART_OF`, `DEPENDS_ON`, and `IS_DISTINCT_FROM`.
+
+Existing votes go in a UTF-8 JSON array passed with `--votes`. Each vote contains `id`, the exact `quote`, `reviewer`, `school`, and `decision` (`confirm` or `reject`). A correction is a confirmation with a `correction` object containing exactly `subject`, `relation`, and `object`. A deferred record requires this correction to contribute an effective triple and still counts as an extraction abstention. Each reviewer may vote once per record, and reviewers of the same record must use the same school attribution. Confirmations with conflicting corrections or a mix of confirmations and rejections leave the record disputed.
+
+Overlapping chunks that cite the same verified source span produce one representative record. The representative is selected by passage ID and then record ID. For duplicate groups, `occurrences` lists every original `id`, `passage_id`, and zero-based, half-open `start` and `end`, including the representative. The dashboard can open each linked passage. Separate source spans and editions produce separate records. Conflicting interpretations of the same span are deferred.
+
+Pass an existing vote file directly to `--votes` to replay legacy IDs whose original extraction evidence still exists and agrees with the representative. The original IDs remain in the exported votes. Identical votes from the same reviewer that map to one representative count once. Conflicting votes for that reviewer or transfers from conflicting interpretations fail validation.
 
 Save the accumulated votes to a new file and replay them without an interview. Keep the corpus, index, and code version fixed for reproducibility.
 
@@ -262,15 +268,15 @@ python3 -m research_engine.field_atlas corpus.db --store field-atlas.db \
   --votes field-atlas-votes.json --html field-dashboard.html > field-dashboard-replayed.json
 ```
 
-Use a separate SQLite file for the store. A successful run retains cached extraction and votes for reuse. Passage edits and changes to the extraction version or predecessor evidence invalidate affected cache entries. A vote is dropped when its record disappears or its evidence fingerprint changes, including linked antecedent evidence. Review refreshed candidates before voting again. Rebuild the corpus index when its source inputs change. For a held-out run, pass the same `--heldout` file when generating the dashboard or applying its export.
+Use a separate SQLite file for the store. A successful run retains cached extraction and votes for reuse. Passage edits and changes to the extraction version or predecessor evidence invalidate affected cache entries. A vote is dropped when its record disappears or its evidence fingerprint changes, including linked antecedent evidence. Review refreshed candidates before voting again. Rebuild the corpus index when its source inputs change. For a held-out run, pass the same `--reserve` and, once available, `--heldout` when generating the dashboard or applying its export. Keep the full JSON, store, and dashboard private because they contain reserved material.
 
 ### Inspect coverage and follow proof steps
 
 `graph.coverage.scanned` counts the indexed passages and `skipped` counts those ruled ineligible. Eligibility excludes material flagged as unverified OCR, mixed or secondary content, or repeated verse or sutra references. `total` and `by_source` count distinct eligible passages with any match, accepted candidate, review, and confirmation. These counts include the eligible held-out passages in their denominators. `fraction` is confirmed passages divided by eligible passages, with null for an empty denominator. `relations` counts confirmed edges, so multiple edges in one passage can increase those counts. Unindexed material and relations outside the grammar are outside what these counts can measure.
 
-With the bundled index and an empty vote set, Field Atlas scanned 28,138 passages and skipped 6,105. Of the 22,033 eligible passages, 1,805 had matches and 18 had accepted candidates. The run had zero reviewed or confirmed passages.
+With the bundled index and an empty vote set, Field Atlas scanned 28,138 passages and skipped 6,105. Of the 22,033 eligible passages, 1,810 had matches and 15 had accepted candidates, representing 12 distinct accepted source spans. A single representative can count toward coverage for several linked passages. The run had zero reviewed or confirmed passages. See [FIELD_RESULTS.md](FIELD_RESULTS.md) for the comparison with the baseline.
 
-When real replayed votes produce a chain, read `steps`, `passages`, and `evidence` in parallel. The step ID identifies the effective edge, which can differ from the record ID after a correction. Follow `evidence.original_id` to `graph.records` for the extracted triple and source line checks, and the passage ID to `graph.passages` for the full wording and provenance.
+To check a chain from genuine independent premises, collect the scholars' actual review votes and save them in `field-votes.json`. Use the replay above with the frozen corpus, index, code, and reserve if applicable. Check that each premise cites a distinct source occurrence in a separate development passage and that all edges are confirmed within the same edition source and school. Open each step in the dashboard or follow the ordered `steps`, `passages`, and `evidence` arrays in the replay. The step ID identifies the effective edge, which can differ from the record ID after a correction. Follow `evidence.original_id` to the record, then inspect the cited passage, quotation, offsets, attribution, speaker, and each review.
 
 ```sh
 python3 - <<'PY'
@@ -279,20 +285,39 @@ from pathlib import Path
 
 result = json.loads(Path("field-replayed.json").read_text(encoding="utf-8"))
 records = {r["id"]: r for r in result["graph"]["records"]}
+passages = result["graph"]["passages"]
+edges = {e["id"]: e for e in result["graph"]["edges"]}
 for proof in result["proofs"]:
     if len(proof["steps"]) < 2:
         continue
     print(proof["source_id"], proof["school"], proof["subject"], proof["relation"], proof["object"])
-    for step, passage_id, evidence in zip(proof["steps"], proof["passages"], proof["evidence"]):
+    for step, passage_id, evidence in zip(proof["steps"], proof["passages"], proof["evidence"], strict=True):
         record = records[evidence["original_id"]]
-        print(step, passage_id, record["reference"], evidence["quote"])
+        edge = edges[step]
+        assert edge["id"] == evidence["effective"]["id"]
+        assert edge["passage_id"] == passage_id == record["passage_id"]
+        assert edge["school"] == proof["school"] and edge["source_id"] == proof["source_id"]
+        for citation in record.get("occurrences", [record]):
+            passage = passages[citation["passage_id"]]
+            start, end = citation["start"], citation["end"]
+            assert passage["text"][start:end] == evidence["quote"]
+            print(step, passage["id"], passage["reference"], passage["edition"], passage["translator"])
+            print(start, end, passage["line_start"], passage["line_end"], evidence["quote"])
+        print(record["checks"])
         print(evidence["speaker"], evidence["effective"], evidence["reviews"])
+for hypothesis in result["hypotheses"]:
+    print(hypothesis["lead"], hypothesis["assessment"])
+    for record_id in hypothesis["negative_leads"]:
+        record = records[record_id]
+        print(record_id, record["passage_id"], record["reference"], record["quote"], record["checks"])
 PY
 ```
 
 The grammar detects a small set of explicit English temporal, causal, and part-whole cues. It can miss paraphrases and implicit relations and defer ambiguous, quoted, bracketed, conditional, or hedged matches. Speaker attribution uses explicit speech cues and local quotation scope. A missing speaker leaves attribution open, and a detected speaker still needs contextual verification. Entity aliasing uses a small spelling map for terms such as `Kṛṣṇa` and `Krishna`. Inspect the source wording and context for distinct senses of a shared spelling. Transcription checks establish a match to the local edition. Inspect the manifest and the edition for translation choices, source notes, and embedded editorial material before attributing a claim.
 
-Proofs are scoped to confirmed edges within one source and school. The permitted two-step patterns are temporal chaining, cause followed by temporal order, and part-of followed by cause. They require two distinct passages and three distinct entities. Three-step temporal and causal paths require three distinct passages and four distinct entities. A result can have zero chains. `hypotheses` ranks questions for further reading and attaches proof assessments and `negative_leads`. The latter are IDs of matching explicit denials in the same source. Inspect their wording and context as leads for review. The proof assessment uses confirmed edges, while negative leads record textual matches.
+Proofs are scoped to confirmed edges within one source and school. The permitted two-step patterns are temporal chaining, cause followed by temporal order, and part-of followed by cause. They require two distinct passages and three distinct entities. Three-step temporal and causal paths require three distinct passages and four distinct entities. For counterevidence, inspect `hypotheses[].assessment.support`, `alternatives`, and `status`. A confirmed reverse `PRECEDES` proof can make an assessment contested or supply counterevidence. Follow each alternative's ordered evidence as above. Read each `negative_leads` record in its passage too. Those IDs are textual denials for follow-up review.
+
+If a genuine second review disputes a premise, replay the accumulated vote file to a new result using the same inputs. Compare the premise by original ID across the two runs. In the newer run check for `review_status: "disputed"` and `effective: null`, then check that the old effective ID is absent from `graph.edges` and from every proof's `steps`. Read the remaining evidence and assessments for any independently supported alternative. The proposed five independently reviewed chains and a genuine disputed-withdrawal replay are pending. The fixture below exercises proof construction with illustrative votes.
 
 ### Run the field benchmark and trace the Gita example
 
@@ -337,29 +362,62 @@ PY
 
 ### Reserve and score a Field Atlas packet under P13
 
-For external blind evaluation, follow the P13 protocol above. The coordinator reserves unseen passages outside development before tuning, records the sampling and exclusion criteria, and freezes the code, corpus, and index. In a private run, take unique record IDs from the reserved passages and save them in packet order as a UTF-8 JSON array in `heldout.json`. Include nonaccepted candidates as specified by the sampling criteria. Field Atlas blocks prior votes anywhere in a selected passage and keeps every record from those passages out of the interview queue.
+Before tuning, have an independent coordinator select complete overlap components of unseen eligible passages using passage metadata. Record the sampling and development exclusions, then freeze the reserve as JSON with `index_sha256` and `groups` as described in [FIELD_BASELINE.md](FIELD_BASELINE.md). Use `--reserve` during development review to protect the selected components and passages that depend on their pronoun context. Field Atlas refuses votes on reserved evidence. Keep the sample out of rule development and freeze the evaluated code, corpus, and index before packet generation.
+
+The coordinator can generate the bundled P13 packet in a private directory from the frozen digital index. The held-out array includes each representative whose passage is in the reserve, regardless of extraction decision. Use the reserve matching the index metadata. The bundled reserve was frozen with SQLite 3.43.1.
 
 ```sh
-python3 -m research_engine.field_atlas corpus.db --heldout heldout.json > field-packet-run.json
-python3 - <<'PY'
+set -e
+umask 077
+private_dir=$(mktemp -d)
+reserve=tests/field_reserve.json
+python3 -m research_engine.field_atlas corpus.db --reserve "$reserve" > "$private_dir/run.json"
+python3 - "$private_dir" "$reserve" <<'PY'
 import json
+import sys
 from pathlib import Path
 
-result = json.loads(Path("field-packet-run.json").read_text(encoding="utf-8"))
-Path("blind-packet.json").write_text(
+directory, reserve_path = map(Path, sys.argv[1:])
+reserve = json.loads(reserve_path.read_text(encoding="utf-8"))
+result = json.loads((directory / "run.json").read_text(encoding="utf-8"))
+reserved = {passage_id for group in reserve["groups"] for passage_id in group}
+graph = result["graph"]
+ids = [r["id"] for r in graph["records"] if r["passage_id"] in reserved]
+(directory / "heldout.json").write_text(json.dumps(ids) + "\n", encoding="utf-8")
+fields = ("id", "work", "reference", "source_id", "edition", "translator",
+          "line_start", "line_end", "text")
+passages = [{field: graph["passages"][pid][field] for field in fields} for pid in sorted(reserved)]
+(directory / "passages-for-annotation.json").write_text(
+    json.dumps(passages, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+)
+PY
+python3 -m research_engine.field_atlas corpus.db --reserve "$reserve" \
+  --heldout "$private_dir/heldout.json" > "$private_dir/packet-run.json"
+python3 - "$private_dir" <<'PY'
+import json
+import sys
+from pathlib import Path
+
+directory = Path(sys.argv[1])
+result = json.loads((directory / "packet-run.json").read_text(encoding="utf-8"))
+(directory / "blind-packet.json").write_text(
     json.dumps(result["evaluation"]["packet"], ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
 )
 PY
 ```
 
-Distribute only `blind-packet.json` and access to the cited sources to two independent scholars. Keep the full run private. Document their qualifications and collect judgments separately. After both scholars have submitted, combine their actual ratings in `ratings.json` as an array of objects with `id`, `reviewer`, `label` (`valid`, `invalid`, or `unsure`), and a nonblank `note`. The same two scholars must each rate every packet item. Add `--votes field-votes.json` to replay real votes from outside the reserved passages when needed.
+Give the same two qualified scholars `passages-for-annotation.json` and access to the cited editions so they can independently annotate the complete reserve before seeing candidate suggestions. Ask each scholar to record the subject, relation, object, and exact citation for each relation they identify, and to record a zero result for passages where they identify none. The file includes passages with no extraction hits. Once both annotations are recorded, provide `blind-packet.json` for independent candidate ratings. Share neither the extraction decisions nor the other scholar's judgments. Record reviewer qualifications and keep the full run private.
+
+After both scholars submit, the coordinator collects their actual ratings in `ratings.json` as a JSON array of objects with `id`, `reviewer`, `label` (`valid`, `invalid`, or `unsure`), and a nonblank `note`. Both reviewers must rate every packet item. The coordinator reconciles the independent passage annotations, matches agreed relations to the packet, and supplies `missed.json`. Each agreed relation with no packet candidate gets one entry with exactly `id`, `work`, and `relation`, all nonblank strings, with an ID unique among misses and absent from the graph. Count the same cited relation once across overlapping passages. Use an empty array only if the completed annotation found zero agreed omissions.
 
 ```sh
-python3 -m research_engine.field_atlas corpus.db --heldout heldout.json \
-  --ratings ratings.json > field-scored.json
+python3 -m research_engine.field_validation "$private_dir/packet-run.json" "$reserve" \
+  "$private_dir/ratings.json" "$private_dir/missed.json" > "$private_dir/scores.json"
 ```
 
-Read `evaluation.overall` and `evaluation.by_relation` for totals, agreements, exclusions, true positives, false positives, false negatives, precision, and recall. Disagreements and `unsure` ratings are excluded from precision and recall. Precision uses `tp + fp`, recall uses `tp + fn`, and zero denominators produce null. Candidate-only recall measures acceptance among agreed-valid candidates in the packet. Estimating recall across unseen passages requires independent annotation of the underlying passages. `evaluation` is null without a held-out set, and both score fields are null until ratings are supplied.
+The validator checks that every reserved candidate appears once in the blind packet and that the packet matches the graph. Read `overall`, `by_work`, and `by_relation` for the counts and ratios. An agreed-valid acceptance is a true positive and an agreed-invalid acceptance is a false positive. An agreed-valid nonacceptance or an agreed omission is a false negative. Exclusions cover disagreements and any `unsure` rating, including agreement on `unsure`. Report the rated candidate total, agreements, exclusions, unsure items, extraction abstentions, and misses alongside the ratios. Precision is `tp / (tp + fp)` and recall is `tp / (tp + fn)`. A zero denominator yields null. The optional Field Atlas `--ratings` output under `evaluation` reports candidate-only scores and omits the independently annotated misses.
+
+The bundled reserve covers five overlap components and 12 passages from five eligible works. This small digital sample has limited relation coverage and leaves OCR, excluded material, and corpus-wide accuracy outside the evaluation. Independent annotations, paired ratings, P13 scores, and the proposed 90% precision threshold are pending.
 
 ## Inspect a standalone search
 

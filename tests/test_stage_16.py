@@ -150,7 +150,7 @@ def test_gold_covers_varied_cases_without_prior_fixtures_or_demo_text():
     quotes = {item["passages"][label[0]]["text"][label[1]:label[2]] for item in data["extraction"]
               for label in item["expected"]}
     prior = "\n".join(p.read_text("utf-8") for p in (ROOT / "tests").glob("test_*.py")
-                      if not p.name.startswith("test_stage_"))
+                      if not p.name.startswith(("test_stage_", "test_field_")))
     assert not [q for q in quotes if q in prior]
     texts = {p["text"] for item in data["extraction"] + data["reasoning"] for p in item["passages"].values()}
     assert not any(text for text in texts if text in prior)

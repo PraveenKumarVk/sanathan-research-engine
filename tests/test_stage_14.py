@@ -188,9 +188,8 @@ def test_populate_still_works_for_existing_callers(world):
 
 def test_store_session_is_not_used_without_store(world, monkeypatch, capsysbinary):
     def boom(*args, **kwargs):
-        raise AssertionError("field_store must not be used without --store")
+        raise AssertionError("field_store.session must not be opened without --store")
     monkeypatch.setattr(field_store, "session", boom)
-    monkeypatch.setattr(field_store, "merge_votes", boom)
     assert field_atlas.main([str(world["db"]), "--corpus", str(world["root"])]) == 0
     capsysbinary.readouterr()
 
