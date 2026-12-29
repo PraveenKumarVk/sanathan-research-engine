@@ -1,0 +1,27 @@
+{
+  "index_sha256": "cb28dd29dac961470025e5045e355f2e42b85d39aff67d147ea5a85366e7be5b",
+  "groups": [
+    [
+      "bhagavad_gita_arnold:795-846",
+      "bhagavad_gita_arnold:841-886",
+      "bhagavad_gita_arnold:881-925",
+      "bhagavad_gita_arnold:920-959"
+    ],
+    [
+      "mahabharata_ganguli_v1:3419-3454",
+      "mahabharata_ganguli_v1:3451-3475"
+    ],
+    [
+      "ramayana_griffith:55458-55515",
+      "ramayana_griffith:55509-55561",
+      "ramayana_griffith:55555-55592"
+    ],
+    [
+      "rigveda_griffith_rayudu:13430-13430"
+    ],
+    [
+      "vishnu_purana_dutt:11450-11481",
+      "vishnu_purana_dutt:11478-11492"
+    ]
+  ]
+}
