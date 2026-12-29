@@ -5,7 +5,7 @@ from collections import defaultdict
 from string import whitespace
 
 from . import continuity, propositions as p, speech
-from .clause import _parse_versioned, parse
+from .clause import _coordinated_origins, _parse_versioned, parse
 from .corpus import digest
 from .relations import _record
 from .terminology import resolve
@@ -27,6 +27,16 @@ def _analysis_body(context):
     core = body.rstrip(marks + whitespace + ".!?")
     ending = "".join(char for char in body[len(core):] if char in ".!?")
     return core + ending
+
+
+def _relation_contexts(text):
+    for context in speech.contexts(text):
+        start = context["start"]
+        spans = _coordinated_origins(context["quote"])
+        if not spans:
+            yield context, start, context["end"], _analysis_body(context)
+        for left, right in spans:
+            yield context, start + left, start + right, context["quote"][left:right]
 
 
 def _classify(context, analysis, material_issue):
@@ -51,6 +61,8 @@ def _classify(context, analysis, material_issue):
         reason = "The arguments resolve to the same entity."
     elif analysis["negative"]:
         return None, None, "reject", "negative", modality, "The sentence directly negates the relation."
+    elif analysis.get("kind") == "emanation":
+        return subject, obj, "defer", "unknown", modality, "The clause describes an emanation and needs review."
     else:
         return subject, obj, "accept", "positive", modality, "The sentence directly affirms the relation."
 
@@ -101,8 +113,7 @@ def extract_passage(row, verifier, previous=None):
 
     material_issue = p._material_issue(row)
     records = {}
-    for index, context in enumerate(speech.contexts(row["text"])):
-        body = _analysis_body(context)
+    for index, (context, start, end, body) in enumerate(_relation_contexts(row["text"])):
         parsed = _parse_versioned(body)
         if parsed is None:
             previous = None
@@ -110,7 +121,7 @@ def extract_passage(row, verifier, previous=None):
 
         analysis, version = parsed
         classification = _classify(context, analysis, material_issue)
-        record = _record(row, verifier, context["start"], context["end"], context["quote"],
+        record = _record(row, verifier, start, end, row["text"][start:end],
                          analysis["relation"], f"clause-v{version}", classification)
         if version != record["rule_version"]:
             record["rule_version"] = version
