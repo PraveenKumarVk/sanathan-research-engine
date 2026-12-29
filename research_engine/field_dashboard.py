@@ -156,7 +156,11 @@ _PAGE = r"""<!doctype html>
 
 const byId = id => document.getElementById(id);
 const data = JSON.parse(byId("atlas-data").textContent);
-const records = new Map(data.records.map(record => [record.id, record]));
+const occurrences = record => record.occurrences ?? [record];
+const records = new Map();
+for (const record of data.records) {
+  for (const occurrence of occurrences(record)) records.set(occurrence.id, record);
+}
 const passages = new Map(Object.entries(data.passages));
 const reserved = new Set(data.reserved);
 const edges = data.edges.filter(edge => edge.review_status === "confirmed");
@@ -164,8 +168,9 @@ const edgesById = new Map(edges.map(edge => [edge.id, edge]));
 const staged = [];
 const savedById = new Map();
 for (const vote of data.votes) {
-  if (!savedById.has(vote.id)) savedById.set(vote.id, []);
-  savedById.get(vote.id).push(vote);
+  const id = records.get(vote.id)?.id ?? vote.id;
+  if (!savedById.has(id)) savedById.set(id, []);
+  savedById.get(id).push(vote);
 }
 
 const detail = byId("detail");
@@ -249,24 +254,38 @@ function showPassage(passage, record) {
 
 function showRecord(id, edge, evidence, passageId) {
   const record = records.get(id) || evidence;
-  const pid = record?.passage_id ?? passageId ?? edge?.passage_id;
-  const passage = passages.get(pid);
-  openDetail("Claim evidence", edge ? "edge" : "record", edge?.id ?? id);
+  openDetail("Claim evidence", edge ? "edge" : "record", edge?.id ?? record?.id ?? id);
   if (!record) {
     element(detail, "p", "No evidence is available for this step.");
     return;
   }
+  const linked = occurrences(record);
+  const occurrence = linked.find(item => item.id === id)
+    ?? linked.find(item => item.passage_id === passageId) ?? record;
+  const pid = occurrence.passage_id ?? passageId ?? edge?.passage_id;
+  const passage = passages.get(pid);
   if (edge) element(detail, "p", claimLabel(edge));
   element(detail, "blockquote", record.quote).className = "quote";
   fields(detail, [
-    ["Record ID", id], ["Passage ID", pid], ["Source", record.source_id ?? passage?.source_id],
+    ["Record ID", occurrence.id ?? id], ["Passage ID", pid], ["Source", record.source_id ?? passage?.source_id],
     ["Work", passage?.work], ["Reference", passage?.reference ?? record.reference],
     ["Edition", passage?.edition ?? record.edition], ["Translator", passage?.translator ?? record.attribution],
     ["Speaker", record.speaker ?? "Unspecified"], ["Modality", record.modality],
     ["Extraction decision", record.decision], ["Polarity", record.polarity], ["Reason", record.reason],
     ["Review status", record.review_status], ["School", record.school || edge?.school || "Unassigned"],
   ]);
-  showPassage(passage, record);
+  if (linked.length > 1) {
+    element(detail, "h3", "Linked passages");
+    const links = element(detail, "ul");
+    for (const item of linked) {
+      const entry = element(links, "li");
+      const reference = passages.get(item.passage_id)?.reference;
+      const label = [item.passage_id, reference].filter(Boolean).join(" · ");
+      if (item === occurrence) element(entry, "span", label).setAttribute("aria-current", "true");
+      else button(entry, "Open passage " + label, () => showRecord(item.id, edge, record));
+    }
+  }
+  showPassage(passage, {...occurrence, quote: record.quote});
 
   if (record.link) {
     element(detail, "h3", "Preceding link");
@@ -295,7 +314,7 @@ function showRecord(id, edge, evidence, passageId) {
   }
 
   element(detail, "h3", "Recorded votes");
-  const reviews = record.reviews ?? savedById.get(id) ?? [];
+  const reviews = record.reviews ?? savedById.get(record.id ?? id) ?? [];
   if (!reviews.length) {
     element(detail, "p", "No recorded votes.");
     return;
@@ -336,8 +355,12 @@ function renderProofs() {
 // Use the same whitespace set as Python str.strip() for replay validation.
 const trim = value => value.replace(/^[\u0009-\u000d\u001c-\u0020\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000]+|[\u0009-\u000d\u001c-\u0020\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000]+$/g, "");
 
+function isReserved(record) {
+  return occurrences(record).some(item => reserved.has(item.passage_id));
+}
+
 function canReview(record) {
-  return record.decision === "accept" && !reserved.has(record.passage_id);
+  return record.decision === "accept" && !isReserved(record);
 }
 
 function stage(record, decision) {
@@ -400,10 +423,12 @@ byId("export-votes").addEventListener("click", () => {
 
 const candidateIndex = data.records.map(record => {
   const passage = passages.get(record.passage_id);
+  const linked = occurrences(record).flatMap(item =>
+    [item.id, item.passage_id, passages.get(item.passage_id)?.reference]);
   const search = [record.id, record.passage_id, record.source_id, passage?.work, passage?.reference,
     record.reference, record.quote, record.speaker, record.modality, record.reason, record.school,
     record.subject, record.relation, record.object, record.effective?.relation, record.review_status,
-    record.decision].join(" ").normalize("NFC").toLowerCase();
+    record.decision, ...linked].join(" ").normalize("NFC").toLowerCase();
   return {record, search};
 });
 
@@ -421,7 +446,7 @@ function renderCandidates() {
     candidateControls.push([control, "record", record.id]);
     element(item, "p", [
       passages.get(record.passage_id)?.reference ?? record.reference, record.source_id,
-      record.decision, record.review_status, record.school, reserved.has(record.passage_id) ? "Reserved" : "",
+      record.decision, record.review_status, record.school, isReserved(record) ? "Reserved" : "",
     ].filter(Boolean).join(" · "));
     if (canReview(record)) {
       const controls = element(item, "div");
