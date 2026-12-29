@@ -1,0 +1,381 @@
+[
+  {
+    "id": "D01",
+    "topic": "consciousness and existence",
+    "question": "What does the Mahabharata say arises from consciousness?",
+    "expected_ids": [
+      "mahabharata_ganguli_v3:45641-45668"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional. Wording only. Whether proceeds means causation is unresolved.",
+    "status": "provisional"
+  },
+  {
+    "id": "D02",
+    "topic": "consciousness and existence",
+    "question": "What does the Mahabharata say proceeds from the Unmanifest?",
+    "expected_ids": [
+      "mahabharata_ganguli_v3:45641-45668"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional. The passage says flows, not proceeds.",
+    "status": "provisional"
+  },
+  {
+    "id": "D03",
+    "topic": "consciousness and existence",
+    "question": "Is the Supreme described as neither existent nor non-existent in the Mahabharata?",
+    "expected_ids": [
+      "mahabharata_ganguli_v3:44818-44840",
+      "mahabharata_ganguli_v2:26416-26447"
+    ],
+    "alternatives": [
+      "mahabharata_ganguli_v2:26444-26471"
+    ],
+    "counter_ids": [
+      "mahabharata_ganguli_v3:45592-45620"
+    ],
+    "uncertainty": "Provisional. The counter passage calls existence and non-existence attributes of His nature, which may or may not conflict.",
+    "status": "provisional"
+  },
+  {
+    "id": "D04",
+    "topic": "consciousness and existence",
+    "question": "How does the Mahabharata relate consciousness to ignorance?",
+    "expected_ids": [
+      "mahabharata_ganguli_v3:68463-68501"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional. The sentence sits in a translator's note.",
+    "status": "provisional"
+  },
+  {
+    "id": "D05",
+    "topic": "consciousness and existence",
+    "question": "What does the Mahabharata say about the eternal soul?",
+    "expected_ids": [
+      "mahabharata_ganguli_v3:45709-45738"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "D06",
+    "topic": "consciousness and existence",
+    "question": "What does the Mahabharata say about existence and non-existence as attributes?",
+    "expected_ids": [
+      "mahabharata_ganguli_v3:45592-45620"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "D07",
+    "topic": "creation",
+    "question": "What does the Mahabharata say arises from space?",
+    "expected_ids": [
+      "mahabharata_ganguli_v3:48354-48383",
+      "mahabharata_ganguli_v3:45641-45668"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional. Wording only.",
+    "status": "provisional"
+  },
+  {
+    "id": "D08",
+    "topic": "creation",
+    "question": "What does the Mahabharata say proceeds from water?",
+    "expected_ids": [
+      "mahabharata_ganguli_v3:48354-48383",
+      "mahabharata_ganguli_v2:36668-36713",
+      "mahabharata_ganguli_v3:45641-45668"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional. The cue verb differs by passage.",
+    "status": "provisional"
+  },
+  {
+    "id": "D09",
+    "topic": "creation",
+    "question": "What does the Mahabharata say arises from knowledge?",
+    "expected_ids": [
+      "mahabharata_ganguli_v3:45173-45202"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional. The passage says springs, not arises.",
+    "status": "provisional"
+  },
+  {
+    "id": "D10",
+    "topic": "creation",
+    "question": "How does the Mahabharata describe the golden egg and creation?",
+    "expected_ids": [
+      "mahabharata_ganguli_v3:58072-58100",
+      "mahabharata_ganguli_v4:21693-21719"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "D11",
+    "topic": "creation",
+    "question": "What does the Mahabharata say arises from the Hubble expansion?",
+    "expected_ids": [],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Zero-hit control. No passage is expected to name this term.",
+    "status": "provisional"
+  },
+  {
+    "id": "D12",
+    "topic": "creation",
+    "question": "What does the Mahabharata say about the egoism that produces the elements?",
+    "expected_ids": [
+      "mahabharata_ganguli_v4:30900-30925"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "D13",
+    "topic": "time and space",
+    "question": "What does the Mahabharata say about Time as the root of existence?",
+    "expected_ids": [
+      "mahabharata_ganguli_v1:853-883"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "D14",
+    "topic": "time and space",
+    "question": "How does the Mahabharata describe the day and night of Brahma?",
+    "expected_ids": [
+      "mahabharata_ganguli_v3:48300-48326",
+      "mahabharata_ganguli_v2:25968-25995"
+    ],
+    "alternatives": [
+      "mahabharata_ganguli_v3:48323-48349"
+    ],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "D15",
+    "topic": "time and space",
+    "question": "What does the Bhagavad Gita say a day of Brahma lasts?",
+    "expected_ids": [
+      "bhagavad_gita_arnold:1444-1495"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "D16",
+    "topic": "time and space",
+    "question": "What does the Mahabharata say about Time and the growth of creatures?",
+    "expected_ids": [
+      "mahabharata_ganguli_v3:22767-22793"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "D17",
+    "topic": "time and space",
+    "question": "What does the Mahabharata say about infinite space before creation?",
+    "expected_ids": [
+      "mahabharata_ganguli_v3:42945-42978"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "D18",
+    "topic": "time and space",
+    "question": "How long is a moment of time according to the Yoga Sutras?",
+    "expected_ids": [],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Insufficient-evidence control. No passage was identified that answers this.",
+    "status": "provisional"
+  },
+  {
+    "id": "D19",
+    "topic": "life and rebirth",
+    "question": "What does the Mahabharata say about rebirth and the being that results?",
+    "expected_ids": [
+      "mahabharata_ganguli_v3:46510-46537"
+    ],
+    "alternatives": [
+      "mahabharata_ganguli_v3:46487-46513"
+    ],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "D20",
+    "topic": "life and rebirth",
+    "question": "How does the Mahabharata discuss identity with the being that existed before?",
+    "expected_ids": [
+      "mahabharata_ganguli_v3:68920-68954"
+    ],
+    "alternatives": [
+      "mahabharata_ganguli_v3:68889-68924"
+    ],
+    "counter_ids": [],
+    "uncertainty": "Provisional. The sentence sits in a translator's note.",
+    "status": "provisional"
+  },
+  {
+    "id": "D21",
+    "topic": "life and rebirth",
+    "question": "What does the Mahabharata say about the soul being eternal while the body is destroyed?",
+    "expected_ids": [
+      "mahabharata_ganguli_v1:49165-49191"
+    ],
+    "alternatives": [
+      "mahabharata_ganguli_v1:49188-49215"
+    ],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "D22",
+    "topic": "life and rebirth",
+    "question": "What does the Mahabharata say about transmigration through lower forms?",
+    "expected_ids": [
+      "mahabharata_ganguli_v1:45682-45710"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "D23",
+    "topic": "life and rebirth",
+    "question": "What does the Bhagavad Gita say about not being born again?",
+    "expected_ids": [
+      "bhagavad_gita_arnold:1444-1495",
+      "bhagavad_gita_arnold:2461-2516"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "D24",
+    "topic": "life and rebirth",
+    "question": "What does the Mahabharata say proceeds from action?",
+    "expected_ids": [
+      "mahabharata_ganguli_v3:45173-45202"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional. The passage says proceed, in a chain of steps.",
+    "status": "provisional"
+  },
+  {
+    "id": "D25",
+    "topic": "matter and reality",
+    "question": "How do the texts describe the relationship between consciousness and matter?",
+    "expected_ids": [
+      "mahabharata_ganguli_v3:45641-45668"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional. The question is broad. Few passages state the relationship directly.",
+    "status": "provisional"
+  },
+  {
+    "id": "D26",
+    "topic": "matter and reality",
+    "question": "What does the Mahabharata say about primordial matter?",
+    "expected_ids": [
+      "mahabharata_ganguli_v3:45641-45668",
+      "mahabharata_ganguli_v3:45049-45076"
+    ],
+    "alternatives": [
+      "mahabharata_ganguli_v3:45616-45644"
+    ],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "D27",
+    "topic": "matter and reality",
+    "question": "How does the Mahabharata describe Prakriti at the start of a yuga?",
+    "expected_ids": [
+      "mahabharata_ganguli_v3:45592-45620"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "D28",
+    "topic": "matter and reality",
+    "question": "What do the texts say about discriminating the real from the unreal?",
+    "expected_ids": [
+      "upanishads_paramananda:521-557"
+    ],
+    "alternatives": [
+      "upanishads_paramananda:554-596"
+    ],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "D29",
+    "topic": "matter and reality",
+    "question": "What do the texts say about the size of atoms?",
+    "expected_ids": [],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Insufficient-evidence control. No passage was identified that answers this.",
+    "status": "provisional"
+  },
+  {
+    "id": "D30",
+    "topic": "matter and reality",
+    "question": "What does the Yoga Vasistha say about the real appearing unreal?",
+    "expected_ids": [
+      "yoga_vasistha_mitra_v2p2:10145-10188",
+      "yoga_vasistha_mitra_v3p2:11443-11476"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  }
+]
