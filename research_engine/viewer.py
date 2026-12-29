@@ -3,6 +3,7 @@ from html import escape as e
 
 from .report import passage, metadata, STYLE
 from .research import fingerprint
+from . import origin_html
 
 EXTRA = """
 main{max-width:1080px;padding-top:24px}
@@ -68,6 +69,7 @@ def section(run, prefix):
         if p["quality_flags"]:
             parts.append(f'<p><small>{e(", ".join(p["quality_flags"]))}</small></p>')
     parts.append(f'<aside>{e(a["conclusion"])}</aside>')
+    parts.append(origin_html.render(a.get("origins"), links))
     parts.append(heading("plan", "Competing readings"))
     parts.append('<p>Each search looks for the topic and a cue in the same passage. '
                  'A cue flags wording to inspect. Only a named reviewer assigns support or contradiction.</p>')
