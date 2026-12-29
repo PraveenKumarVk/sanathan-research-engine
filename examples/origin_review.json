@@ -1,0 +1,295 @@
+{
+  "worksheet": {
+    "revision": "06e1571",
+    "purpose": "Baseline inspection before any origin-extraction change.",
+    "index": {
+      "builder": "research_engine.corpus.build_index(database)",
+      "options": {
+        "include_ocr": false,
+        "include_noncommercial": false
+      },
+      "location": "temporary file, not committed",
+      "passages": 28138,
+      "tokenizer": "porter unicode61"
+    },
+    "inputs": {
+      "chunks_text.jsonl": "72a05cd02bf0fa42b012b8a3a3c7271255152b325e2e7cfd9f3ce29addb150fb",
+      "manifest.json": "8bee798d266860bc58de0823646611534aa1beb996c7f1b5de255235f73fffb2",
+      "schema.json": "9837ce9ade358217e33c83091a9815e8af21be9419bf3e16c99a107ee035d443"
+    },
+    "settings": {
+      "call": "research_engine.workflow.study(database, question)",
+      "limit": 5,
+      "work": null,
+      "reference": null,
+      "follow": 0,
+      "corpus": "hindu_scriptures_v1 (DEFAULT_CORPUS)",
+      "strategy": "guided",
+      "network": "offline"
+    },
+    "questions": {
+      "Q0": "How do the texts describe the relationship between consciousness and matter?",
+      "Q1": "What does the Mahabharata say arises from consciousness?"
+    },
+    "fingerprints": {
+      "baseline": "ad9681d921518b4b8c9fe57aafc7c8faf559d23bf2d0b13cc0aadb713e8aa276",
+      "before": "3636c76f3900bf62a22198128796ad26ab4318c73ec506fc1f27d52fe5e87c65",
+      "development": "6fd8b82caa9b05002bcaef5eb328b54204eae418c16b17b450d083faea96973c"
+    },
+    "fingerprint_note": "SHA-256 of examples/origin_baseline.json, examples/origin_before.json and tests/origin_development.json file bytes. Both examples files are immutable snapshots.",
+    "split": {
+      "development": {
+        "cases": 30,
+        "per_topic": 6
+      },
+      "reserved": {
+        "cases": 20,
+        "per_topic": 4
+      },
+      "topics": 5,
+      "disjoint": true,
+      "disjoint_check": "Reserved passage ranges share no source lines with development labels, development retrieved passages, their context rows or tests/field_reserve.json."
+    }
+  },
+  "q1": {
+    "question": "What does the Mahabharata say arises from consciousness?",
+    "target_passage": "mahabharata_ganguli_v3:45641-45668",
+    "retrieval": {
+      "evidence_ids": [
+        "mahabharata_ganguli_v3:65876-65915",
+        "mahabharata_ganguli_v3:73270-73309",
+        "mahabharata_ganguli_v3:46510-46537",
+        "mahabharata_ganguli_v2:11648-11671",
+        "mahabharata_ganguli_v3:69494-69523",
+        "mahabharata_ganguli_v2:10716-10745",
+        "mahabharata_ganguli_v3:68920-68954",
+        "mahabharata_ganguli_v3:42868-42896",
+        "mahabharata_ganguli_v2:10742-10768",
+        "mahabharata_ganguli_v3:58410-58435",
+        "mahabharata_ganguli_v3:46183-46211",
+        "mahabharata_ganguli_v1:56365-56392",
+        "mahabharata_ganguli_v3:52944-52971",
+        "mahabharata_ganguli_v3:46662-46691"
+      ],
+      "target_retrieved": false,
+      "note": "Default study retrieval does not return the passage that states the relationship. The passage was inspected through retrieval.evidence."
+    },
+    "fieldwork_extract": {
+      "passage": "mahabharata_ganguli_v3:45641-45668",
+      "reference": "Book 12, Section 210",
+      "clauses": [
+        {
+          "quote": "When primordial matter produces\nexistences through the action of the primal energy, the universe with all\nits potencies begins to flow from it.",
+          "subject": null,
+          "predicate": "produces",
+          "object": null,
+          "relation": "CAUSES",
+          "decision": "defer",
+          "speaker": null,
+          "start": 38,
+          "end": 181
+        },
+        {
+          "quote": "After the same manner,\nprimordial matter produces thousands of existent things.",
+          "subject": null,
+          "predicate": "produces",
+          "object": null,
+          "relation": "CAUSES",
+          "decision": "defer",
+          "speaker": null,
+          "start": 259,
+          "end": 338
+        },
+        {
+          "quote": "The Understanding\nproduces Consciousness.",
+          "subject": "The Understanding",
+          "predicate": "produces",
+          "object": "Consciousness",
+          "relation": "CAUSES",
+          "decision": "accept",
+          "speaker": null,
+          "start": 480,
+          "end": 521
+        },
+        {
+          "quote": "From Consciousness proceeds Space.",
+          "subject": "Consciousness",
+          "predicate": "proceeds",
+          "object": "Space",
+          "relation": "DEPENDS_ON",
+          "decision": "defer",
+          "speaker": null,
+          "start": 522,
+          "end": 556
+        },
+        {
+          "quote": "From Space\nproceeds Wind.",
+          "subject": "Space",
+          "predicate": "proceeds",
+          "object": "Wind",
+          "relation": "DEPENDS_ON",
+          "decision": "defer",
+          "speaker": null,
+          "start": 557,
+          "end": 582
+        },
+        {
+          "quote": "From the Wind proceeds Heat.",
+          "subject": "the Wind",
+          "predicate": "proceeds",
+          "object": "Heat",
+          "relation": "DEPENDS_ON",
+          "decision": "defer",
+          "speaker": null,
+          "start": 583,
+          "end": 611
+        },
+        {
+          "quote": "From Heat proceeds Water",
+          "subject": "Heat",
+          "predicate": "proceeds",
+          "object": "Water",
+          "relation": "DEPENDS_ON",
+          "decision": "defer",
+          "speaker": null,
+          "start": 612,
+          "end": 636
+        },
+        {
+          "quote": "from Water is produced the Earth.",
+          "subject": "Water",
+          "predicate": "is produced",
+          "object": "the Earth",
+          "relation": "DEPENDS_ON",
+          "decision": "defer",
+          "speaker": null,
+          "start": 642,
+          "end": 675
+        }
+      ]
+    },
+    "source_lines": {
+      "passage": "mahabharata_ganguli_v3 lines 45641-45668",
+      "understanding_produces_consciousness": "lines 45647-45648",
+      "consciousness_proceeds_space": "line 45648",
+      "speaker_cue": "line 45589: The preceptor said",
+      "speech_close": "line 45705"
+    },
+    "existing_correct_extractions": [
+      {
+        "quote": "The Understanding\nproduces Consciousness.",
+        "subject": "The Understanding",
+        "object": "Consciousness",
+        "decision": "accept",
+        "basis": "Quote equals the passage text at its offsets. Arguments match the wording."
+      },
+      {
+        "quote": "From Consciousness proceeds Space.",
+        "subject": "Consciousness",
+        "object": "Space",
+        "decision": "defer",
+        "basis": "Quote equals the passage text at its offsets. Arguments match the wording. Source-first direction is kept."
+      }
+    ],
+    "missing_answers": [
+      "Retrieval: the passage is absent from the 14 default evidence passages for Q1.",
+      "fieldwork records no proposed answer. 'From Consciousness proceeds Space' is deferred, so Space is never offered.",
+      "'The Understanding produces Consciousness' is stored as relation CAUSES. The wording says only produces.",
+      "'From Consciousness proceeds Space' is stored as relation DEPENDS_ON. The wording says only proceeds.",
+      "The verb 'is produced' in 'from Water is produced the Earth' is stored with the same relation as proceeds.",
+      "The first two clauses are deferred with no subject or object."
+    ],
+    "attribution": {
+      "speaker_in_fieldwork": [
+        "None"
+      ],
+      "note": "Every extracted clause has speaker None. The source shows the passage inside speech opened at line 45589 by 'The preceptor said' and closed at line 45705.",
+      "missing": "No speech cue, speech start or speech end is recorded."
+    }
+  },
+  "reviewer_worksheet": {
+    "instructions": "Fill the empty fields from the source text. Leave a field empty if you have no judgment.",
+    "reviewer": "",
+    "relevant_passages": [
+      {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "relevant": null,
+        "note": ""
+      },
+      {
+        "passage_id": "mahabharata_ganguli_v3:65876-65915",
+        "relevant": null,
+        "note": ""
+      },
+      {
+        "passage_id": "mahabharata_ganguli_v3:73270-73309",
+        "relevant": null,
+        "note": ""
+      },
+      {
+        "passage_id": "mahabharata_ganguli_v3:46510-46537",
+        "relevant": null,
+        "note": ""
+      },
+      {
+        "passage_id": "mahabharata_ganguli_v2:11648-11671",
+        "relevant": null,
+        "note": ""
+      },
+      {
+        "passage_id": "mahabharata_ganguli_v3:69494-69523",
+        "relevant": null,
+        "note": ""
+      },
+      {
+        "passage_id": "mahabharata_ganguli_v2:10716-10745",
+        "relevant": null,
+        "note": ""
+      },
+      {
+        "passage_id": "mahabharata_ganguli_v3:68920-68954",
+        "relevant": null,
+        "note": ""
+      },
+      {
+        "passage_id": "mahabharata_ganguli_v3:42868-42896",
+        "relevant": null,
+        "note": ""
+      },
+      {
+        "passage_id": "mahabharata_ganguli_v2:10742-10768",
+        "relevant": null,
+        "note": ""
+      },
+      {
+        "passage_id": "mahabharata_ganguli_v3:58410-58435",
+        "relevant": null,
+        "note": ""
+      },
+      {
+        "passage_id": "mahabharata_ganguli_v3:46183-46211",
+        "relevant": null,
+        "note": ""
+      },
+      {
+        "passage_id": "mahabharata_ganguli_v1:56365-56392",
+        "relevant": null,
+        "note": ""
+      },
+      {
+        "passage_id": "mahabharata_ganguli_v3:52944-52971",
+        "relevant": null,
+        "note": ""
+      },
+      {
+        "passage_id": "mahabharata_ganguli_v3:46662-46691",
+        "relevant": null,
+        "note": ""
+      }
+    ],
+    "omissions": [],
+    "corrections": [],
+    "disagreements": [],
+    "status": "pending"
+  }
+}

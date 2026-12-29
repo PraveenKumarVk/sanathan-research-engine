@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "D01",
+    "conclusion": "Insufficient evidence to decide between readings.",
+    "ids": [
+      "mahabharata_ganguli_v3:65876-65915",
+      "mahabharata_ganguli_v3:73270-73309",
+      "mahabharata_ganguli_v3:46510-46537",
+      "mahabharata_ganguli_v2:11648-11671",
+      "mahabharata_ganguli_v3:69494-69523",
+      "mahabharata_ganguli_v2:10716-10745",
+      "mahabharata_ganguli_v3:68920-68954",
+      "mahabharata_ganguli_v3:42868-42896",
+      "mahabharata_ganguli_v2:10742-10768",
+      "mahabharata_ganguli_v3:58410-58435",
+      "mahabharata_ganguli_v3:46183-46211",
+      "mahabharata_ganguli_v1:56365-56392",
+      "mahabharata_ganguli_v3:52944-52971",
+      "mahabharata_ganguli_v3:46662-46691"
+    ],
+    "proposed": [],
+    "clauses": {
+      "mahabharata_ganguli_v3:45641-45668": [
+        {
+          "quote": "When primordial matter produces\nexistences through the action of the primal energy, the universe with all\nits potencies begins to flow from it.",
+          "subject": null,
+          "predicate": "produces",
+          "object": null,
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "After the same manner,\nprimordial matter produces thousands of existent things.",
+          "subject": null,
+          "predicate": "produces",
+          "object": null,
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "The Understanding\nproduces Consciousness.",
+          "subject": "The Understanding",
+          "predicate": "produces",
+          "object": "Consciousness",
+          "speaker": null,
+          "decision": "accept"
+        },
+        {
+          "quote": "From Consciousness proceeds Space.",
+          "subject": "Consciousness",
+          "predicate": "proceeds",
+          "object": "Space",
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "From Space\nproceeds Wind.",
+          "subject": "Space",
+          "predicate": "proceeds",
+          "object": "Wind",
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "From the Wind proceeds Heat.",
+          "subject": "the Wind",
+          "predicate": "proceeds",
+          "object": "Heat",
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "From Heat proceeds Water",
+          "subject": "Heat",
+          "predicate": "proceeds",
+          "object": "Water",
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "from Water is produced the Earth.",
+          "subject": "Water",
+          "predicate": "is produced",
+          "object": "the Earth",
+          "speaker": null,
+          "decision": "defer"
+        }
+      ]
+    }
+  },
+  {
+    "id": "D02",
+    "conclusion": "Insufficient evidence to decide between readings.",
+    "ids": [
+      "mahabharata_ganguli_v3:45641-45668",
+      "mahabharata_ganguli_v3:45889-45918",
+      "mahabharata_ganguli_v4:30077-30089",
+      "mahabharata_ganguli_v4:35355-35390",
+      "mahabharata_ganguli_v3:45709-45738",
+      "mahabharata_ganguli_v4:30853-30880",
+      "mahabharata_ganguli_v4:31014-31042",
+      "mahabharata_ganguli_v3:57727-57758",
+      "mahabharata_ganguli_v3:68818-68856",
+      "mahabharata_ganguli_v2:26362-26393"
+    ],
+    "proposed": [],
+    "clauses": {
+      "mahabharata_ganguli_v3:45641-45668": [
+        {
+          "quote": "When primordial matter produces\nexistences through the action of the primal energy, the universe with all\nits potencies begins to flow from it.",
+          "subject": null,
+          "predicate": "produces",
+          "object": null,
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "After the same manner,\nprimordial matter produces thousands of existent things.",
+          "subject": null,
+          "predicate": "produces",
+          "object": null,
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "The Understanding\nproduces Consciousness.",
+          "subject": "The Understanding",
+          "predicate": "produces",
+          "object": "Consciousness",
+          "speaker": null,
+          "decision": "accept"
+        },
+        {
+          "quote": "From Consciousness proceeds Space.",
+          "subject": "Consciousness",
+          "predicate": "proceeds",
+          "object": "Space",
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "From Space\nproceeds Wind.",
+          "subject": "Space",
+          "predicate": "proceeds",
+          "object": "Wind",
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "From the Wind proceeds Heat.",
+          "subject": "the Wind",
+          "predicate": "proceeds",
+          "object": "Heat",
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "From Heat proceeds Water",
+          "subject": "Heat",
+          "predicate": "proceeds",
+          "object": "Water",
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "from Water is produced the Earth.",
+          "subject": "Water",
+          "predicate": "is produced",
+          "object": "the Earth",
+          "speaker": null,
+          "decision": "defer"
+        }
+      ]
+    }
+  },
+  {
+    "id": "D03",
+    "conclusion": "Insufficient evidence to decide between readings.",
+    "ids": [
+      "mahabharata_ganguli_v3:44818-44840",
+      "mahabharata_ganguli_v2:25295-25322",
+      "mahabharata_ganguli_v2:26444-26471",
+      "mahabharata_ganguli_v1:42911-42937",
+      "mahabharata_ganguli_v2:26416-26447",
+      "mahabharata_ganguli_v2:57739-57770",
+      "mahabharata_ganguli_v3:71521-71559",
+      "mahabharata_ganguli_v1:48169-48196",
+      "mahabharata_ganguli_v2:25816-25846"
+    ],
+    "proposed": [],
+    "clauses": {
+      "mahabharata_ganguli_v3:44818-44840": [],
+      "mahabharata_ganguli_v2:26416-26447": []
+    }
+  },
+  {
+    "id": "D04",
+    "conclusion": "Insufficient evidence to decide between readings.",
+    "ids": [
+      "mahabharata_ganguli_v3:65876-65915",
+      "mahabharata_ganguli_v3:73270-73309",
+      "mahabharata_ganguli_v3:46510-46537",
+      "mahabharata_ganguli_v2:11648-11671",
+      "mahabharata_ganguli_v3:69494-69523",
+      "mahabharata_ganguli_v2:10716-10745",
+      "mahabharata_ganguli_v3:68920-68954",
+      "mahabharata_ganguli_v3:42868-42896",
+      "mahabharata_ganguli_v2:10742-10768",
+      "mahabharata_ganguli_v3:58410-58435",
+      "mahabharata_ganguli_v3:46183-46211",
+      "mahabharata_ganguli_v1:56365-56392",
+      "mahabharata_ganguli_v3:52944-52971",
+      "mahabharata_ganguli_v3:46662-46691"
+    ],
+    "proposed": [],
+    "clauses": {
+      "mahabharata_ganguli_v3:68463-68501": [
+        {
+          "quote": "These produce\nuniformity of perceptions even as time, subject to its own laws, produces",
+          "subject": null,
+          "predicate": "produces",
+          "object": null,
+          "speaker": null,
+          "decision": "defer"
+        }
+      ]
+    }
+  },
+  {
+    "id": "D05",
+    "conclusion": "Insufficient evidence to decide between readings.",
+    "ids": [
+      "mahabharata_ganguli_v1:38068-38084",
+      "mahabharata_ganguli_v2:10765-10791",
+      "mahabharata_ganguli_v2:10742-10768",
+      "mahabharata_ganguli_v2:10788-10814",
+      "mahabharata_ganguli_v3:68409-68438",
+      "mahabharata_ganguli_v2:2214-2234",
+      "mahabharata_ganguli_v3:5023-5049",
+      "mahabharata_ganguli_v3:50117-50144",
+      "mahabharata_ganguli_v2:37094-37128",
+      "mahabharata_ganguli_v3:36994-37023"
+    ],
+    "proposed": [],
+    "clauses": {
+      "mahabharata_ganguli_v3:45709-45738": [
+        {
+          "quote": "It is the cause of the Mind.",
+          "subject": null,
+          "predicate": "is the cause of",
+          "object": null,
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "The Soul's\napprehensions of form, etc., are due to past desires.[723] The Soul, when\nit becomes endued with those causes (viz., desire), is led to the state\nof its being engaged in acts.",
+          "subject": null,
+          "predicate": "causes",
+          "object": null,
+          "speaker": null,
+          "decision": "defer"
+        }
+      ]
+    }
+  },
+  {
+    "id": "D06",
+    "conclusion": "Insufficient evidence to decide between readings.",
+    "ids": [
+      "mahabharata_ganguli_v3:48539-48566",
+      "mahabharata_ganguli_v3:63188-63214",
+      "mahabharata_ganguli_v1:880-912",
+      "mahabharata_ganguli_v4:26864-26895",
+      "mahabharata_ganguli_v4:29087-29100",
+      "mahabharata_ganguli_v2:37094-37128",
+      "mahabharata_ganguli_v3:54846-54874",
+      "mahabharata_ganguli_v3:71521-71559",
+      "mahabharata_ganguli_v2:23566-23597"
+    ],
+    "proposed": [],
+    "clauses": {
+      "mahabharata_ganguli_v3:45592-45620": []
+    }
+  },
+  {
+    "id": "D07",
+    "conclusion": "Insufficient evidence to decide between readings.",
+    "ids": [
+      "mahabharata_ganguli_v2:36668-36713",
+      "mahabharata_ganguli_v3:48354-48383",
+      "mahabharata_ganguli_v4:30743-30772",
+      "mahabharata_ganguli_v3:49952-49980",
+      "mahabharata_ganguli_v3:54743-54774",
+      "mahabharata_ganguli_v3:36994-37023",
+      "mahabharata_ganguli_v2:23566-23597"
+    ],
+    "proposed": [],
+    "clauses": {
+      "mahabharata_ganguli_v3:48354-48383": [],
+      "mahabharata_ganguli_v3:45641-45668": [
+        {
+          "quote": "When primordial matter produces\nexistences through the action of the primal energy, the universe with all\nits potencies begins to flow from it.",
+          "subject": null,
+          "predicate": "produces",
+          "object": null,
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "After the same manner,\nprimordial matter produces thousands of existent things.",
+          "subject": null,
+          "predicate": "produces",
+          "object": null,
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "The Understanding\nproduces Consciousness.",
+          "subject": "The Understanding",
+          "predicate": "produces",
+          "object": "Consciousness",
+          "speaker": null,
+          "decision": "accept"
+        },
+        {
+          "quote": "From Consciousness proceeds Space.",
+          "subject": "Consciousness",
+          "predicate": "proceeds",
+          "object": "Space",
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "From Space\nproceeds Wind.",
+          "subject": "Space",
+          "predicate": "proceeds",
+          "object": "Wind",
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "From the Wind proceeds Heat.",
+          "subject": "the Wind",
+          "predicate": "proceeds",
+          "object": "Heat",
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "From Heat proceeds Water",
+          "subject": "Heat",
+          "predicate": "proceeds",
+          "object": "Water",
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "from Water is produced the Earth.",
+          "subject": "Water",
+          "predicate": "is produced",
+          "object": "the Earth",
+          "speaker": null,
+          "decision": "defer"
+        }
+      ]
+    }
+  },
+  {
+    "id": "D08",
+    "conclusion": "Insufficient evidence to decide between readings.",
+    "ids": [
+      "mahabharata_ganguli_v1:48006-48032",
+      "mahabharata_ganguli_v3:45641-45668",
+      "mahabharata_ganguli_v4:34501-34515",
+      "mahabharata_ganguli_v1:36762-36789",
+      "mahabharata_ganguli_v2:24181-24209",
+      "mahabharata_ganguli_v3:16649-16661",
+      "mahabharata_ganguli_v4:30853-30880",
+      "mahabharata_ganguli_v3:73236-73275",
+      "mahabharata_ganguli_v2:13452-13480",
+      "mahabharata_ganguli_v1:15990-16013"
+    ],
+    "proposed": [],
+    "clauses": {
+      "mahabharata_ganguli_v3:48354-48383": [],
+      "mahabharata_ganguli_v2:36668-36713": [],
+      "mahabharata_ganguli_v3:45641-45668": [
+        {
+          "quote": "When primordial matter produces\nexistences through the action of the primal energy, the universe with all\nits potencies begins to flow from it.",
+          "subject": null,
+          "predicate": "produces",
+          "object": null,
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "After the same manner,\nprimordial matter produces thousands of existent things.",
+          "subject": null,
+          "predicate": "produces",
+          "object": null,
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "The Understanding\nproduces Consciousness.",
+          "subject": "The Understanding",
+          "predicate": "produces",
+          "object": "Consciousness",
+          "speaker": null,
+          "decision": "accept"
+        },
+        {
+          "quote": "From Consciousness proceeds Space.",
+          "subject": "Consciousness",
+          "predicate": "proceeds",
+          "object": "Space",
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "From Space\nproceeds Wind.",
+          "subject": "Space",
+          "predicate": "proceeds",
+          "object": "Wind",
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "From the Wind proceeds Heat.",
+          "subject": "the Wind",
+          "predicate": "proceeds",
+          "object": "Heat",
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "From Heat proceeds Water",
+          "subject": "Heat",
+          "predicate": "proceeds",
+          "object": "Water",
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "from Water is produced the Earth.",
+          "subject": "Water",
+          "predicate": "is produced",
+          "object": "the Earth",
+          "speaker": null,
+          "decision": "defer"
+        }
+      ]
+    }
+  },
+  {
+    "id": "D09",
+    "conclusion": "Insufficient evidence to decide between readings.",
+    "ids": [
+      "mahabharata_ganguli_v2:25651-25659",
+      "mahabharata_ganguli_v4:28823-28853",
+      "mahabharata_ganguli_v4:29057-29090",
+      "mahabharata_ganguli_v3:56795-56823",
+      "mahabharata_ganguli_v3:68595-68627",
+      "mahabharata_ganguli_v3:36994-37023",
+      "mahabharata_ganguli_v3:57853-57879",
+      "mahabharata_ganguli_v4:23537-23568",
+      "mahabharata_ganguli_v3:49006-49034"
+    ],
+    "proposed": [],
+    "clauses": {
+      "mahabharata_ganguli_v3:45173-45202": [
+        {
+          "quote": "From action proceed fruits\n(i.e., consequences, good and bad).",
+          "subject": null,
+          "predicate": "proceed",
+          "object": null,
+          "speaker": null,
+          "decision": "defer"
+        }
+      ]
+    }
+  },
+  {
+    "id": "D10",
+    "conclusion": "Insufficient evidence to decide between readings.",
+    "ids": [
+      "mahabharata_ganguli_v4:2649-2674",
+      "mahabharata_ganguli_v3:74421-74454",
+      "mahabharata_ganguli_v3:43359-43365",
+      "mahabharata_ganguli_v3:48498-48509",
+      "mahabharata_ganguli_v4:26829-26867",
+      "mahabharata_ganguli_v3:48380-48407",
+      "mahabharata_ganguli_v4:3608-3634",
+      "mahabharata_ganguli_v4:2218-2244",
+      "mahabharata_ganguli_v1:314-344",
+      "mahabharata_ganguli_v3:71722-71758",
+      "mahabharata_ganguli_v2:26099-26131",
+      "mahabharata_ganguli_v3:67556-67587",
+      "mahabharata_ganguli_v4:35322-35358"
+    ],
+    "proposed": [],
+    "clauses": {
+      "mahabharata_ganguli_v3:58072-58100": [],
+      "mahabharata_ganguli_v4:21693-21719": [
+        {
+          "quote": "the end of all creatures (for it is in Him that all things merge at the\nuniversal dissolution); He that is the faultless Path; He that in the\nform of Jiva, leads to Emancipation; He that leads (Jiva to\nEmancipation); He that has none to lead Him; He that is endued with great\nmight; He that is the foremost of all beings possessed of might; He that\nis the foremost of all Beings conversant with duty and\nreligion (CCCXCVI--CDIV); He that joins, at the time of creation, the\ndisunited elements for forming all objects; He that resides in all\nbodies; He that causes all creatures to act in the form of Kshetrajna; He\nthat creates all creatures after destroying them at the universal\ndissolution; He unto whom every one bows with reverence; He that is\nextended over the entire universe; He that owns the primeval golden egg\nas his abdomen (whence, as from the female uterus), everything proceeds;\nHe that destroys the foes of the deities; He that overspreads all things\n(being the material cause whence they spring); He that spreads sweet\nperfumes; He that disregards the pleasures of the senses (CDV--CDXV); He\nthat is identifiable with the seasons; He at whose sight alone all\nworshippers succeed in obtaining the great object of their wish; He that\nweakens all creatures; He that dwells in the firmament of the heart,\ndepending upon His own glory and puissance; He that is capable of being\nknown everywhere (in consequence of His omnipresence); He that inspires\neveryone with dread; He in whom all creatures dwell; He that is clever in\naccomplishing all acts; He that constitutes the rest of all creatures\n(being, as He is, the embodiment of Emancipation); He that is endued with\ncompetence greater than that of other Beings (CDXVI--CDXXV); He in whom\nthe whole Universe is spread out; He that is Himself immobile and in whom\nall things rest for ever; He that is an object of proof; He that is the",
+          "subject": null,
+          "predicate": "causes",
+          "object": null,
+          "speaker": null,
+          "decision": "defer"
+        }
+      ]
+    }
+  },
+  {
+    "id": "D11",
+    "conclusion": "Insufficient evidence to decide between readings.",
+    "ids": [
+      "mahabharata_ganguli_v4:3943-3968",
+      "mahabharata_ganguli_v3:63864-63895",
+      "mahabharata_ganguli_v4:37376-37404",
+      "mahabharata_ganguli_v1:46593-46620",
+      "mahabharata_ganguli_v4:39536-39563",
+      "mahabharata_ganguli_v3:36994-37023",
+      "mahabharata_ganguli_v3:16649-16661",
+      "mahabharata_ganguli_v1:15990-16013",
+      "mahabharata_ganguli_v1:20843-20872",
+      "mahabharata_ganguli_v1:19631-19660"
+    ],
+    "proposed": [],
+    "clauses": {}
+  },
+  {
+    "id": "D12",
+    "conclusion": "Insufficient evidence to decide between readings.",
+    "ids": [
+      "mahabharata_ganguli_v4:30900-30925",
+      "mahabharata_ganguli_v4:30142-30172",
+      "mahabharata_ganguli_v4:29820-29831",
+      "mahabharata_ganguli_v4:30716-30739",
+      "mahabharata_ganguli_v4:30990-31018",
+      "mahabharata_ganguli_v3:67417-67454"
+    ],
+    "proposed": [],
+    "clauses": {
+      "mahabharata_ganguli_v4:30900-30925": [
+        {
+          "quote": "From egoism is produced the development\ncalled the great elements.",
+          "subject": null,
+          "predicate": "is produced",
+          "object": null,
+          "speaker": null,
+          "decision": "defer"
+        }
+      ]
+    }
+  },
+  {
+    "id": "D13",
+    "conclusion": "Insufficient evidence to decide between readings.",
+    "ids": [
+      "mahabharata_ganguli_v3:47600-47626",
+      "mahabharata_ganguli_v4:23842-23870",
+      "mahabharata_ganguli_v4:19250-19278",
+      "mahabharata_ganguli_v4:7123-7135",
+      "mahabharata_ganguli_v4:27052-27099",
+      "mahabharata_ganguli_v3:16626-16652",
+      "mahabharata_ganguli_v3:46441-46468",
+      "mahabharata_ganguli_v1:15990-16013",
+      "mahabharata_ganguli_v3:16649-16661",
+      "mahabharata_ganguli_v3:37370-37396"
+    ],
+    "proposed": [],
+    "clauses": {
+      "mahabharata_ganguli_v1:853-883": [
+        {
+          "quote": "All states, the good and the evil, in the three\nworlds, are caused by Time.",
+          "subject": null,
+          "predicate": "are caused by",
+          "object": null,
+          "speaker": null,
+          "decision": "defer"
+        }
+      ]
+    }
+  },
+  {
+    "id": "D14",
+    "conclusion": "Insufficient evidence to decide between readings.",
+    "ids": [
+      "mahabharata_ganguli_v3:48275-48303",
+      "mahabharata_ganguli_v3:48563-48568",
+      "mahabharata_ganguli_v3:48300-48326",
+      "mahabharata_ganguli_v1:37190-37218",
+      "mahabharata_ganguli_v4:16714-16742",
+      "mahabharata_ganguli_v3:16649-16661",
+      "mahabharata_ganguli_v4:16115-16143",
+      "mahabharata_ganguli_v1:51355-51381",
+      "mahabharata_ganguli_v2:11623-11651",
+      "mahabharata_ganguli_v3:71521-71559"
+    ],
+    "proposed": [],
+    "clauses": {
+      "mahabharata_ganguli_v3:48300-48326": [],
+      "mahabharata_ganguli_v2:25968-25995": []
+    }
+  },
+  {
+    "id": "D15",
+    "conclusion": "Insufficient evidence to decide between readings.",
+    "ids": [
+      "bhagavad_gita_arnold:2559-2576",
+      "bhagavad_gita_arnold:594-627",
+      "bhagavad_gita_arnold:1490-1508",
+      "bhagavad_gita_arnold:2449-2456",
+      "bhagavad_gita_arnold:1047-1078",
+      "bhagavad_gita_arnold:881-925",
+      "bhagavad_gita_arnold:3310-3327",
+      "bhagavad_gita_arnold:1396-1450"
+    ],
+    "proposed": [],
+    "clauses": {
+      "bhagavad_gita_arnold:1444-1495": [
+        {
+          "quote": "this vast company of living things--\n  Again and yet again produced--expires\n  At Brahma's Nightfall; and, at Brahma's Dawn,\n  Riseth, without its will, to life new-born.",
+          "subject": null,
+          "predicate": "produced",
+          "object": null,
+          "speaker": null,
+          "decision": "defer"
+        }
+      ]
+    }
+  },
+  {
+    "id": "D16",
+    "conclusion": "Insufficient evidence to decide between readings.",
+    "ids": [
+      "mahabharata_ganguli_v3:47600-47626",
+      "mahabharata_ganguli_v4:23842-23870",
+      "mahabharata_ganguli_v4:19250-19278",
+      "mahabharata_ganguli_v4:7123-7135",
+      "mahabharata_ganguli_v4:27052-27099",
+      "mahabharata_ganguli_v1:15990-16013",
+      "mahabharata_ganguli_v3:16649-16661",
+      "mahabharata_ganguli_v3:67417-67454",
+      "mahabharata_ganguli_v3:35336-35363",
+      "mahabharata_ganguli_v3:42945-42978"
+    ],
+    "proposed": [],
+    "clauses": {
+      "mahabharata_ganguli_v3:22767-22793": [
+        {
+          "quote": "From day to day thousands of causes spring up\nfor sorrow and thousands of causes for fear.",
+          "subject": null,
+          "predicate": "causes",
+          "object": null,
+          "speaker": null,
+          "decision": "defer"
+        }
+      ]
+    }
+  },
+  {
+    "id": "D17",
+    "conclusion": "Insufficient evidence to decide between readings.",
+    "ids": [
+      "mahabharata_ganguli_v4:2649-2674",
+      "mahabharata_ganguli_v3:74421-74454",
+      "mahabharata_ganguli_v3:43359-43365",
+      "mahabharata_ganguli_v3:48498-48509",
+      "mahabharata_ganguli_v4:26829-26867",
+      "mahabharata_ganguli_v3:48380-48407",
+      "mahabharata_ganguli_v4:3608-3634",
+      "mahabharata_ganguli_v4:2218-2244",
+      "mahabharata_ganguli_v1:314-344",
+      "mahabharata_ganguli_v3:71722-71758",
+      "mahabharata_ganguli_v2:26099-26131",
+      "mahabharata_ganguli_v3:67556-67587",
+      "mahabharata_ganguli_v4:35322-35358"
+    ],
+    "proposed": [],
+    "clauses": {
+      "mahabharata_ganguli_v3:42945-42978": []
+    }
+  },
+  {
+    "id": "D18",
+    "conclusion": "Insufficient evidence to decide between readings.",
+    "ids": [
+      "yoga_sutras_johnston:2977-2981",
+      "yoga_sutras_johnston:2944-2980",
+      "yoga_sutras_johnston:3359-3374",
+      "yoga_sutras_johnston:1179-1192",
+      "yoga_sutras_johnston:2580-2590",
+      "yoga_sutras_johnston:1812-1846",
+      "yoga_sutras_johnston:2190-2222",
+      "yoga_sutras_johnston:3122-3143"
+    ],
+    "proposed": [],
+    "clauses": {}
+  },
+  {
+    "id": "D19",
+    "conclusion": "Insufficient evidence to decide between readings.",
+    "ids": [
+      "mahabharata_ganguli_v3:46510-46537",
+      "mahabharata_ganguli_v3:46487-46513",
+      "mahabharata_ganguli_v3:68889-68924",
+      "mahabharata_ganguli_v3:68624-68659",
+      "mahabharata_ganguli_v3:73786-73819",
+      "mahabharata_ganguli_v2:37094-37128",
+      "mahabharata_ganguli_v2:11623-11651",
+      "mahabharata_ganguli_v1:20843-20872",
+      "mahabharata_ganguli_v1:32217-32243"
+    ],
+    "proposed": [],
+    "clauses": {
+      "mahabharata_ganguli_v3:46510-46537": []
+    }
+  },
+  {
+    "id": "D20",
+    "conclusion": "Insufficient evidence to decide between readings.",
+    "ids": [
+      "mahabharata_ganguli_v4:34777-34825",
+      "mahabharata_ganguli_v3:68920-68954",
+      "mahabharata_ganguli_v3:52472-52496",
+      "mahabharata_ganguli_v3:46487-46513",
+      "mahabharata_ganguli_v3:67783-67822",
+      "mahabharata_ganguli_v2:37094-37128",
+      "mahabharata_ganguli_v3:49006-49034",
+      "mahabharata_ganguli_v3:71521-71559",
+      "mahabharata_ganguli_v3:73236-73275"
+    ],
+    "proposed": [],
+    "clauses": {
+      "mahabharata_ganguli_v3:68920-68954": []
+    }
+  },
+  {
+    "id": "D21",
+    "conclusion": "Insufficient evidence to decide between readings.",
+    "ids": [
+      "mahabharata_ganguli_v4:38041-38073",
+      "mahabharata_ganguli_v3:25565-25593",
+      "mahabharata_ganguli_v2:10152-10183",
+      "mahabharata_ganguli_v4:34777-34825",
+      "mahabharata_ganguli_v3:22810-22838",
+      "mahabharata_ganguli_v2:2214-2234",
+      "mahabharata_ganguli_v3:5023-5049",
+      "mahabharata_ganguli_v3:50117-50144",
+      "mahabharata_ganguli_v2:37094-37128",
+      "mahabharata_ganguli_v3:36994-37023"
+    ],
+    "proposed": [],
+    "clauses": {
+      "mahabharata_ganguli_v1:49165-49191": []
+    }
+  },
+  {
+    "id": "D22",
+    "conclusion": "Insufficient evidence to decide between readings.",
+    "ids": [
+      "mahabharata_ganguli_v1:45682-45710",
+      "mahabharata_ganguli_v4:35180-35221",
+      "mahabharata_ganguli_v3:58446-58472",
+      "mahabharata_ganguli_v3:45641-45668",
+      "mahabharata_ganguli_v3:72114-72142",
+      "mahabharata_ganguli_v1:32047-32075",
+      "mahabharata_ganguli_v3:16649-16661",
+      "mahabharata_ganguli_v4:25592-25629",
+      "mahabharata_ganguli_v1:15990-16013"
+    ],
+    "proposed": [],
+    "clauses": {
+      "mahabharata_ganguli_v1:45682-45710": [
+        {
+          "quote": "O most valiant of men, the mind of living creatures is the cause of\nall perception, and, therefore, it cannot be cognisant of more than one",
+          "subject": null,
+          "predicate": "is the cause of",
+          "object": null,
+          "speaker": null,
+          "decision": "defer"
+        }
+      ]
+    }
+  },
+  {
+    "id": "D23",
+    "conclusion": "Insufficient evidence to decide between readings.",
+    "ids": [
+      "bhagavad_gita_arnold:1652-1672",
+      "bhagavad_gita_arnold:1221-1265",
+      "bhagavad_gita_arnold:2449-2456",
+      "bhagavad_gita_arnold:2559-2576",
+      "bhagavad_gita_arnold:1490-1508",
+      "bhagavad_gita_arnold:3310-3327",
+      "bhagavad_gita_arnold:594-627",
+      "bhagavad_gita_arnold:1047-1078",
+      "bhagavad_gita_arnold:758-790",
+      "bhagavad_gita_arnold:920-959"
+    ],
+    "proposed": [],
+    "clauses": {
+      "bhagavad_gita_arnold:1444-1495": [
+        {
+          "quote": "this vast company of living things--\n  Again and yet again produced--expires\n  At Brahma's Nightfall; and, at Brahma's Dawn,\n  Riseth, without its will, to life new-born.",
+          "subject": null,
+          "predicate": "produced",
+          "object": null,
+          "speaker": null,
+          "decision": "defer"
+        }
+      ],
+      "bhagavad_gita_arnold:2461-2516": [
+        {
+          "quote": "When at all gateways of the Body shines\n  The Lamp of Knowledge, then may one see well\n  Soothfastness settled in that city reigns;\n  Where longing is, and ardour, and unrest,\n  Impulse to strive and gain, and avarice,\n  Those spring from Passion--Prince!--engrained; and where\n  Darkness and dulness, sloth and stupor are,\n  'Tis Ignorance hath caused them, Kuru Chief!",
+          "subject": null,
+          "predicate": "caused",
+          "object": null,
+          "speaker": null,
+          "decision": "defer"
+        }
+      ]
+    }
+  },
+  {
+    "id": "D24",
+    "conclusion": "Insufficient evidence to decide between readings.",
+    "ids": [
+      "mahabharata_ganguli_v3:45641-45668",
+      "mahabharata_ganguli_v3:40755-40784",
+      "mahabharata_ganguli_v2:10209-10239",
+      "mahabharata_ganguli_v4:35385-35424",
+      "mahabharata_ganguli_v3:45173-45202",
+      "mahabharata_ganguli_v2:13352-13379",
+      "mahabharata_ganguli_v3:26094-26122",
+      "mahabharata_ganguli_v3:16649-16661"
+    ],
+    "proposed": [],
+    "clauses": {
+      "mahabharata_ganguli_v3:45173-45202": [
+        {
+          "quote": "From action proceed fruits\n(i.e., consequences, good and bad).",
+          "subject": null,
+          "predicate": "proceed",
+          "object": null,
+          "speaker": null,
+          "decision": "defer"
+        }
+      ]
+    }
+  },
+  {
+    "id": "D25",
+    "conclusion": "Insufficient evidence to decide between readings.",
+    "ids": [
+      "brahma_sutras_ramanuja_thibaut:4929-4956",
+      "brahma_sutras_ramanuja_thibaut:3745-3777",
+      "brahma_sutras_ramanuja_thibaut:1634-1665",
+      "brahma_sutras_shankara_thibaut1:13915-13944",
+      "yoga_sutras_johnston:1527-1545",
+      "brahma_sutras_ramanuja_thibaut:1349-1382",
+      "brahma_sutras_ramanuja_thibaut:1234-1267",
+      "brahma_sutras_ramanuja_thibaut:3928-3957",
+      "brahma_sutras_shankara_thibaut1:10599-10628",
+      "brahma_sutras_ramanuja_thibaut:1916-1953",
+      "brahma_sutras_ramanuja_thibaut:2686-2714",
+      "brahma_sutras_ramanuja_thibaut:2711-2736",
+      "yoga_sutras_johnston:234-243",
+      "brahma_sutras_ramanuja_thibaut:18924-18950",
+      "brahma_sutras_ramanuja_thibaut:17790-17834"
+    ],
+    "proposed": [],
+    "clauses": {
+      "mahabharata_ganguli_v3:45641-45668": [
+        {
+          "quote": "When primordial matter produces\nexistences through the action of the primal energy, the universe with all\nits potencies begins to flow from it.",
+          "subject": null,
+          "predicate": "produces",
+          "object": null,
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "After the same manner,\nprimordial matter produces thousands of existent things.",
+          "subject": null,
+          "predicate": "produces",
+          "object": null,
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "The Understanding\nproduces Consciousness.",
+          "subject": "The Understanding",
+          "predicate": "produces",
+          "object": "Consciousness",
+          "speaker": null,
+          "decision": "accept"
+        },
+        {
+          "quote": "From Consciousness proceeds Space.",
+          "subject": "Consciousness",
+          "predicate": "proceeds",
+          "object": "Space",
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "From Space\nproceeds Wind.",
+          "subject": "Space",
+          "predicate": "proceeds",
+          "object": "Wind",
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "From the Wind proceeds Heat.",
+          "subject": "the Wind",
+          "predicate": "proceeds",
+          "object": "Heat",
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "From Heat proceeds Water",
+          "subject": "Heat",
+          "predicate": "proceeds",
+          "object": "Water",
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "from Water is produced the Earth.",
+          "subject": "Water",
+          "predicate": "is produced",
+          "object": "the Earth",
+          "speaker": null,
+          "decision": "defer"
+        }
+      ]
+    }
+  },
+  {
+    "id": "D26",
+    "conclusion": "Insufficient evidence to decide between readings.",
+    "ids": [
+      "mahabharata_ganguli_v2:37548-37594",
+      "mahabharata_ganguli_v2:37588-37629",
+      "mahabharata_ganguli_v3:46464-46491",
+      "mahabharata_ganguli_v4:7538-7569",
+      "mahabharata_ganguli_v3:42992-43023",
+      "mahabharata_ganguli_v3:45641-45668",
+      "mahabharata_ganguli_v3:68210-68251",
+      "mahabharata_ganguli_v1:25849-25879",
+      "mahabharata_ganguli_v3:68950-68991",
+      "mahabharata_ganguli_v3:16649-16661"
+    ],
+    "proposed": [],
+    "clauses": {
+      "mahabharata_ganguli_v3:45641-45668": [
+        {
+          "quote": "When primordial matter produces\nexistences through the action of the primal energy, the universe with all\nits potencies begins to flow from it.",
+          "subject": null,
+          "predicate": "produces",
+          "object": null,
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "After the same manner,\nprimordial matter produces thousands of existent things.",
+          "subject": null,
+          "predicate": "produces",
+          "object": null,
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "The Understanding\nproduces Consciousness.",
+          "subject": "The Understanding",
+          "predicate": "produces",
+          "object": "Consciousness",
+          "speaker": null,
+          "decision": "accept"
+        },
+        {
+          "quote": "From Consciousness proceeds Space.",
+          "subject": "Consciousness",
+          "predicate": "proceeds",
+          "object": "Space",
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "From Space\nproceeds Wind.",
+          "subject": "Space",
+          "predicate": "proceeds",
+          "object": "Wind",
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "From the Wind proceeds Heat.",
+          "subject": "the Wind",
+          "predicate": "proceeds",
+          "object": "Heat",
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "From Heat proceeds Water",
+          "subject": "Heat",
+          "predicate": "proceeds",
+          "object": "Water",
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "from Water is produced the Earth.",
+          "subject": "Water",
+          "predicate": "is produced",
+          "object": "the Earth",
+          "speaker": null,
+          "decision": "defer"
+        }
+      ],
+      "mahabharata_ganguli_v3:45049-45076": [
+        {
+          "quote": "When, however, he turns back, he is said\nto set by withdrawing those rays unto himself.[687] Repeatedly led along\nthe path that is created by acts, he obtains the fruits of his acts in\nconsequence of his having followed the practice of acts.[688] Desire for\nthe objects of the senses keeps away from a person who does not indulge\nin such desire.",
+          "subject": null,
+          "predicate": "followed",
+          "object": null,
+          "speaker": null,
+          "decision": "defer"
+        }
+      ]
+    }
+  },
+  {
+    "id": "D27",
+    "conclusion": "Insufficient evidence to decide between readings.",
+    "ids": [
+      "mahabharata_ganguli_v3:45592-45620",
+      "mahabharata_ganguli_v4:21306-21333",
+      "mahabharata_ganguli_v3:62449-62474",
+      "mahabharata_ganguli_v2:15896-15924",
+      "mahabharata_ganguli_v3:62325-62352",
+      "mahabharata_ganguli_v3:48300-48326",
+      "mahabharata_ganguli_v3:48563-48568",
+      "mahabharata_ganguli_v2:25968-25995",
+      "mahabharata_ganguli_v1:47050-47078",
+      "mahabharata_ganguli_v1:46452-46478",
+      "mahabharata_ganguli_v3:57000-57030",
+      "mahabharata_ganguli_v4:2649-2674",
+      "mahabharata_ganguli_v4:3920-3946",
+      "mahabharata_ganguli_v2:30262-30278"
+    ],
+    "proposed": [],
+    "clauses": {
+      "mahabharata_ganguli_v3:45592-45620": []
+    }
+  },
+  {
+    "id": "D28",
+    "conclusion": "Insufficient evidence to decide between readings.",
+    "ids": [
+      "brahma_sutras_ramanuja_thibaut:15244-15270",
+      "brahma_sutras_ramanuja_thibaut:7413-7440",
+      "brahma_sutras_ramanuja_thibaut:7437-7463",
+      "upanishads_paramananda:1416-1468",
+      "upanishads_paramananda:1381-1419",
+      "mahabharata_ganguli_v2:37094-37128",
+      "brahma_sutras_shankara_thibaut1:17236-17267",
+      "brahma_sutras_ramanuja_thibaut:2036-2073"
+    ],
+    "proposed": [],
+    "clauses": {
+      "upanishads_paramananda:521-557": []
+    }
+  },
+  {
+    "id": "D29",
+    "conclusion": "Insufficient evidence to decide between readings.",
+    "ids": [
+      "brahma_sutras_ramanuja_thibaut:19012-19049",
+      "brahma_sutras_shankara_thibaut1:17640-17672",
+      "brahma_sutras_ramanuja_thibaut:6681-6710",
+      "brahma_sutras_ramanuja_thibaut:18972-19015",
+      "brahma_sutras_ramanuja_thibaut:6707-6734",
+      "brahma_sutras_shankara_thibaut1:17320-17352",
+      "yoga_sutras_johnston:2484-2500",
+      "brahma_sutras_shankara_thibaut1:17291-17324"
+    ],
+    "proposed": [],
+    "clauses": {}
+  },
+  {
+    "id": "D30",
+    "conclusion": "Insufficient evidence to decide between readings.",
+    "ids": [
+      "yoga_vasistha_mitra_v3p2:8644-8682",
+      "yoga_vasistha_mitra_v4p1:22217-22253",
+      "yoga_vasistha_mitra_v3p2:6451-6485",
+      "yoga_vasistha_mitra_v2p1:8776-8812",
+      "yoga_vasistha_mitra_v4p1:1315-1356",
+      "yoga_vasistha_mitra_v4p2:22548-22582",
+      "yoga_vasistha_mitra_v4p2:12898-12936",
+      "yoga_vasistha_mitra_v2p1:3310-3352",
+      "yoga_vasistha_mitra_v3p2:21865-21888"
+    ],
+    "proposed": [],
+    "clauses": {
+      "yoga_vasistha_mitra_v2p2:10145-10188": [],
+      "yoga_vasistha_mitra_v3p2:11443-11476": [
+        {
+          "quote": "The lotuses and conch-shells are of the same substance, as the\nstone in which they are carved and engraved; but the world and all\nits contents that contained in the intellect, are neither of the same\nsubstance nor of the same nature (because of their perishableness).",
+          "subject": null,
+          "predicate": "contained",
+          "object": null,
+          "speaker": null,
+          "decision": "defer"
+        },
+        {
+          "quote": "Again the big block of stone which serves for the comparison of\nthe divine Intellect, is itself contained in the same; and while the\nfigures of the former are carved out of its body, those of the latter\nare eternally inherent in it.",
+          "subject": null,
+          "predicate": "contained",
+          "object": null,
+          "speaker": null,
+          "decision": "defer"
+        }
+      ]
+    }
+  }
+]

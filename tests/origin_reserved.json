@@ -1,0 +1,248 @@
+[
+  {
+    "id": "R01",
+    "topic": "consciousness and existence",
+    "question": "What does Shankara's commentary say about a power that is neither other nor non-existent?",
+    "expected_ids": [
+      "brahma_sutras_shankara_thibaut1:15599-15625"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "R02",
+    "topic": "consciousness and existence",
+    "question": "What does the Yoga Sutras commentary say about one Consciousness and states of consciousness?",
+    "expected_ids": [
+      "yoga_sutras_johnston:2803-2814"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "R03",
+    "topic": "consciousness and existence",
+    "question": "Do the texts say existence and non-existence depend on destiny?",
+    "expected_ids": [
+      "mahabharata_ganguli_v3:42007-42034"
+    ],
+    "alternatives": [
+      "mahabharata_ganguli_v3:42030-42057"
+    ],
+    "counter_ids": [
+      "mahabharata_ganguli_v3:49331-49359"
+    ],
+    "uncertainty": "Provisional. The counter passage ties them to the fruit of acts.",
+    "status": "provisional"
+  },
+  {
+    "id": "R04",
+    "topic": "consciousness and existence",
+    "question": "What does the Mahabharata say about the Supreme Soul and dreamless slumber?",
+    "expected_ids": [
+      "mahabharata_ganguli_v3:49798-49825"
+    ],
+    "alternatives": [
+      "mahabharata_ganguli_v3:49821-49841"
+    ],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "R05",
+    "topic": "creation",
+    "question": "In the Bhagavad Gita, what does the Lord say has proceeded from Him?",
+    "expected_ids": [
+      "bhagavad_gita_arnold:1782-1804"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "R06",
+    "topic": "creation",
+    "question": "Does a Brahma Sutras commentary describe a golden egg?",
+    "expected_ids": [
+      "brahma_sutras_ramanuja_thibaut:11547-11575"
+    ],
+    "alternatives": [
+      "brahma_sutras_ramanuja_thibaut:11572-11604"
+    ],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "R07",
+    "topic": "creation",
+    "question": "What does the quoted Sruti say existed in the beginning?",
+    "expected_ids": [
+      "mahabharata_ganguli_v3:62766-62797"
+    ],
+    "alternatives": [
+      "mahabharata_ganguli_v3:62794-62820"
+    ],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "R08",
+    "topic": "creation",
+    "question": "What does a Brahma Sutras commentary say about the existent before creation?",
+    "expected_ids": [
+      "brahma_sutras_shankara_thibaut1:13278-13307"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "R09",
+    "topic": "time and space",
+    "question": "Is Time compared to a cook?",
+    "expected_ids": [
+      "mahabharata_ganguli_v1:57839-57864"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "R10",
+    "topic": "time and space",
+    "question": "What does the Mahabharata say is the original Egg of Space?",
+    "expected_ids": [
+      "mahabharata_ganguli_v4:22626-22653"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "R11",
+    "topic": "time and space",
+    "question": "In the Mahabharata, who is addressed as the beginning and the end of a day of Brahma?",
+    "expected_ids": [
+      "mahabharata_ganguli_v1:29711-29738"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "R12",
+    "topic": "time and space",
+    "question": "What does the Rigveda say arises from the neutrino?",
+    "expected_ids": [],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Zero-hit control. No passage is expected to name this term.",
+    "status": "provisional"
+  },
+  {
+    "id": "R13",
+    "topic": "life and rebirth",
+    "question": "Do the Yoga Sutras say seeds of desire lead to being born again?",
+    "expected_ids": [
+      "yoga_sutras_johnston:328-335"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "R14",
+    "topic": "life and rebirth",
+    "question": "What do the Yoga Sutras say about a wound carried into the next birth?",
+    "expected_ids": [
+      "yoga_sutras_johnston:2858-2881"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "R15",
+    "topic": "life and rebirth",
+    "question": "What does the Vishnu Purana say about passing beyond transmigration or death?",
+    "expected_ids": [
+      "vishnu_purana_dutt:7766-7802"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "R16",
+    "topic": "life and rebirth",
+    "question": "What does the Mahabharata say about merits and sins at death?",
+    "expected_ids": [
+      "mahabharata_ganguli_v2:9986-10013"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "R17",
+    "topic": "matter and reality",
+    "question": "Does Ramanuja say the world is the real and the unreal?",
+    "expected_ids": [
+      "brahma_sutras_ramanuja_thibaut:14018-14045"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "R18",
+    "topic": "matter and reality",
+    "question": "What does Shankara say about coupling the Real and the Unreal?",
+    "expected_ids": [
+      "brahma_sutras_shankara_thibaut1:4382-4417"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "R19",
+    "topic": "matter and reality",
+    "question": "What does the Mahabharata say about the unreal appearing as real?",
+    "expected_ids": [
+      "mahabharata_ganguli_v2:12831-12852"
+    ],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Provisional.",
+    "status": "provisional"
+  },
+  {
+    "id": "R20",
+    "topic": "matter and reality",
+    "question": "Do the texts give a numerical value for the mass of matter?",
+    "expected_ids": [],
+    "alternatives": [],
+    "counter_ids": [],
+    "uncertainty": "Insufficient-evidence control. No passage was identified that answers this.",
+    "status": "provisional"
+  }
+]
