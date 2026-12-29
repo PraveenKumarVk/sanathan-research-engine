@@ -2,7 +2,7 @@
 
 import re
 
-from . import propositions as p
+from . import editorial, propositions as p
 from . import relations as r
 
 
@@ -47,6 +47,7 @@ _AUXILIARY_END = re.compile(
 )
 _NEGATOR = re.compile(r"(?:^|\s)(?:no|\w+n['’]t)(?=\s|$)", re.IGNORECASE)
 _EDITORIAL = re.compile(r"\b(?:edition|text|printing)\s+contains\s+(?:a\s+)?misprints?\b", re.IGNORECASE)
+_OBJECTION = re.compile(r"\b(?:objected\b|objects\b(?=\s*(?:that\b|:|,?\s*[\"'“‘«])))", re.IGNORECASE)
 _CLOSELY = re.compile(r"\s+closely$", re.IGNORECASE)
 _NAME = re.compile(rf"(?:[^\W\d_]\.\s+)*{p._WORD}")
 _IMITATION = re.compile(r"^(?:the\s+)?(?:example|lead)\b", re.IGNORECASE)
@@ -127,7 +128,8 @@ def _parse_versioned(sentence):
         and not (_NEGATOR.search(left) or _NEGATOR.search(right))
         and left.casefold().split() != right.casefold().split()
         and "?" not in sentence
-        and not any(pattern.search(text) for pattern in (p._HEDGE, p._CONDITIONAL, p._REPORTED))
+        and not editorial.is_note(text)
+        and not any(pattern.search(text) for pattern in (p._HEDGE, p._CONDITIONAL, p._REPORTED, _OBJECTION))
     )
     analysis = dict(
         left=left,

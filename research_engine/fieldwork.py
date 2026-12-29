@@ -4,8 +4,8 @@ import json
 from collections import defaultdict
 from string import whitespace
 
-from . import continuity, propositions as p, speech
-from .clause import _coordinated_origins, _parse_versioned, parse
+from . import continuity, coordination, editorial, propositions as p, speech
+from .clause import _EDITORIAL, _OBJECTION, _coordinated_origins, _parse_versioned, parse
 from .corpus import digest
 from .relations import _record
 from .terminology import resolve
@@ -31,12 +31,21 @@ def _analysis_body(context):
 
 def _relation_contexts(text):
     for context in speech.contexts(text):
-        start = context["start"]
-        spans = _coordinated_origins(context["quote"])
+        start, quote = context["start"], context["quote"]
+        context["editorial"] = editorial.is_note(quote)
+        context["objection"] = bool(_OBJECTION.search(quote))
+        spans = []
+        coordinated = False
+        if not (context["quoted"] or context["grouped"] or context["editorial"]
+                or context["objection"] or _EDITORIAL.search(quote)):
+            spans = _coordinated_origins(quote)
+            if not spans:
+                spans = coordination.spans(quote)
+                coordinated = bool(spans)
         if not spans:
-            yield context, start, context["end"], _analysis_body(context)
+            yield context, start, context["end"], _analysis_body(context), False
         for left, right in spans:
-            yield context, start + left, start + right, context["quote"][left:right]
+            yield context, start + left, start + right, quote[left:right], coordinated
 
 
 def _classify(context, analysis, material_issue):
@@ -47,7 +56,7 @@ def _classify(context, analysis, material_issue):
     modality = "asserted"
     if "?" in quote:
         modality, reason = "questioned", "The relation occurs in a question."
-    elif context["quoted"] or p._REPORTED.search(quote):
+    elif context["quoted"] or context["objection"] or p._REPORTED.search(quote):
         modality, reason = "reported", "The relation occurs in quoted or reported speech."
     elif p._HEDGE.search(quote) or p._CONDITIONAL.search(quote):
         modality, reason = "uncertain", "The sentence qualifies the relation with a condition or hedge."
@@ -66,6 +75,8 @@ def _classify(context, analysis, material_issue):
     else:
         return subject, obj, "accept", "positive", modality, "The sentence directly affirms the relation."
 
+    if context["editorial"]:
+        reason = "Translator commentary requires separate review."
     return None, None, "defer", "unknown", modality, reason
 
 
@@ -113,13 +124,17 @@ def extract_passage(row, verifier, previous=None):
 
     material_issue = p._material_issue(row)
     records = {}
-    for index, (context, start, end, body) in enumerate(_relation_contexts(row["text"])):
+    for index, (context, start, end, body, coordinated) in enumerate(_relation_contexts(row["text"])):
         parsed = _parse_versioned(body)
         if parsed is None:
             previous = None
             continue
 
         analysis, version = parsed
+        if context["editorial"]:
+            analysis["simple"] = False
+        if coordinated or context["objection"] or context["editorial"]:
+            version = 4
         classification = _classify(context, analysis, material_issue)
         record = _record(row, verifier, start, end, row["text"][start:end],
                          analysis["relation"], f"clause-v{version}", classification)
@@ -132,7 +147,8 @@ def extract_passage(row, verifier, previous=None):
             ).encode("utf-8"))
         record["analysis"] = analysis
         record["speaker"] = context["speaker"]
-        _link_record(previous, record, index == 0, context, body, material_issue)
+        if not context["editorial"]:
+            _link_record(previous, record, index == 0, context, body, material_issue)
 
         record = records.setdefault(_record_key(record), record)
         previous = record if record["decision"] == "accept" else None
