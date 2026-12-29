@@ -6,6 +6,9 @@ from . import propositions as p
 from . import relations as r
 
 
+_ORIGIN = r"from\s+(?P<source>[^.!?]+?)\s+(?P<origin_verb>proceeds?|(?:is|are)\s+produced(?!\s+by\b))\b"
+_ORIGIN_START = re.compile(_ORIGIN, re.IGNORECASE)
+_ORIGIN_JOIN = re.compile(r"(?:[,;]\s*(?:and\s+)?|\s+and\s+)(?=from\s)", re.IGNORECASE)
 _CUE = re.compile(
     r"\b(?:"
     r"(?P<passive>(?:is|are|was|were)\s+(?:not\s+)?(?:caused|produced)\s+by)"
@@ -18,7 +21,7 @@ _CUE = re.compile(
     r"|(?P<part>is\s+(?:not\s+)?(?:a\s+)?part\s+of)"
     r"|(?P<contains>contains|contained)"
     r"|(?P<depends>(?:depends|depended)\s+on)"
-    r"|(?P<origin>^from\s+(?P<source>[^.!?]+?)\s+(?P<proceeds>proceeds))"
+    rf"|(?P<origin>^{_ORIGIN})"
     r"|(?P<distinct>is\s+(?:not\s+)?distinct\s+from)"
     r")\b",
     re.IGNORECASE,
@@ -33,7 +36,7 @@ _RELATIONS = {
     "part": ("PART_OF", False),
     "contains": ("PART_OF", True),
     "depends": ("DEPENDS_ON", False),
-    "origin": ("DEPENDS_ON", True),
+    "origin": ("DEPENDS_ON", False),
     "distinct": ("IS_DISTINCT_FROM", False),
 }
 _BARE_PAST = frozenset({"caused", "produced", "preceded", "followed", "contained"})
@@ -48,6 +51,21 @@ _CLOSELY = re.compile(r"\s+closely$", re.IGNORECASE)
 _NAME = re.compile(rf"(?:[^\W\d_]\.\s+)*{p._WORD}")
 _IMITATION = re.compile(r"^(?:the\s+)?(?:example|lead)\b", re.IGNORECASE)
 _QUOTES = {'"': '"', "“": "”", "‘": "’"}
+
+
+def _coordinated_origins(quote):
+    """Return verbatim spans when a sentence coordinates From-clauses."""
+    first = _ORIGIN_START.match(quote)
+    if first is None:
+        return []
+
+    joins = list(_ORIGIN_JOIN.finditer(quote, first.end()))
+    if not joins or not all(_ORIGIN_START.match(quote, join.end()) for join in joins):
+        return []
+
+    starts = [0, *(join.end() for join in joins)]
+    ends = [*(join.start() for join in joins), len(quote)]
+    return [(start, start + len(quote[start:end].rstrip())) for start, end in zip(starts, ends)]
 
 
 def parse(sentence):
@@ -76,11 +94,12 @@ def _parse_versioned(sentence):
     left = text[:match.start()].strip()
     right = text[match.end():].strip()
     predicate = match.group()
-    version = 2 if cue in {"plural_later", "origin"} else 1
-    ambiguous = cue == "origin"
+    version = 2 if cue == "plural_later" else 1
+    ambiguous = False
     if cue == "origin":
         left = match["source"].strip()
-        predicate = match["proceeds"]
+        predicate = match["origin_verb"]
+        version = 3
     elif cue == "follow":
         left, modifiers = _CLOSELY.subn("", left)
         # Following a person or an example can describe adherence or imitation.
@@ -110,7 +129,7 @@ def _parse_versioned(sentence):
         and "?" not in sentence
         and not any(pattern.search(text) for pattern in (p._HEDGE, p._CONDITIONAL, p._REPORTED))
     )
-    return dict(
+    analysis = dict(
         left=left,
         predicate=predicate,
         right=right,
@@ -118,4 +137,7 @@ def _parse_versioned(sentence):
         reverse=reverse,
         negative=negative,
         simple=simple,
-    ), version
+    )
+    if cue == "origin":
+        analysis["kind"] = "emanation"
+    return analysis, version

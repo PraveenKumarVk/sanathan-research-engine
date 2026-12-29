@@ -115,10 +115,15 @@ def test_parse_removes_closely_from_the_entity_and_keeps_the_verb():
     assert "followed" in analysis["predicate"].casefold()
 
 
-def test_parse_sees_proceeds_from_as_a_depends_on_proposal_with_both_terms():
-    analysis = clause.parse(SPACE)
+@pytest.mark.parametrize(("sentence", "subject", "predicate", "obj"), [
+    (SPACE, "Consciousness", "proceeds", "Space"),
+    ("From Water is produced the Earth.", "Water", "is produced", "the Earth"),
+])
+def test_parse_marks_origin_clauses_as_emanations(sentence, subject, predicate, obj):
+    analysis = clause.parse(sentence)
     assert analysis is not None and analysis["relation"] == "DEPENDS_ON"
-    assert {analysis["left"], analysis["right"]} == {"Space", "Consciousness"}
+    assert (analysis["left"], analysis["predicate"], analysis["right"]) == (subject, predicate, obj)
+    assert analysis["kind"] == "emanation" and analysis["reverse"] is False
 
 
 # ------------------------------------------------------------------ real excerpts
@@ -168,25 +173,36 @@ def test_ganguli_v3_understanding_produces_consciousness_across_the_line_break(r
     assert_exact(row, record)
 
 
-def test_ganguli_v3_from_consciousness_proceeds_space_is_a_deferred_depends_on_proposal(rows, verifier):
+@pytest.mark.parametrize(("quote", "subject", "obj", "lines"), [
+    (SPACE, "Consciousness", "Space", (45648, 45648)),
+    ("From Space\nproceeds Wind.", "Space", "Wind", (45648, 45649)),
+    ("From the Wind proceeds Heat.", "the Wind", "Heat", (45649, 45649)),
+    ("From Heat proceeds Water", "Heat", "Water", (45649, 45649)),
+    ("from Water is produced the Earth.", "Water", "the Earth", (45650, 45650)),
+])
+def test_ganguli_v3_emanations_are_deferred_with_verbatim_arguments(rows, verifier, quote, subject, obj, lines):
     row = rows[GANGULI_V3]
     records = fieldwork.extract(row, verifier)
-    record = only(records, SPACE)
+    record = only(records, quote)
     assert record["relation"] == "DEPENDS_ON" and record["decision"] == "defer"
-    assert record["subject"] is None and record["object"] is None
+    assert (record["subject"], record["object"]) == (subject, obj)
     assert record["polarity"] == "unknown" and record["reason"].strip()
-    assert {record["analysis"]["left"], record["analysis"]["right"]} == {"Space", "Consciousness"}
+    assert (record["analysis"]["left"], record["analysis"]["right"]) == (subject, obj)
     assert record["analysis"]["relation"] == "DEPENDS_ON"
-    assert record["start"] == row["text"].index(SPACE)
-    assert record["checks"]["quote_start"] == record["checks"]["quote_end"] == 45648
-    assert record["rule_id"] == "clause-v2"
+    assert record["analysis"]["kind"] == "emanation"
+    assert record["start"] == row["text"].index(quote)
+    assert (record["checks"]["quote_start"], record["checks"]["quote_end"]) == lines
+    assert record["rule_id"] == "clause-v3"
     assert_exact(row, record)
     # Both sentences stay available to a reviewer, side by side.
     assert only(records, UNDERSTANDING)["decision"] == "accept"
 
 
 def test_ganguli_v3_builds_no_automatic_causal_chain(rows, verifier):
-    records = fieldwork.extract_all({GANGULI_V3: rows[GANGULI_V3]}, verifier)
+    from research_engine import adjudication, reach, traces
+
+    passages = {GANGULI_V3: rows[GANGULI_V3]}
+    records = fieldwork.extract_all(passages, verifier)
     assert not [record for record in records if record["relation"] == "DEPENDS_ON" and record["decision"] == "accept"]
     assert all("link" not in record for record in records)
     accepted = [record for record in records if record["decision"] == "accept"]
@@ -194,9 +210,13 @@ def test_ganguli_v3_builds_no_automatic_causal_chain(rows, verifier):
             if "Space" in (r["subject"], r["object"]) or r["subject"] == "Consciousness"] == []
     assert any((r["subject"], r["relation"], r["object"]) == ("The Understanding", "CAUSES", "Consciousness")
                for r in accepted)
-    from research_engine import traces
-
-    assert traces.trace([], records) == []
+    cause = only(records, UNDERSTANDING)
+    reviewed = adjudication.apply(records, [dict(
+        id=cause["id"], quote=cause["quote"], reviewer="Amy", school="Samkhya", decision="confirm",
+    )])
+    edges = reach.measure(passages, reviewed, scanned=1)["edges"]
+    assert [edge["original_id"] for edge in edges] == [cause["id"]]
+    assert [proof["steps"] for proof in traces.trace(edges, reviewed)] == [[cause["id"]]]
 
 
 def test_ganguli_v2_asiatic_society_misprint_sentence_is_skipped(rows, verifier):
