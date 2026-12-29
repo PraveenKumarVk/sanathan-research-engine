@@ -192,7 +192,10 @@ def _result(args, index, passages, scanned, extracted, projected, votes, heldout
 
     if args.reviewer is not None:
         queue = [record for record in records if record["id"] not in blocked]
-        updated = interview.review(queue, passages, review_votes, args.reviewer, args.school, sys.stdin, sys.stderr)
+        updated = interview.review(
+            queue, passages, review_votes, args.reviewer, args.school, sys.stdin, sys.stderr,
+            review_deferred=args.review_deferred,
+        )
         # Persist legacy votes against their original passage evidence.
         votes = votes + updated[len(review_votes):]
         records = adjudication.apply(projected, updated)
@@ -222,6 +225,8 @@ def main(argv=None):
     parser.add_argument("--html", type=Path, help="offline HTML dashboard destination")
     parser.add_argument("--reviewer", help="reviewer name for interactive review (requires --school)")
     parser.add_argument("--school", help="school for interactive review (requires --reviewer)")
+    parser.add_argument("--review-deferred", action="store_true",
+                        help="offer deferred records for correction (requires --reviewer and --school)")
     parser.add_argument("--heldout", type=Path, help="JSON array of held-out record IDs")
     parser.add_argument("--ratings", type=Path, help="JSON array of scholarly ratings (requires --heldout)")
     parser.add_argument("--reserve", type=Path, help="JSON file of reserved passage groups")
@@ -231,7 +236,7 @@ def main(argv=None):
         return error.code
 
     try:
-        if args.reviewer is not None or args.school is not None:
+        if args.review_deferred or args.reviewer is not None or args.school is not None:
             if not ((args.reviewer or "").strip() and (args.school or "").strip()):
                 raise ValueError("--reviewer and --school must be supplied together with nonblank names")
         if args.ratings is not None and args.heldout is None:
