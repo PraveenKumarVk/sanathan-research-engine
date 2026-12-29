@@ -94,11 +94,9 @@ def _verify_partitions(corpus, metadata, indexed):
     return rows, references
 
 
-def populate(database, corpus, votes=()):
-    """Return a JSON-ready graph for the index at database, verified against corpus."""
+def verified_passages(database, corpus):
+    """Return index metadata, eligible rows, scan count and their source verifier."""
     passages = {}
-    mentions = {}
-    records = []
     try:
         corpus = Path(corpus)
         metadata, indexed = _read_index(database)
@@ -114,6 +112,18 @@ def populate(database, corpus, votes=()):
                 continue
             verifier.check(row, row["text"])
             passages[pid] = row
+    except (OSError, sqlite3.Error, KeyError, TypeError) as error:
+        raise ValueError(f"Invalid index or corpus: {error}") from error
+    return metadata, passages, scanned, verifier
+
+
+def populate(database, corpus, votes=()):
+    """Return a JSON-ready graph for the index at database, verified against corpus."""
+    metadata, passages, scanned, verifier = verified_passages(database, corpus)
+    mentions = {}
+    records = []
+    try:
+        for pid, row in passages.items():
             mentions[pid] = ontology.senses(row["text"])
             records.extend(relations.extract(row, verifier))
     except (OSError, sqlite3.Error, KeyError, TypeError) as error:

@@ -22,7 +22,9 @@ def review(records, passages, votes, reviewer, school, inp, out):
 
     reviewer = reviewer.strip()
     accumulated = list(votes)
-    reviewed_ids = {vote["id"] for vote in votes if vote["reviewer"].strip() == reviewer}
+    prior_reviewed_ids = {vote["id"] for vote in votes if vote["reviewer"].strip() == reviewer}
+    reviewed_ids = prior_reviewed_ids.copy()
+    by_id = {record["id"]: record for record in records}
 
     for record in records:
         record_id = record["id"]
@@ -42,6 +44,14 @@ def review(records, passages, votes, reviewer, school, inp, out):
             f"Quote: {quote}\n"
             f"Triple: ({record['subject']}, {record['relation']}, {record['object']})\n"
         )
+        link = record.get("link")
+        if link:
+            antecedent_id = link["previous_id"]
+            # Pronoun resolution needs its source quote even on replay.
+            # Shared links can omit context this reviewer already reviewed.
+            if antecedent_id in by_id and (link["kind"] == "pronoun" or antecedent_id not in prior_reviewed_ids):
+                out.write(f"Antecedent: {by_id[antecedent_id]['quote']}\n")
+            out.write(f"Resolved subject: {link['subject']}\n")
 
         while True:
             command = _prompt(inp, out, "Commands: confirm, reject, correct, skip, quit\n")
