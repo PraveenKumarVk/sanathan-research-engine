@@ -6,7 +6,7 @@
 
 import re
 
-from . import clause, editorial, propositions as p, relations as r, speech
+from . import clause, editorial, origin_dependencies as d, propositions as p, relations as r, speech
 
 
 _FLAGS = ("question", "objection", "negative", "uncertain", "ambiguous", "ineligible")
@@ -24,6 +24,8 @@ _FREE_PATTERNS = (
     ("origin", re.compile(rf"(?P<b>{_ARG})\s+(?P<neg>does\s+not)\s+(?P<verb>arise|proceed)\s+from\s+(?P<a>{_ARG})", _OPTIONS)),
 )
 _VERBS = re.compile(r"\b(?:produces?|proceeds?|arises?)\b", re.IGNORECASE)
+_LEXICON = re.compile(r"\b(?:%s)\b" % "|".join(sorted(map(re.escape, d._VERBS), key=len, reverse=True)),
+                      re.IGNORECASE)
 _SEPARATOR = re.compile(r"(?:;\s*(?:and\b\s+)?|,\s*and\b\s+)", re.IGNORECASE)
 _QUALIFIER = re.compile(r"(?:perhaps|if)\b,?\s+", re.IGNORECASE)
 _NAME = r"(?P<name>\b[Tt]he\s+[^\W\d_]+|\b[^\W\d_]+(?:[-‐‑'’][^\W\d_]+)*)"
@@ -230,6 +232,43 @@ def _match(body):
     return best
 
 
+def _tree(body):
+    """Return (relation, by_passive) from the dependency grammar, or None."""
+    tree = d.parse(body)
+    found = d.relation(tree) if tree is not None else None
+    if found is None:
+        return None
+    tokens = tree["tokens"]
+    root = next(i for i, token in enumerate(tokens) if token["head"] == i)
+    agent = any(token["dep"] == "obl:agent" and token["head"] == root for token in tokens)
+    return found, agent
+
+
+def _either(body):
+    return _match(body) is not None or _tree(body) is not None
+
+
+def _resolve(body, include_agents):
+    """Combine both parsers. Return (kind, origin, predicate, result, negative, disagree, predicates) or None."""
+    old = _match(body)
+    new = _tree(body)
+    if new is not None and new[1] and not include_agents:
+        new = None
+    if old is not None:
+        kind, match = old
+        values = (kind, match["a"], match["verb"], match["b"], bool(match.groupdict().get("neg")))
+        disagree = False
+        if new is not None:
+            tree = new[0]
+            disagree = values != (tree["kind"], tree["origin"], tree["predicate"], tree["result"], tree["negative"])
+        return values + (disagree, len(_VERBS.findall(body)))
+    if new is None:
+        return None
+    tree = new[0]
+    # The grammar admits one lexical predicate; modifiers and auxiliaries are never counted.
+    return (tree["kind"], tree["origin"], tree["predicate"], tree["result"], tree["negative"], False, 1)
+
+
 def _clauses(text, start, end):
     """Return (clause_start, clause_end, unsafe) triples for one sentence."""
     sentence = text[start:end]
@@ -238,7 +277,7 @@ def _clauses(text, start, end):
         separator = separators[0]
         parts = [(start, start + separator.start()), (start + separator.end(), end)]
         bodies = [_body(text, *part)[:2] for part in parts]
-        found = [_match(text[a:b]) is not None for a, b in bodies]
+        found = [_either(text[a:b]) for a, b in bodies]
         recognised = [ok or clause.parse(text[a:b]) is not None for ok, (a, b) in zip(found, bodies)]
         if all(recognised) and any(found):
             first_end = start + len(sentence[:separator.start()].rstrip())
@@ -246,7 +285,7 @@ def _clauses(text, start, end):
     return [(start, end, len(separators) > 1)]
 
 
-def extract(row, verifier):
+def extract(row, verifier, *, include_agents=False):
     """Return verified production and origin records in clause order."""
     if not isinstance(row, dict) or not isinstance(row.get("text"), str):
         raise ValueError("row must be a passage dict with text")
@@ -274,7 +313,7 @@ def extract(row, verifier):
     records = []
     for sentence_start, sentence_end in p._sentence_spans(text):
         sentence = text[sentence_start:sentence_end]
-        if not _VERBS.search(sentence):
+        if not _LEXICON.search(sentence):
             continue
         sentence_flags = set()
         if "?" in sentence:
@@ -291,17 +330,15 @@ def extract(row, verifier):
             body_start, body_end, qualifier, indirect = _body(text, clause_start, clause_end)
             if qualifier:
                 sentence_flags.add("uncertain")
-            found = _match(text[body_start:body_end])
+            found = _resolve(text[body_start:body_end], include_agents)
             if found is None:
                 continue
-            kind, match = found
+            kind, origin, predicate, result, negative, disagree, predicates = found
             flags = set(sentence_flags)
-            origin = match["a"]
-            result = match["b"]
-            if match.groupdict().get("neg"):
+            if negative:
                 flags.add("negative")
-            if (unsafe or not _clear(origin) or not _clear(result) or _pronoun(origin) or _pronoun(result)
-                    or len(_VERBS.findall(text[body_start:body_end])) > 1
+            if (unsafe or disagree or not _clear(origin) or not _clear(result) or _pronoun(origin)
+                    or _pronoun(result) or predicates > 1
                     or len(clause._CUE.findall(text[body_start:body_end])) > 1):
                 flags.add("ambiguous")
 
@@ -339,7 +376,7 @@ def extract(row, verifier):
                 passage_id=row["id"], source_id=row["source_id"], work=row["work"],
                 reference=row["reference"], edition=row["edition"], translator=row["translator"],
                 quote=quote, start=clause_start, end=clause_end, sentence=sentence,
-                predicate=match["verb"], origin=origin, result=result, kind=kind,
+                predicate=predicate, origin=origin, result=result, kind=kind,
                 speaker=speaker, speech=speech_record,
                 flags=[flag for flag in _FLAGS if flag in flags], checks=verified,
             ))
