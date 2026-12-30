@@ -1,0 +1,4814 @@
+{
+  "status": "pending",
+  "items": [
+    {
+      "case_id": "D01",
+      "question": "What does the Mahabharata say arises from consciousness?",
+      "meaning_id": "3d0402aa173b720a90ce3fe8f5bf9bf7f3392d4221c71f640444a2cda08559b2",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v2:10742-10768",
+        "source_id": "mahabharata_ganguli_v2",
+        "work": "Mahabharata",
+        "reference": "Book 5, Section 46",
+        "edition": "1883–1896; PG volume 2, books 4–7",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "This stream flows from that\nSeed.",
+        "start": 767,
+        "end": 800,
+        "sentence": "This stream flows from that\nSeed.",
+        "predicate": "flows",
+        "origin": "that\nSeed",
+        "result": "This stream",
+        "kind": "origin",
+        "speaker": "Sanat-sujata",
+        "speech": {
+          "start": 678614,
+          "end": 689189,
+          "cue": "Sanat-sujata said",
+          "line": 10718
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 10752,
+          "quote_end": 10753,
+          "source_sha256": "08329982798b279f5b1d4bb135946e53a82b04378768337f4a3424454b8de8ed",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D01",
+      "question": "What does the Mahabharata say arises from consciousness?",
+      "meaning_id": "377322e045cba85fa37277ae6a22eea1fa78b9c6116cfb196320408d23625a13",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "When primordial matter produces\nexistences through the action of the primal energy, the universe with all\nits potencies begins to flow from it.",
+        "start": 38,
+        "end": 181,
+        "sentence": "When primordial matter produces\nexistences through the action of the primal energy, the universe with all\nits potencies begins to flow from it.",
+        "predicate": "produces",
+        "origin": "When primordial matter",
+        "result": "existences through the action of the primal energy, the universe with all\nits potencies begins to flow from it",
+        "kind": "production",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 45641,
+          "quote_end": 45643,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "wording"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D01",
+      "question": "What does the Mahabharata say arises from consciousness?",
+      "meaning_id": "86a9cc917eb4295a5b631cbe16c83e6a956d0b5ae5e9fbbead181134bef987f5",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "After the same manner,\nprimordial matter produces thousands of existent things.",
+        "start": 259,
+        "end": 338,
+        "sentence": "After the same manner,\nprimordial matter produces thousands of existent things.",
+        "predicate": "produces",
+        "origin": "After the same manner,\nprimordial matter",
+        "result": "thousands of existent things",
+        "kind": "production",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 45644,
+          "quote_end": 45645,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "wording"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D01",
+      "question": "What does the Mahabharata say arises from consciousness?",
+      "meaning_id": "71b500ca3edbccfe9b3de3e57f9b020562e893eadd0eaa867dd87bb97e693f4f",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From the\nUnmanifest flows the Understanding determined by acts.",
+        "start": 416,
+        "end": 479,
+        "sentence": "From the\nUnmanifest flows the Understanding determined by acts.",
+        "predicate": "flows",
+        "origin": "the\nUnmanifest",
+        "result": "the Understanding",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45646,
+          "quote_end": 45647,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D01",
+      "question": "What does the Mahabharata say arises from consciousness?",
+      "meaning_id": "b02403e6176c1c5ffdb9c3406c53451a833c4a52dfd10a7c116be2f64da1bdf3",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "The Understanding\nproduces Consciousness.",
+        "start": 480,
+        "end": 521,
+        "sentence": "The Understanding\nproduces Consciousness.",
+        "predicate": "produces",
+        "origin": "The Understanding",
+        "result": "Consciousness",
+        "kind": "production",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45647,
+          "quote_end": 45648,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "wording"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D01",
+      "question": "What does the Mahabharata say arises from consciousness?",
+      "meaning_id": "67c72df283e66f4ba8f566108d7758ecfbb4f74ebcf76648a0110608776bb769",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From Consciousness proceeds Space.",
+        "start": 522,
+        "end": 556,
+        "sentence": "From Consciousness proceeds Space.",
+        "predicate": "proceeds",
+        "origin": "Consciousness",
+        "result": "Space",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45648,
+          "quote_end": 45648,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "proposal",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D01",
+      "question": "What does the Mahabharata say arises from consciousness?",
+      "meaning_id": "045164c9955fa49c9d1b93d734a08d65487eec00ad3b34161cf1ef5aa60d6bc5",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From Space\nproceeds Wind.",
+        "start": 557,
+        "end": 582,
+        "sentence": "From Space\nproceeds Wind.",
+        "predicate": "proceeds",
+        "origin": "Space",
+        "result": "Wind",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45648,
+          "quote_end": 45649,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D01",
+      "question": "What does the Mahabharata say arises from consciousness?",
+      "meaning_id": "a40c5662fe5534a0ad5cd320f2c3e60297fafc6d039c168ac0c7c53f5f985e93",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From the Wind proceeds Heat.",
+        "start": 583,
+        "end": 611,
+        "sentence": "From the Wind proceeds Heat.",
+        "predicate": "proceeds",
+        "origin": "the Wind",
+        "result": "Heat",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45649,
+          "quote_end": 45649,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D01",
+      "question": "What does the Mahabharata say arises from consciousness?",
+      "meaning_id": "e33a571504ffde1cff5c87dc2d308d9d44e5c1078200ebf9117461a7e9aca654",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From Heat proceeds Water",
+        "start": 612,
+        "end": 636,
+        "sentence": "From Heat proceeds Water, and\nfrom Water is produced the Earth.",
+        "predicate": "proceeds",
+        "origin": "Heat",
+        "result": "Water",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45649,
+          "quote_end": 45649,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D01",
+      "question": "What does the Mahabharata say arises from consciousness?",
+      "meaning_id": "c53c98c03ac1ebb855f209ab231776be020f50ea0d3328e0b009a8ab3a498709",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "from Water is produced the Earth.",
+        "start": 642,
+        "end": 675,
+        "sentence": "From Heat proceeds Water, and\nfrom Water is produced the Earth.",
+        "predicate": "produced",
+        "origin": "Water",
+        "result": "the Earth",
+        "kind": "production",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45650,
+          "quote_end": 45650,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "wording"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D01",
+      "question": "What does the Mahabharata say arises from consciousness?",
+      "meaning_id": "36dd23983053ec9cbba91401ebd8001dc9c6d4f7a73e2a0cc9e1178468f51046",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45826-45859",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 212",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "Contentment, the\nsatisfaction that arises from joy, certainty, intelligence, and\nmemory,--these are the consequences born of the attribute of Goodness.",
+        "start": 671,
+        "end": 822,
+        "sentence": "Contentment, the\nsatisfaction that arises from joy, certainty, intelligence, and\nmemory,--these are the consequences born of the attribute of Goodness.",
+        "predicate": "arises",
+        "origin": "joy, certainty, intelligence, and\nmemory,--these are the consequences born of the attribute of Goodness",
+        "result": "Contentment, the\nsatisfaction that",
+        "kind": "origin",
+        "speaker": "Bhishma",
+        "speech": {
+          "start": 2986096,
+          "end": 2990827,
+          "cue": "Bhishma said",
+          "line": 45776
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 45835,
+          "quote_end": 45837,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D01",
+      "question": "What does the Mahabharata say arises from consciousness?",
+      "meaning_id": "7ffbf03198cdc7c59947d235f40991d2d346b6dce0b2eac0dbb48b2c66d44ea0",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:68720-68751",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 365",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "Both the external and the internal worlds are due to Consciousness,\nwhich, in its turn, arises from delusion affecting the Soul.",
+        "start": 626,
+        "end": 754,
+        "sentence": "Both the external and the internal worlds are due to Consciousness,\nwhich, in its turn, arises from delusion affecting the Soul.",
+        "predicate": "arises",
+        "origin": "delusion affecting the Soul",
+        "result": "Both the external and the internal worlds are due to Consciousness,\nwhich, in its turn,",
+        "kind": "origin",
+        "speaker": null,
+        "speech": {
+          "start": 4416551,
+          "end": 4507878,
+          "cue": null,
+          "line": null
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 68733,
+          "quote_end": 68734,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D01",
+      "question": "What does the Mahabharata say arises from consciousness?",
+      "meaning_id": "f5bed99369bb9e44d787f7fd1db6a095e2961400cde4a4a8e44d7512a60c2820",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:61957-61983",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 340",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From Him (i.e., Pradyumna),\narises He who is the Creator, and who is both Cause and Effect.",
+        "start": 602,
+        "end": 693,
+        "sentence": "From Him (i.e., Pradyumna),\narises He who is the Creator, and who is both Cause and Effect.",
+        "predicate": "arises",
+        "origin": "Him (i.e., Pradyumna),",
+        "result": "He who is the Creator, and who is both Cause and Effect",
+        "kind": "origin",
+        "speaker": null,
+        "speech": {
+          "start": 4051954,
+          "end": 4068074,
+          "cue": null,
+          "line": null
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 61965,
+          "quote_end": 61966,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D02",
+      "question": "What does the Mahabharata say proceeds from the Unmanifest?",
+      "meaning_id": "377322e045cba85fa37277ae6a22eea1fa78b9c6116cfb196320408d23625a13",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "When primordial matter produces\nexistences through the action of the primal energy, the universe with all\nits potencies begins to flow from it.",
+        "start": 38,
+        "end": 181,
+        "sentence": "When primordial matter produces\nexistences through the action of the primal energy, the universe with all\nits potencies begins to flow from it.",
+        "predicate": "produces",
+        "origin": "When primordial matter",
+        "result": "existences through the action of the primal energy, the universe with all\nits potencies begins to flow from it",
+        "kind": "production",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 45641,
+          "quote_end": 45643,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "wording"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D02",
+      "question": "What does the Mahabharata say proceeds from the Unmanifest?",
+      "meaning_id": "86a9cc917eb4295a5b631cbe16c83e6a956d0b5ae5e9fbbead181134bef987f5",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "After the same manner,\nprimordial matter produces thousands of existent things.",
+        "start": 259,
+        "end": 338,
+        "sentence": "After the same manner,\nprimordial matter produces thousands of existent things.",
+        "predicate": "produces",
+        "origin": "After the same manner,\nprimordial matter",
+        "result": "thousands of existent things",
+        "kind": "production",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 45644,
+          "quote_end": 45645,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "wording"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D02",
+      "question": "What does the Mahabharata say proceeds from the Unmanifest?",
+      "meaning_id": "71b500ca3edbccfe9b3de3e57f9b020562e893eadd0eaa867dd87bb97e693f4f",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From the\nUnmanifest flows the Understanding determined by acts.",
+        "start": 416,
+        "end": 479,
+        "sentence": "From the\nUnmanifest flows the Understanding determined by acts.",
+        "predicate": "flows",
+        "origin": "the\nUnmanifest",
+        "result": "the Understanding",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45646,
+          "quote_end": 45647,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "proposal",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D02",
+      "question": "What does the Mahabharata say proceeds from the Unmanifest?",
+      "meaning_id": "b02403e6176c1c5ffdb9c3406c53451a833c4a52dfd10a7c116be2f64da1bdf3",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "The Understanding\nproduces Consciousness.",
+        "start": 480,
+        "end": 521,
+        "sentence": "The Understanding\nproduces Consciousness.",
+        "predicate": "produces",
+        "origin": "The Understanding",
+        "result": "Consciousness",
+        "kind": "production",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45647,
+          "quote_end": 45648,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "wording"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D02",
+      "question": "What does the Mahabharata say proceeds from the Unmanifest?",
+      "meaning_id": "67c72df283e66f4ba8f566108d7758ecfbb4f74ebcf76648a0110608776bb769",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From Consciousness proceeds Space.",
+        "start": 522,
+        "end": 556,
+        "sentence": "From Consciousness proceeds Space.",
+        "predicate": "proceeds",
+        "origin": "Consciousness",
+        "result": "Space",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45648,
+          "quote_end": 45648,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D02",
+      "question": "What does the Mahabharata say proceeds from the Unmanifest?",
+      "meaning_id": "045164c9955fa49c9d1b93d734a08d65487eec00ad3b34161cf1ef5aa60d6bc5",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From Space\nproceeds Wind.",
+        "start": 557,
+        "end": 582,
+        "sentence": "From Space\nproceeds Wind.",
+        "predicate": "proceeds",
+        "origin": "Space",
+        "result": "Wind",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45648,
+          "quote_end": 45649,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D02",
+      "question": "What does the Mahabharata say proceeds from the Unmanifest?",
+      "meaning_id": "a40c5662fe5534a0ad5cd320f2c3e60297fafc6d039c168ac0c7c53f5f985e93",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From the Wind proceeds Heat.",
+        "start": 583,
+        "end": 611,
+        "sentence": "From the Wind proceeds Heat.",
+        "predicate": "proceeds",
+        "origin": "the Wind",
+        "result": "Heat",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45649,
+          "quote_end": 45649,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D02",
+      "question": "What does the Mahabharata say proceeds from the Unmanifest?",
+      "meaning_id": "e33a571504ffde1cff5c87dc2d308d9d44e5c1078200ebf9117461a7e9aca654",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From Heat proceeds Water",
+        "start": 612,
+        "end": 636,
+        "sentence": "From Heat proceeds Water, and\nfrom Water is produced the Earth.",
+        "predicate": "proceeds",
+        "origin": "Heat",
+        "result": "Water",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45649,
+          "quote_end": 45649,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D02",
+      "question": "What does the Mahabharata say proceeds from the Unmanifest?",
+      "meaning_id": "c53c98c03ac1ebb855f209ab231776be020f50ea0d3328e0b009a8ab3a498709",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "from Water is produced the Earth.",
+        "start": 642,
+        "end": 675,
+        "sentence": "From Heat proceeds Water, and\nfrom Water is produced the Earth.",
+        "predicate": "produced",
+        "origin": "Water",
+        "result": "the Earth",
+        "kind": "production",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45650,
+          "quote_end": 45650,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "wording"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D02",
+      "question": "What does the Mahabharata say proceeds from the Unmanifest?",
+      "meaning_id": "58417640d08046a83d02ac4e866baa0eb9f2918483335709243486e03deb7436",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45889-45918",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 213",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From such\nselfishness proceeds various kinds of acts.[737] From acts spring diverse\nbonds of affection and from those bonds of affection spring sorrow or\nmisery and from acts fraught with joy and sorrow proceeds the liability\nto birth and death.[738] In consequence of the obligation of birth, the\nliability is incurred of a residence within the womb, due to the union of\nvital seed and blood.",
+        "start": 788,
+        "end": 1181,
+        "sentence": "From such\nselfishness proceeds various kinds of acts.[737] From acts spring diverse\nbonds of affection and from those bonds of affection spring sorrow or\nmisery and from acts fraught with joy and sorrow proceeds the liability\nto birth and death.[738] In consequence of the obligation of birth, the\nliability is incurred of a residence within the womb, due to the union of\nvital seed and blood.",
+        "predicate": "proceeds",
+        "origin": "such\nselfishness",
+        "result": "various kinds of acts.[737] From acts spring diverse\nbonds of affection and from those bonds of affection spring sorrow or\nmisery and from acts fraught with joy and sorrow proceeds the liability\nto birth and death.[738] In consequence of the obligation of birth, the\nliability is incurred of a residence within the womb, due to the union of\nvital seed and blood",
+        "kind": "origin",
+        "speaker": "Bhishma",
+        "speech": {
+          "start": 2993490,
+          "end": 2998345,
+          "cue": "Bhishma said",
+          "line": 45891
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 45901,
+          "quote_end": 45907,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D02",
+      "question": "What does the Mahabharata say proceeds from the Unmanifest?",
+      "meaning_id": "0d07c35f1a1ab153a2ec9f09767b411552ac43ee7f574ec43db79ec585c8e2e8",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v4:30743-30772",
+        "source_id": "mahabharata_ganguli_v4",
+        "work": "Mahabharata",
+        "reference": "Book 14, Section 48",
+        "edition": "1883–1896; PG volume 4, books 13–18",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "Thus having first\nacquired a tranquil soul, one attains to the fruition of all one's\nwishes.[144] When the quality of Goodness predominates in that which\narises from the Unmanifest, it becomes fit for immortality.",
+        "start": 840,
+        "end": 1053,
+        "sentence": "Thus having first\nacquired a tranquil soul, one attains to the fruition of all one's\nwishes.[144] When the quality of Goodness predominates in that which\narises from the Unmanifest, it becomes fit for immortality.",
+        "predicate": "arises",
+        "origin": "the Unmanifest, it becomes fit for immortality",
+        "result": "Thus having first\nacquired a tranquil soul, one attains to the fruition of all one's\nwishes.[144] When the quality of Goodness predominates in that which",
+        "kind": "origin",
+        "speaker": "Brahma",
+        "speech": {
+          "start": 1948049,
+          "end": 1950262,
+          "cue": "Brahma said",
+          "line": 30745
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 30756,
+          "quote_end": 30759,
+          "source_sha256": "dfff2ba8ec41f970b2528bdb1736e1b5dbeffc49326089aad0f333c936569fa9",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D07",
+      "question": "What does the Mahabharata say arises from space?",
+      "meaning_id": "83cd969ca20494fa33d64ca9445100f8e974847939c0004425f8d5bd4ee8def5",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:48354-48383",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 232",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "First springs from it Space.",
+        "start": 740,
+        "end": 768,
+        "sentence": "First springs from it Space.",
+        "predicate": "springs",
+        "origin": "it Space",
+        "result": "First",
+        "kind": "origin",
+        "speaker": "Vyasa",
+        "speech": {
+          "start": 3154495,
+          "end": 3165415,
+          "cue": "Vyasa said",
+          "line": 48356
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 48366,
+          "quote_end": 48366,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D07",
+      "question": "What does the Mahabharata say arises from space?",
+      "meaning_id": "ec1bc976bf49e62300e57e137f0f2a259c58eeb3d6906d4ec1af9569e4b2ca23",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:48354-48383",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 232",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From Space, by modification, arises the bearer of all scents, viz., the\npure and mighty Wind.",
+        "start": 802,
+        "end": 895,
+        "sentence": "From Space, by modification, arises the bearer of all scents, viz., the\npure and mighty Wind.",
+        "predicate": "arises",
+        "origin": "Space, by modification,",
+        "result": "the bearer of all scents, viz., the\npure and mighty Wind",
+        "kind": "origin",
+        "speaker": "Vyasa",
+        "speech": {
+          "start": 3154495,
+          "end": 3165415,
+          "cue": "Vyasa said",
+          "line": 48356
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 48367,
+          "quote_end": 48368,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D07",
+      "question": "What does the Mahabharata say arises from space?",
+      "meaning_id": "a16528a6cf321143416971466eed6d936f5f4710c872ffd60c99999c2c4221bb",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:48354-48383",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 232",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From Light, by modification,\narises Water having Taste for its attribute.",
+        "start": 1123,
+        "end": 1196,
+        "sentence": "From Light, by modification,\narises Water having Taste for its attribute.",
+        "predicate": "arises",
+        "origin": "Light, by modification,",
+        "result": "Water having Taste for its attribute",
+        "kind": "origin",
+        "speaker": "Vyasa",
+        "speech": {
+          "start": 3154495,
+          "end": 3165415,
+          "cue": "Vyasa said",
+          "line": 48356
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 48371,
+          "quote_end": 48372,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D07",
+      "question": "What does the Mahabharata say arises from space?",
+      "meaning_id": "57bfadf101973488605aae7de4a79452fb22547da8b508063c83e04ca4e815b4",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:48354-48383",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 232",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From Water springs Earth\nhaving Scent for its attribute.",
+        "start": 1197,
+        "end": 1253,
+        "sentence": "From Water springs Earth\nhaving Scent for its attribute.",
+        "predicate": "springs",
+        "origin": "Water",
+        "result": "Earth\nhaving Scent for its attribute",
+        "kind": "origin",
+        "speaker": "Vyasa",
+        "speech": {
+          "start": 3154495,
+          "end": 3165415,
+          "cue": "Vyasa said",
+          "line": 48356
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 48372,
+          "quote_end": 48373,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D07",
+      "question": "What does the Mahabharata say arises from space?",
+      "meaning_id": "0d07c35f1a1ab153a2ec9f09767b411552ac43ee7f574ec43db79ec585c8e2e8",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v4:30743-30772",
+        "source_id": "mahabharata_ganguli_v4",
+        "work": "Mahabharata",
+        "reference": "Book 14, Section 48",
+        "edition": "1883–1896; PG volume 4, books 13–18",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "Thus having first\nacquired a tranquil soul, one attains to the fruition of all one's\nwishes.[144] When the quality of Goodness predominates in that which\narises from the Unmanifest, it becomes fit for immortality.",
+        "start": 840,
+        "end": 1053,
+        "sentence": "Thus having first\nacquired a tranquil soul, one attains to the fruition of all one's\nwishes.[144] When the quality of Goodness predominates in that which\narises from the Unmanifest, it becomes fit for immortality.",
+        "predicate": "arises",
+        "origin": "the Unmanifest, it becomes fit for immortality",
+        "result": "Thus having first\nacquired a tranquil soul, one attains to the fruition of all one's\nwishes.[144] When the quality of Goodness predominates in that which",
+        "kind": "origin",
+        "speaker": "Brahma",
+        "speech": {
+          "start": 1948049,
+          "end": 1950262,
+          "cue": "Brahma said",
+          "line": 30745
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 30756,
+          "quote_end": 30759,
+          "source_sha256": "dfff2ba8ec41f970b2528bdb1736e1b5dbeffc49326089aad0f333c936569fa9",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D07",
+      "question": "What does the Mahabharata say arises from space?",
+      "meaning_id": "377322e045cba85fa37277ae6a22eea1fa78b9c6116cfb196320408d23625a13",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "When primordial matter produces\nexistences through the action of the primal energy, the universe with all\nits potencies begins to flow from it.",
+        "start": 38,
+        "end": 181,
+        "sentence": "When primordial matter produces\nexistences through the action of the primal energy, the universe with all\nits potencies begins to flow from it.",
+        "predicate": "produces",
+        "origin": "When primordial matter",
+        "result": "existences through the action of the primal energy, the universe with all\nits potencies begins to flow from it",
+        "kind": "production",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 45641,
+          "quote_end": 45643,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "wording"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D07",
+      "question": "What does the Mahabharata say arises from space?",
+      "meaning_id": "86a9cc917eb4295a5b631cbe16c83e6a956d0b5ae5e9fbbead181134bef987f5",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "After the same manner,\nprimordial matter produces thousands of existent things.",
+        "start": 259,
+        "end": 338,
+        "sentence": "After the same manner,\nprimordial matter produces thousands of existent things.",
+        "predicate": "produces",
+        "origin": "After the same manner,\nprimordial matter",
+        "result": "thousands of existent things",
+        "kind": "production",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 45644,
+          "quote_end": 45645,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "wording"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D07",
+      "question": "What does the Mahabharata say arises from space?",
+      "meaning_id": "71b500ca3edbccfe9b3de3e57f9b020562e893eadd0eaa867dd87bb97e693f4f",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From the\nUnmanifest flows the Understanding determined by acts.",
+        "start": 416,
+        "end": 479,
+        "sentence": "From the\nUnmanifest flows the Understanding determined by acts.",
+        "predicate": "flows",
+        "origin": "the\nUnmanifest",
+        "result": "the Understanding",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45646,
+          "quote_end": 45647,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D07",
+      "question": "What does the Mahabharata say arises from space?",
+      "meaning_id": "b02403e6176c1c5ffdb9c3406c53451a833c4a52dfd10a7c116be2f64da1bdf3",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "The Understanding\nproduces Consciousness.",
+        "start": 480,
+        "end": 521,
+        "sentence": "The Understanding\nproduces Consciousness.",
+        "predicate": "produces",
+        "origin": "The Understanding",
+        "result": "Consciousness",
+        "kind": "production",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45647,
+          "quote_end": 45648,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "wording"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D07",
+      "question": "What does the Mahabharata say arises from space?",
+      "meaning_id": "67c72df283e66f4ba8f566108d7758ecfbb4f74ebcf76648a0110608776bb769",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From Consciousness proceeds Space.",
+        "start": 522,
+        "end": 556,
+        "sentence": "From Consciousness proceeds Space.",
+        "predicate": "proceeds",
+        "origin": "Consciousness",
+        "result": "Space",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45648,
+          "quote_end": 45648,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D07",
+      "question": "What does the Mahabharata say arises from space?",
+      "meaning_id": "045164c9955fa49c9d1b93d734a08d65487eec00ad3b34161cf1ef5aa60d6bc5",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From Space\nproceeds Wind.",
+        "start": 557,
+        "end": 582,
+        "sentence": "From Space\nproceeds Wind.",
+        "predicate": "proceeds",
+        "origin": "Space",
+        "result": "Wind",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45648,
+          "quote_end": 45649,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "proposal",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D07",
+      "question": "What does the Mahabharata say arises from space?",
+      "meaning_id": "a40c5662fe5534a0ad5cd320f2c3e60297fafc6d039c168ac0c7c53f5f985e93",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From the Wind proceeds Heat.",
+        "start": 583,
+        "end": 611,
+        "sentence": "From the Wind proceeds Heat.",
+        "predicate": "proceeds",
+        "origin": "the Wind",
+        "result": "Heat",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45649,
+          "quote_end": 45649,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D07",
+      "question": "What does the Mahabharata say arises from space?",
+      "meaning_id": "e33a571504ffde1cff5c87dc2d308d9d44e5c1078200ebf9117461a7e9aca654",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From Heat proceeds Water",
+        "start": 612,
+        "end": 636,
+        "sentence": "From Heat proceeds Water, and\nfrom Water is produced the Earth.",
+        "predicate": "proceeds",
+        "origin": "Heat",
+        "result": "Water",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45649,
+          "quote_end": 45649,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D07",
+      "question": "What does the Mahabharata say arises from space?",
+      "meaning_id": "c53c98c03ac1ebb855f209ab231776be020f50ea0d3328e0b009a8ab3a498709",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "from Water is produced the Earth.",
+        "start": 642,
+        "end": 675,
+        "sentence": "From Heat proceeds Water, and\nfrom Water is produced the Earth.",
+        "predicate": "produced",
+        "origin": "Water",
+        "result": "the Earth",
+        "kind": "production",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45650,
+          "quote_end": 45650,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "wording"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D07",
+      "question": "What does the Mahabharata say arises from space?",
+      "meaning_id": "0a387cb3d3c92282eb0893b5d83e307fbbda36dc15bf4a929f4aa03c7bea165a",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45173-45202",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 206",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From desire springs\nresolution.",
+        "start": 914,
+        "end": 945,
+        "sentence": "From desire springs\nresolution.",
+        "predicate": "springs",
+        "origin": "desire",
+        "result": "resolution",
+        "kind": "origin",
+        "speaker": "Manu",
+        "speech": {
+          "start": 2946514,
+          "end": 2953248,
+          "cue": "Manu said",
+          "line": 45175
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45187,
+          "quote_end": 45188,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D07",
+      "question": "What does the Mahabharata say arises from space?",
+      "meaning_id": "000ab5b74415c3d998d9afa053266c7ed976b82b142d6313e0846d57c0ec90fa",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45173-45202",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 206",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From resolution flows action.",
+        "start": 946,
+        "end": 975,
+        "sentence": "From resolution flows action.",
+        "predicate": "flows",
+        "origin": "resolution",
+        "result": "action",
+        "kind": "origin",
+        "speaker": "Manu",
+        "speech": {
+          "start": 2946514,
+          "end": 2953248,
+          "cue": "Manu said",
+          "line": 45175
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45188,
+          "quote_end": 45188,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D08",
+      "question": "What does the Mahabharata say proceeds from water?",
+      "meaning_id": "377322e045cba85fa37277ae6a22eea1fa78b9c6116cfb196320408d23625a13",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "When primordial matter produces\nexistences through the action of the primal energy, the universe with all\nits potencies begins to flow from it.",
+        "start": 38,
+        "end": 181,
+        "sentence": "When primordial matter produces\nexistences through the action of the primal energy, the universe with all\nits potencies begins to flow from it.",
+        "predicate": "produces",
+        "origin": "When primordial matter",
+        "result": "existences through the action of the primal energy, the universe with all\nits potencies begins to flow from it",
+        "kind": "production",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 45641,
+          "quote_end": 45643,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "wording"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D08",
+      "question": "What does the Mahabharata say proceeds from water?",
+      "meaning_id": "86a9cc917eb4295a5b631cbe16c83e6a956d0b5ae5e9fbbead181134bef987f5",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "After the same manner,\nprimordial matter produces thousands of existent things.",
+        "start": 259,
+        "end": 338,
+        "sentence": "After the same manner,\nprimordial matter produces thousands of existent things.",
+        "predicate": "produces",
+        "origin": "After the same manner,\nprimordial matter",
+        "result": "thousands of existent things",
+        "kind": "production",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 45644,
+          "quote_end": 45645,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "wording"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D08",
+      "question": "What does the Mahabharata say proceeds from water?",
+      "meaning_id": "71b500ca3edbccfe9b3de3e57f9b020562e893eadd0eaa867dd87bb97e693f4f",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From the\nUnmanifest flows the Understanding determined by acts.",
+        "start": 416,
+        "end": 479,
+        "sentence": "From the\nUnmanifest flows the Understanding determined by acts.",
+        "predicate": "flows",
+        "origin": "the\nUnmanifest",
+        "result": "the Understanding",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45646,
+          "quote_end": 45647,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D08",
+      "question": "What does the Mahabharata say proceeds from water?",
+      "meaning_id": "b02403e6176c1c5ffdb9c3406c53451a833c4a52dfd10a7c116be2f64da1bdf3",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "The Understanding\nproduces Consciousness.",
+        "start": 480,
+        "end": 521,
+        "sentence": "The Understanding\nproduces Consciousness.",
+        "predicate": "produces",
+        "origin": "The Understanding",
+        "result": "Consciousness",
+        "kind": "production",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45647,
+          "quote_end": 45648,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "wording"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D08",
+      "question": "What does the Mahabharata say proceeds from water?",
+      "meaning_id": "67c72df283e66f4ba8f566108d7758ecfbb4f74ebcf76648a0110608776bb769",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From Consciousness proceeds Space.",
+        "start": 522,
+        "end": 556,
+        "sentence": "From Consciousness proceeds Space.",
+        "predicate": "proceeds",
+        "origin": "Consciousness",
+        "result": "Space",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45648,
+          "quote_end": 45648,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D08",
+      "question": "What does the Mahabharata say proceeds from water?",
+      "meaning_id": "045164c9955fa49c9d1b93d734a08d65487eec00ad3b34161cf1ef5aa60d6bc5",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From Space\nproceeds Wind.",
+        "start": 557,
+        "end": 582,
+        "sentence": "From Space\nproceeds Wind.",
+        "predicate": "proceeds",
+        "origin": "Space",
+        "result": "Wind",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45648,
+          "quote_end": 45649,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D08",
+      "question": "What does the Mahabharata say proceeds from water?",
+      "meaning_id": "a40c5662fe5534a0ad5cd320f2c3e60297fafc6d039c168ac0c7c53f5f985e93",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From the Wind proceeds Heat.",
+        "start": 583,
+        "end": 611,
+        "sentence": "From the Wind proceeds Heat.",
+        "predicate": "proceeds",
+        "origin": "the Wind",
+        "result": "Heat",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45649,
+          "quote_end": 45649,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D08",
+      "question": "What does the Mahabharata say proceeds from water?",
+      "meaning_id": "e33a571504ffde1cff5c87dc2d308d9d44e5c1078200ebf9117461a7e9aca654",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From Heat proceeds Water",
+        "start": 612,
+        "end": 636,
+        "sentence": "From Heat proceeds Water, and\nfrom Water is produced the Earth.",
+        "predicate": "proceeds",
+        "origin": "Heat",
+        "result": "Water",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45649,
+          "quote_end": 45649,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D08",
+      "question": "What does the Mahabharata say proceeds from water?",
+      "meaning_id": "c53c98c03ac1ebb855f209ab231776be020f50ea0d3328e0b009a8ab3a498709",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "from Water is produced the Earth.",
+        "start": 642,
+        "end": 675,
+        "sentence": "From Heat proceeds Water, and\nfrom Water is produced the Earth.",
+        "predicate": "produced",
+        "origin": "Water",
+        "result": "the Earth",
+        "kind": "production",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45650,
+          "quote_end": 45650,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "wording"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D08",
+      "question": "What does the Mahabharata say proceeds from water?",
+      "meaning_id": "0a387cb3d3c92282eb0893b5d83e307fbbda36dc15bf4a929f4aa03c7bea165a",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45173-45202",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 206",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From desire springs\nresolution.",
+        "start": 914,
+        "end": 945,
+        "sentence": "From desire springs\nresolution.",
+        "predicate": "springs",
+        "origin": "desire",
+        "result": "resolution",
+        "kind": "origin",
+        "speaker": "Manu",
+        "speech": {
+          "start": 2946514,
+          "end": 2953248,
+          "cue": "Manu said",
+          "line": 45175
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45187,
+          "quote_end": 45188,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D08",
+      "question": "What does the Mahabharata say proceeds from water?",
+      "meaning_id": "000ab5b74415c3d998d9afa053266c7ed976b82b142d6313e0846d57c0ec90fa",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45173-45202",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 206",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From resolution flows action.",
+        "start": 946,
+        "end": 975,
+        "sentence": "From resolution flows action.",
+        "predicate": "flows",
+        "origin": "resolution",
+        "result": "action",
+        "kind": "origin",
+        "speaker": "Manu",
+        "speech": {
+          "start": 2946514,
+          "end": 2953248,
+          "cue": "Manu said",
+          "line": 45175
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45188,
+          "quote_end": 45188,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D08",
+      "question": "What does the Mahabharata say proceeds from water?",
+      "meaning_id": "3030b4eaa879b4b4d046f3d2e6da3d4244a54f75c4a367dcb969ec064afe790a",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v4:28797-28819",
+        "source_id": "mahabharata_ganguli_v4",
+        "work": "Mahabharata",
+        "reference": "Book 14, Section 20",
+        "edition": "1883–1896; PG volume 4, books 13–18",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From that is produced\nsmell, from that is produced taste, from that is produced colour, and\nfrom that is produced touch; from that is produced sound; from that\narises doubt; and from that is produced resolution.",
+        "start": 1186,
+        "end": 1397,
+        "sentence": "From that is produced\nsmell, from that is produced taste, from that is produced colour, and\nfrom that is produced touch; from that is produced sound; from that\narises doubt; and from that is produced resolution.",
+        "predicate": "arises",
+        "origin": "that is produced\nsmell, from that is produced taste, from that is produced colour, and\nfrom that is produced touch; from that is produced sound; from that",
+        "result": "doubt; and from that is produced resolution",
+        "kind": "origin",
+        "speaker": null,
+        "speech": {
+          "start": 1823893,
+          "end": 1827969,
+          "cue": null,
+          "line": null
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 28813,
+          "quote_end": 28816,
+          "source_sha256": "dfff2ba8ec41f970b2528bdb1736e1b5dbeffc49326089aad0f333c936569fa9",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D09",
+      "question": "What does the Mahabharata say arises from knowledge?",
+      "meaning_id": "41bde7d0277ca41078638db2406bc4a5119a39199b8b22cc19481497ef82ef82",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v4:29057-29090",
+        "source_id": "mahabharata_ganguli_v4",
+        "work": "Mahabharata",
+        "reference": "Book 14, Section 24",
+        "edition": "1883–1896; PG volume 4, books 13–18",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "\"'\"'Narada said, \"From Sankalpa (wish) arises Pleasure.",
+        "start": 736,
+        "end": 791,
+        "sentence": "\"'\"'Narada said, \"From Sankalpa (wish) arises Pleasure.",
+        "predicate": "arises",
+        "origin": "Sankalpa (wish)",
+        "result": "Pleasure",
+        "kind": "origin",
+        "speaker": "Narada",
+        "speech": {
+          "start": 1842631,
+          "end": 1844490,
+          "cue": "Narada said",
+          "line": 29074
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 29074,
+          "quote_end": 29074,
+          "source_sha256": "dfff2ba8ec41f970b2528bdb1736e1b5dbeffc49326089aad0f333c936569fa9",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D09",
+      "question": "What does the Mahabharata say arises from knowledge?",
+      "meaning_id": "016d253449f0650f87b055b17d95f6ab38c70730a9560789adff2f4f8db93544",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v4:29057-29090",
+        "source_id": "mahabharata_ganguli_v4",
+        "work": "Mahabharata",
+        "reference": "Book 14, Section 24",
+        "edition": "1883–1896; PG volume 4, books 13–18",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "It also arises from\nsound.",
+        "start": 792,
+        "end": 818,
+        "sentence": "It also arises from\nsound.",
+        "predicate": "arises",
+        "origin": "sound",
+        "result": "It also",
+        "kind": "origin",
+        "speaker": "Narada",
+        "speech": {
+          "start": 1842631,
+          "end": 1844490,
+          "cue": "Narada said",
+          "line": 29074
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 29074,
+          "quote_end": 29075,
+          "source_sha256": "dfff2ba8ec41f970b2528bdb1736e1b5dbeffc49326089aad0f333c936569fa9",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D09",
+      "question": "What does the Mahabharata say arises from knowledge?",
+      "meaning_id": "f8561c637d5a12bb200f04847f7624ebdc07fbe21a8fb0c7c258bf2922d4a2cc",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v4:29057-29090",
+        "source_id": "mahabharata_ganguli_v4",
+        "work": "Mahabharata",
+        "reference": "Book 14, Section 24",
+        "edition": "1883–1896; PG volume 4, books 13–18",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "Pleasure arises from the semen as well.",
+        "start": 980,
+        "end": 1019,
+        "sentence": "Pleasure arises from the semen as well.",
+        "predicate": "arises",
+        "origin": "the semen as well",
+        "result": "Pleasure",
+        "kind": "origin",
+        "speaker": "Narada",
+        "speech": {
+          "start": 1842631,
+          "end": 1844490,
+          "cue": "Narada said",
+          "line": 29074
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 29077,
+          "quote_end": 29077,
+          "source_sha256": "dfff2ba8ec41f970b2528bdb1736e1b5dbeffc49326089aad0f333c936569fa9",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D09",
+      "question": "What does the Mahabharata say arises from knowledge?",
+      "meaning_id": "c9f47053d2a6340402c595ea272305cc36937c0fdd5c03c98b095b88306578a8",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v4:29057-29090",
+        "source_id": "mahabharata_ganguli_v4",
+        "work": "Mahabharata",
+        "reference": "Book 14, Section 24",
+        "edition": "1883–1896; PG volume 4, books 13–18",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "It arises from taste also.",
+        "start": 1020,
+        "end": 1046,
+        "sentence": "It arises from taste also.",
+        "predicate": "arises",
+        "origin": "taste also",
+        "result": "It",
+        "kind": "origin",
+        "speaker": "Narada",
+        "speech": {
+          "start": 1842631,
+          "end": 1844490,
+          "cue": "Narada said",
+          "line": 29074
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 29078,
+          "quote_end": 29078,
+          "source_sha256": "dfff2ba8ec41f970b2528bdb1736e1b5dbeffc49326089aad0f333c936569fa9",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D09",
+      "question": "What does the Mahabharata say arises from knowledge?",
+      "meaning_id": "bd27b896cdd90212b8010508dcaa1eb5336bb6392c7dae8f53a43a26849777bf",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v4:29057-29090",
+        "source_id": "mahabharata_ganguli_v4",
+        "work": "Mahabharata",
+        "reference": "Book 14, Section 24",
+        "edition": "1883–1896; PG volume 4, books 13–18",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "Pleasure\nis produced from union.",
+        "start": 1083,
+        "end": 1115,
+        "sentence": "Pleasure\nis produced from union.",
+        "predicate": "produced",
+        "origin": "union",
+        "result": "Pleasure",
+        "kind": "production",
+        "speaker": "Narada",
+        "speech": {
+          "start": 1842631,
+          "end": 1844490,
+          "cue": "Narada said",
+          "line": 29074
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 29078,
+          "quote_end": 29079,
+          "source_sha256": "dfff2ba8ec41f970b2528bdb1736e1b5dbeffc49326089aad0f333c936569fa9",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "wording"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D09",
+      "question": "What does the Mahabharata say arises from knowledge?",
+      "meaning_id": "2b91ebc83dfb0bf8ac8226173d6f379c686c6a5e8832a46712e7b85b97f38091",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v4:29057-29090",
+        "source_id": "mahabharata_ganguli_v4",
+        "work": "Mahabharata",
+        "reference": "Book 14, Section 24",
+        "edition": "1883–1896; PG volume 4, books 13–18",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "The quality of goodness arises from that portion of the\nfire into which the oblation is poured.[66] They that are conversant with\nsacrifices know that Samana and Vyana are from the attribute of Goodness.",
+        "start": 1672,
+        "end": 1875,
+        "sentence": "The quality of goodness arises from that portion of the\nfire into which the oblation is poured.[66] They that are conversant with\nsacrifices know that Samana and Vyana are from the attribute of Goodness.",
+        "predicate": "arises",
+        "origin": "that portion of the\nfire into which the oblation is poured.[66] They that are conversant with\nsacrifices know that Samana and Vyana are from the attribute of Goodness",
+        "result": "The quality of goodness",
+        "kind": "origin",
+        "speaker": "Narada",
+        "speech": {
+          "start": 1842631,
+          "end": 1844490,
+          "cue": "Narada said",
+          "line": 29074
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 29087,
+          "quote_end": 29089,
+          "source_sha256": "dfff2ba8ec41f970b2528bdb1736e1b5dbeffc49326089aad0f333c936569fa9",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D09",
+      "question": "What does the Mahabharata say arises from knowledge?",
+      "meaning_id": "58417640d08046a83d02ac4e866baa0eb9f2918483335709243486e03deb7436",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45889-45918",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 213",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From such\nselfishness proceeds various kinds of acts.[737] From acts spring diverse\nbonds of affection and from those bonds of affection spring sorrow or\nmisery and from acts fraught with joy and sorrow proceeds the liability\nto birth and death.[738] In consequence of the obligation of birth, the\nliability is incurred of a residence within the womb, due to the union of\nvital seed and blood.",
+        "start": 788,
+        "end": 1181,
+        "sentence": "From such\nselfishness proceeds various kinds of acts.[737] From acts spring diverse\nbonds of affection and from those bonds of affection spring sorrow or\nmisery and from acts fraught with joy and sorrow proceeds the liability\nto birth and death.[738] In consequence of the obligation of birth, the\nliability is incurred of a residence within the womb, due to the union of\nvital seed and blood.",
+        "predicate": "proceeds",
+        "origin": "such\nselfishness",
+        "result": "various kinds of acts.[737] From acts spring diverse\nbonds of affection and from those bonds of affection spring sorrow or\nmisery and from acts fraught with joy and sorrow proceeds the liability\nto birth and death.[738] In consequence of the obligation of birth, the\nliability is incurred of a residence within the womb, due to the union of\nvital seed and blood",
+        "kind": "origin",
+        "speaker": "Bhishma",
+        "speech": {
+          "start": 2993490,
+          "end": 2998345,
+          "cue": "Bhishma said",
+          "line": 45891
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 45901,
+          "quote_end": 45907,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D09",
+      "question": "What does the Mahabharata say arises from knowledge?",
+      "meaning_id": "377322e045cba85fa37277ae6a22eea1fa78b9c6116cfb196320408d23625a13",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "When primordial matter produces\nexistences through the action of the primal energy, the universe with all\nits potencies begins to flow from it.",
+        "start": 38,
+        "end": 181,
+        "sentence": "When primordial matter produces\nexistences through the action of the primal energy, the universe with all\nits potencies begins to flow from it.",
+        "predicate": "produces",
+        "origin": "When primordial matter",
+        "result": "existences through the action of the primal energy, the universe with all\nits potencies begins to flow from it",
+        "kind": "production",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 45641,
+          "quote_end": 45643,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "wording"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D09",
+      "question": "What does the Mahabharata say arises from knowledge?",
+      "meaning_id": "86a9cc917eb4295a5b631cbe16c83e6a956d0b5ae5e9fbbead181134bef987f5",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "After the same manner,\nprimordial matter produces thousands of existent things.",
+        "start": 259,
+        "end": 338,
+        "sentence": "After the same manner,\nprimordial matter produces thousands of existent things.",
+        "predicate": "produces",
+        "origin": "After the same manner,\nprimordial matter",
+        "result": "thousands of existent things",
+        "kind": "production",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 45644,
+          "quote_end": 45645,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "wording"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D09",
+      "question": "What does the Mahabharata say arises from knowledge?",
+      "meaning_id": "71b500ca3edbccfe9b3de3e57f9b020562e893eadd0eaa867dd87bb97e693f4f",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From the\nUnmanifest flows the Understanding determined by acts.",
+        "start": 416,
+        "end": 479,
+        "sentence": "From the\nUnmanifest flows the Understanding determined by acts.",
+        "predicate": "flows",
+        "origin": "the\nUnmanifest",
+        "result": "the Understanding",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45646,
+          "quote_end": 45647,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D09",
+      "question": "What does the Mahabharata say arises from knowledge?",
+      "meaning_id": "b02403e6176c1c5ffdb9c3406c53451a833c4a52dfd10a7c116be2f64da1bdf3",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "The Understanding\nproduces Consciousness.",
+        "start": 480,
+        "end": 521,
+        "sentence": "The Understanding\nproduces Consciousness.",
+        "predicate": "produces",
+        "origin": "The Understanding",
+        "result": "Consciousness",
+        "kind": "production",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45647,
+          "quote_end": 45648,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "wording"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D09",
+      "question": "What does the Mahabharata say arises from knowledge?",
+      "meaning_id": "67c72df283e66f4ba8f566108d7758ecfbb4f74ebcf76648a0110608776bb769",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From Consciousness proceeds Space.",
+        "start": 522,
+        "end": 556,
+        "sentence": "From Consciousness proceeds Space.",
+        "predicate": "proceeds",
+        "origin": "Consciousness",
+        "result": "Space",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45648,
+          "quote_end": 45648,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D09",
+      "question": "What does the Mahabharata say arises from knowledge?",
+      "meaning_id": "045164c9955fa49c9d1b93d734a08d65487eec00ad3b34161cf1ef5aa60d6bc5",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From Space\nproceeds Wind.",
+        "start": 557,
+        "end": 582,
+        "sentence": "From Space\nproceeds Wind.",
+        "predicate": "proceeds",
+        "origin": "Space",
+        "result": "Wind",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45648,
+          "quote_end": 45649,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D09",
+      "question": "What does the Mahabharata say arises from knowledge?",
+      "meaning_id": "a40c5662fe5534a0ad5cd320f2c3e60297fafc6d039c168ac0c7c53f5f985e93",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From the Wind proceeds Heat.",
+        "start": 583,
+        "end": 611,
+        "sentence": "From the Wind proceeds Heat.",
+        "predicate": "proceeds",
+        "origin": "the Wind",
+        "result": "Heat",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45649,
+          "quote_end": 45649,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D09",
+      "question": "What does the Mahabharata say arises from knowledge?",
+      "meaning_id": "e33a571504ffde1cff5c87dc2d308d9d44e5c1078200ebf9117461a7e9aca654",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From Heat proceeds Water",
+        "start": 612,
+        "end": 636,
+        "sentence": "From Heat proceeds Water, and\nfrom Water is produced the Earth.",
+        "predicate": "proceeds",
+        "origin": "Heat",
+        "result": "Water",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45649,
+          "quote_end": 45649,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D09",
+      "question": "What does the Mahabharata say arises from knowledge?",
+      "meaning_id": "c53c98c03ac1ebb855f209ab231776be020f50ea0d3328e0b009a8ab3a498709",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "from Water is produced the Earth.",
+        "start": 642,
+        "end": 675,
+        "sentence": "From Heat proceeds Water, and\nfrom Water is produced the Earth.",
+        "predicate": "produced",
+        "origin": "Water",
+        "result": "the Earth",
+        "kind": "production",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45650,
+          "quote_end": 45650,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "wording"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D09",
+      "question": "What does the Mahabharata say arises from knowledge?",
+      "meaning_id": "bd951cc6b113e37fd7517b83597713673203df9e76183f0a58f7832f6d1a273e",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:40755-40784",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 163",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "arises from seeing the faults of other people.",
+        "start": 0,
+        "end": 46,
+        "sentence": "arises from seeing the faults of other people.",
+        "predicate": "arises",
+        "origin": "seeing",
+        "result": "the faults of other people",
+        "kind": "origin",
+        "speaker": "Bhishma",
+        "speech": {
+          "start": 2662230,
+          "end": 2665776,
+          "cue": "Bhishma said",
+          "line": 40737
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 40755,
+          "quote_end": 40755,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D09",
+      "question": "What does the Mahabharata say arises from knowledge?",
+      "meaning_id": "37126dca35f0585d924cb992136c7f58d5f6011cb7e70b8d79132947f6e0e4f8",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:40755-40784",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 163",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "But in men of intelligence\nit quickly disappears in consequence of true knowledge.[465] Loss of\njudgment has its origin in ignorance and proceeds from sinfulness of\nhabit.",
+        "start": 47,
+        "end": 218,
+        "sentence": "But in men of intelligence\nit quickly disappears in consequence of true knowledge.[465] Loss of\njudgment has its origin in ignorance and proceeds from sinfulness of\nhabit.",
+        "predicate": "proceeds",
+        "origin": "sinfulness of\nhabit",
+        "result": "But in men of intelligence\nit quickly disappears in consequence of true knowledge.[465] Loss of\njudgment has its origin in ignorance and",
+        "kind": "origin",
+        "speaker": "Bhishma",
+        "speech": {
+          "start": 2662230,
+          "end": 2665776,
+          "cue": "Bhishma said",
+          "line": 40737
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 40755,
+          "quote_end": 40758,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D09",
+      "question": "What does the Mahabharata say arises from knowledge?",
+      "meaning_id": "e0137f7fab33734941c59d0555c2d6489492cda3d64bd71188e8509c9d01c14e",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:40755-40784",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 163",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From that circumstance springs the desire for diverse kinds of action.",
+        "start": 427,
+        "end": 497,
+        "sentence": "From that circumstance springs the desire for diverse kinds of action.",
+        "predicate": "springs",
+        "origin": "that circumstance",
+        "result": "the desire for diverse kinds of action",
+        "kind": "origin",
+        "speaker": "Bhishma",
+        "speech": {
+          "start": 2662230,
+          "end": 2665776,
+          "cue": "Bhishma said",
+          "line": 40737
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 40761,
+          "quote_end": 40761,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D09",
+      "question": "What does the Mahabharata say arises from knowledge?",
+      "meaning_id": "47d2548a3cdcffa6665b412f37f5eb49c1fb94298d8c83be1145d4a17d6800a9",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:40755-40784",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 163",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "The grief of\nan embodied creature proceeds from affection which is awakened by\nseparation.",
+        "start": 559,
+        "end": 649,
+        "sentence": "The grief of\nan embodied creature proceeds from affection which is awakened by\nseparation.",
+        "predicate": "proceeds",
+        "origin": "affection which is awakened by\nseparation",
+        "result": "The grief of\nan embodied creature",
+        "kind": "origin",
+        "speaker": "Bhishma",
+        "speech": {
+          "start": 2662230,
+          "end": 2665776,
+          "cue": "Bhishma said",
+          "line": 40737
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 40762,
+          "quote_end": 40764,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D09",
+      "question": "What does the Mahabharata say arises from knowledge?",
+      "meaning_id": "5842f3d9e9bd0c364f42c2035f249a08649a0c79e6afab153db7cf2b90b189e9",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:40755-40784",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 163",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "Incapacity to\nbear other people's good proceeds from wrath and covetousness.",
+        "start": 761,
+        "end": 837,
+        "sentence": "Incapacity to\nbear other people's good proceeds from wrath and covetousness.",
+        "predicate": "proceeds",
+        "origin": "wrath and covetousness",
+        "result": "Incapacity to\nbear other people's good",
+        "kind": "origin",
+        "speaker": "Bhishma",
+        "speech": {
+          "start": 2662230,
+          "end": 2665776,
+          "cue": "Bhishma said",
+          "line": 40737
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 40765,
+          "quote_end": 40766,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D09",
+      "question": "What does the Mahabharata say arises from knowledge?",
+      "meaning_id": "9bdc3891b258602d3a4056db6b88fb460f24a618c8263b42b87b6652d588c058",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:40755-40784",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 163",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "Malice proceeds from the abandonment\nof truth and indulgence in wickedness.",
+        "start": 955,
+        "end": 1030,
+        "sentence": "Malice proceeds from the abandonment\nof truth and indulgence in wickedness.",
+        "predicate": "proceeds",
+        "origin": "the abandonment\nof truth and indulgence in wickedness",
+        "result": "Malice",
+        "kind": "origin",
+        "speaker": "Bhishma",
+        "speech": {
+          "start": 2662230,
+          "end": 2665776,
+          "cue": "Bhishma said",
+          "line": 40737
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 40768,
+          "quote_end": 40769,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D09",
+      "question": "What does the Mahabharata say arises from knowledge?",
+      "meaning_id": "b52900ed9a106c76e5199f611d8f235f07a3a2058b13c9c8892db5fe0342a406",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:40755-40784",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 163",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "Compassion proceeds from a sight of the helpless and\nmiserable persons with whom the world abounds.",
+        "start": 1726,
+        "end": 1825,
+        "sentence": "Compassion proceeds from a sight of the helpless and\nmiserable persons with whom the world abounds.",
+        "predicate": "proceeds",
+        "origin": "a sight of the helpless and\nmiserable persons with whom the world abounds",
+        "result": "Compassion",
+        "kind": "origin",
+        "speaker": "Bhishma",
+        "speech": {
+          "start": 2662230,
+          "end": 2665776,
+          "cue": "Bhishma said",
+          "line": 40737
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 40779,
+          "quote_end": 40780,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D09",
+      "question": "What does the Mahabharata say arises from knowledge?",
+      "meaning_id": "59dad621018a9034d8b321731262300c812a1df25f0206ba7c87b9cdb1e00c7d",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:40728-40758",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 163",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "Anger springs from covetousness.",
+        "start": 1092,
+        "end": 1124,
+        "sentence": "Anger springs from covetousness.",
+        "predicate": "springs",
+        "origin": "covetousness",
+        "result": "Anger",
+        "kind": "origin",
+        "speaker": "Bhishma",
+        "speech": {
+          "start": 2662230,
+          "end": 2665776,
+          "cue": "Bhishma said",
+          "line": 40737
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 40746,
+          "quote_end": 40746,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D09",
+      "question": "What does the Mahabharata say arises from knowledge?",
+      "meaning_id": "ed20d737a320b29a64059c9c8312cafe3f1796307b03c5e531e6e951118a4233",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:40728-40758",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 163",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "Envy of\nothers proceeds from between wrath and covetousness.",
+        "start": 1398,
+        "end": 1458,
+        "sentence": "Envy of\nothers proceeds from between wrath and covetousness.",
+        "predicate": "proceeds",
+        "origin": "between wrath and covetousness",
+        "result": "Envy of\nothers",
+        "kind": "origin",
+        "speaker": "Bhishma",
+        "speech": {
+          "start": 2662230,
+          "end": 2665776,
+          "cue": "Bhishma said",
+          "line": 40737
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 40750,
+          "quote_end": 40751,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D09",
+      "question": "What does the Mahabharata say arises from knowledge?",
+      "meaning_id": "4880c1d5bbf24be7550552b00b4f9480ecafd2b9337ae1554d648a71dc2cf168",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:40728-40758",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 163",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "It also\narises from seeing the faults of other people.",
+        "start": 1672,
+        "end": 1726,
+        "sentence": "It also\narises from seeing the faults of other people.",
+        "predicate": "arises",
+        "origin": "seeing the faults of other people",
+        "result": "It also",
+        "kind": "origin",
+        "speaker": "Bhishma",
+        "speech": {
+          "start": 2662230,
+          "end": 2665776,
+          "cue": "Bhishma said",
+          "line": 40737
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 40754,
+          "quote_end": 40755,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D09",
+      "question": "What does the Mahabharata say arises from knowledge?",
+      "meaning_id": "ef2c53c0e3d892d12453dcde4c9ac3f2569599cd0dbb46cd5c6417a22619053e",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:40728-40758",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 163",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "But in men of intelligence\nit quickly disappears in consequence of true knowledge.[465] Loss of\njudgment has its origin in ignorance and proceeds from sinfulness of\nhabit.",
+        "start": 1727,
+        "end": 1898,
+        "sentence": "But in men of intelligence\nit quickly disappears in consequence of true knowledge.[465] Loss of\njudgment has its origin in ignorance and proceeds from sinfulness of\nhabit.",
+        "predicate": "proceeds",
+        "origin": "sinfulness of\nhabit",
+        "result": "But in men of intelligence\nit quickly disappears in consequence of true knowledge.[465] Loss of\njudgment has its origin in ignorance and",
+        "kind": "origin",
+        "speaker": "Bhishma",
+        "speech": {
+          "start": 2662230,
+          "end": 2665776,
+          "cue": "Bhishma said",
+          "line": 40737
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 40755,
+          "quote_end": 40758,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D11",
+      "question": "What does the Mahabharata say arises from the Hubble expansion?",
+      "meaning_id": "2ea26c77d03e947d7e22d1d20460c3010963f6b4e7d19902274a4c67f5b31acb",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v4:3943-3968",
+        "source_id": "mahabharata_ganguli_v4",
+        "work": "Mahabharata",
+        "reference": "Book 13, Section 17",
+        "edition": "1883–1896; PG volume 4, books 13–18",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "Thou art the sound that arises\nfrom slapping one palm against another.",
+        "start": 1725,
+        "end": 1795,
+        "sentence": "Thou art the sound that arises\nfrom slapping one palm against another.",
+        "predicate": "arises",
+        "origin": "slapping one palm against another",
+        "result": "Thou art the sound that",
+        "kind": "origin",
+        "speaker": null,
+        "speech": {
+          "start": 213067,
+          "end": 277832,
+          "cue": null,
+          "line": null
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 3967,
+          "quote_end": 3968,
+          "source_sha256": "dfff2ba8ec41f970b2528bdb1736e1b5dbeffc49326089aad0f333c936569fa9",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D11",
+      "question": "What does the Mahabharata say arises from the Hubble expansion?",
+      "meaning_id": "540362f3c0aeef6c817e2715b931fe335e4c834173f41198d01eaa06bd30d58e",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:63864-63895",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 348",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From\nthat primal Darkness arises Brahma (endued with the principle of\nCreation).",
+        "start": 1741,
+        "end": 1821,
+        "sentence": "From\nthat primal Darkness arises Brahma (endued with the principle of\nCreation).",
+        "predicate": "arises",
+        "origin": "that primal Darkness",
+        "result": "Brahma (endued with the principle of\nCreation)",
+        "kind": "origin",
+        "speaker": "Vaisampayana",
+        "speech": {
+          "start": 4184428,
+          "end": 4200528,
+          "cue": "Vaisampayana said",
+          "line": 63878
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 63892,
+          "quote_end": 63894,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D11",
+      "question": "What does the Mahabharata say arises from the Hubble expansion?",
+      "meaning_id": "a4ae7e65bdc6f0400177044194a41cff23381b5ea38c6bac2c3710a50ee21b8b",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:63864-63895",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 348",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "Brahma that\narises from primeval Darkness develops (by its own potency) into the idea",
+        "start": 1873,
+        "end": 1958,
+        "sentence": "Brahma that\narises from primeval Darkness develops (by its own potency) into the idea",
+        "predicate": "arises",
+        "origin": "primeval Darkness develops (by its own potency) into the idea",
+        "result": "Brahma that",
+        "kind": "origin",
+        "speaker": "Vaisampayana",
+        "speech": {
+          "start": 4184428,
+          "end": 4200528,
+          "cue": "Vaisampayana said",
+          "line": 63878
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 63894,
+          "quote_end": 63895,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D24",
+      "question": "What does the Mahabharata say proceeds from action?",
+      "meaning_id": "377322e045cba85fa37277ae6a22eea1fa78b9c6116cfb196320408d23625a13",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "When primordial matter produces\nexistences through the action of the primal energy, the universe with all\nits potencies begins to flow from it.",
+        "start": 38,
+        "end": 181,
+        "sentence": "When primordial matter produces\nexistences through the action of the primal energy, the universe with all\nits potencies begins to flow from it.",
+        "predicate": "produces",
+        "origin": "When primordial matter",
+        "result": "existences through the action of the primal energy, the universe with all\nits potencies begins to flow from it",
+        "kind": "production",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 45641,
+          "quote_end": 45643,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "wording"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D24",
+      "question": "What does the Mahabharata say proceeds from action?",
+      "meaning_id": "86a9cc917eb4295a5b631cbe16c83e6a956d0b5ae5e9fbbead181134bef987f5",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "After the same manner,\nprimordial matter produces thousands of existent things.",
+        "start": 259,
+        "end": 338,
+        "sentence": "After the same manner,\nprimordial matter produces thousands of existent things.",
+        "predicate": "produces",
+        "origin": "After the same manner,\nprimordial matter",
+        "result": "thousands of existent things",
+        "kind": "production",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 45644,
+          "quote_end": 45645,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "wording"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D24",
+      "question": "What does the Mahabharata say proceeds from action?",
+      "meaning_id": "71b500ca3edbccfe9b3de3e57f9b020562e893eadd0eaa867dd87bb97e693f4f",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From the\nUnmanifest flows the Understanding determined by acts.",
+        "start": 416,
+        "end": 479,
+        "sentence": "From the\nUnmanifest flows the Understanding determined by acts.",
+        "predicate": "flows",
+        "origin": "the\nUnmanifest",
+        "result": "the Understanding",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45646,
+          "quote_end": 45647,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D24",
+      "question": "What does the Mahabharata say proceeds from action?",
+      "meaning_id": "b02403e6176c1c5ffdb9c3406c53451a833c4a52dfd10a7c116be2f64da1bdf3",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "The Understanding\nproduces Consciousness.",
+        "start": 480,
+        "end": 521,
+        "sentence": "The Understanding\nproduces Consciousness.",
+        "predicate": "produces",
+        "origin": "The Understanding",
+        "result": "Consciousness",
+        "kind": "production",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45647,
+          "quote_end": 45648,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "wording"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D24",
+      "question": "What does the Mahabharata say proceeds from action?",
+      "meaning_id": "67c72df283e66f4ba8f566108d7758ecfbb4f74ebcf76648a0110608776bb769",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From Consciousness proceeds Space.",
+        "start": 522,
+        "end": 556,
+        "sentence": "From Consciousness proceeds Space.",
+        "predicate": "proceeds",
+        "origin": "Consciousness",
+        "result": "Space",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45648,
+          "quote_end": 45648,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D24",
+      "question": "What does the Mahabharata say proceeds from action?",
+      "meaning_id": "045164c9955fa49c9d1b93d734a08d65487eec00ad3b34161cf1ef5aa60d6bc5",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From Space\nproceeds Wind.",
+        "start": 557,
+        "end": 582,
+        "sentence": "From Space\nproceeds Wind.",
+        "predicate": "proceeds",
+        "origin": "Space",
+        "result": "Wind",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45648,
+          "quote_end": 45649,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D24",
+      "question": "What does the Mahabharata say proceeds from action?",
+      "meaning_id": "a40c5662fe5534a0ad5cd320f2c3e60297fafc6d039c168ac0c7c53f5f985e93",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From the Wind proceeds Heat.",
+        "start": 583,
+        "end": 611,
+        "sentence": "From the Wind proceeds Heat.",
+        "predicate": "proceeds",
+        "origin": "the Wind",
+        "result": "Heat",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45649,
+          "quote_end": 45649,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D24",
+      "question": "What does the Mahabharata say proceeds from action?",
+      "meaning_id": "e33a571504ffde1cff5c87dc2d308d9d44e5c1078200ebf9117461a7e9aca654",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From Heat proceeds Water",
+        "start": 612,
+        "end": 636,
+        "sentence": "From Heat proceeds Water, and\nfrom Water is produced the Earth.",
+        "predicate": "proceeds",
+        "origin": "Heat",
+        "result": "Water",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45649,
+          "quote_end": 45649,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D24",
+      "question": "What does the Mahabharata say proceeds from action?",
+      "meaning_id": "c53c98c03ac1ebb855f209ab231776be020f50ea0d3328e0b009a8ab3a498709",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "from Water is produced the Earth.",
+        "start": 642,
+        "end": 675,
+        "sentence": "From Heat proceeds Water, and\nfrom Water is produced the Earth.",
+        "predicate": "produced",
+        "origin": "Water",
+        "result": "the Earth",
+        "kind": "production",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45650,
+          "quote_end": 45650,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "wording"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D24",
+      "question": "What does the Mahabharata say proceeds from action?",
+      "meaning_id": "bd951cc6b113e37fd7517b83597713673203df9e76183f0a58f7832f6d1a273e",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:40755-40784",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 163",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "arises from seeing the faults of other people.",
+        "start": 0,
+        "end": 46,
+        "sentence": "arises from seeing the faults of other people.",
+        "predicate": "arises",
+        "origin": "seeing",
+        "result": "the faults of other people",
+        "kind": "origin",
+        "speaker": "Bhishma",
+        "speech": {
+          "start": 2662230,
+          "end": 2665776,
+          "cue": "Bhishma said",
+          "line": 40737
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 40755,
+          "quote_end": 40755,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D24",
+      "question": "What does the Mahabharata say proceeds from action?",
+      "meaning_id": "37126dca35f0585d924cb992136c7f58d5f6011cb7e70b8d79132947f6e0e4f8",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:40755-40784",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 163",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "But in men of intelligence\nit quickly disappears in consequence of true knowledge.[465] Loss of\njudgment has its origin in ignorance and proceeds from sinfulness of\nhabit.",
+        "start": 47,
+        "end": 218,
+        "sentence": "But in men of intelligence\nit quickly disappears in consequence of true knowledge.[465] Loss of\njudgment has its origin in ignorance and proceeds from sinfulness of\nhabit.",
+        "predicate": "proceeds",
+        "origin": "sinfulness of\nhabit",
+        "result": "But in men of intelligence\nit quickly disappears in consequence of true knowledge.[465] Loss of\njudgment has its origin in ignorance and",
+        "kind": "origin",
+        "speaker": "Bhishma",
+        "speech": {
+          "start": 2662230,
+          "end": 2665776,
+          "cue": "Bhishma said",
+          "line": 40737
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 40755,
+          "quote_end": 40758,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D24",
+      "question": "What does the Mahabharata say proceeds from action?",
+      "meaning_id": "e0137f7fab33734941c59d0555c2d6489492cda3d64bd71188e8509c9d01c14e",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:40755-40784",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 163",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From that circumstance springs the desire for diverse kinds of action.",
+        "start": 427,
+        "end": 497,
+        "sentence": "From that circumstance springs the desire for diverse kinds of action.",
+        "predicate": "springs",
+        "origin": "that circumstance",
+        "result": "the desire for diverse kinds of action",
+        "kind": "origin",
+        "speaker": "Bhishma",
+        "speech": {
+          "start": 2662230,
+          "end": 2665776,
+          "cue": "Bhishma said",
+          "line": 40737
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 40761,
+          "quote_end": 40761,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D24",
+      "question": "What does the Mahabharata say proceeds from action?",
+      "meaning_id": "47d2548a3cdcffa6665b412f37f5eb49c1fb94298d8c83be1145d4a17d6800a9",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:40755-40784",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 163",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "The grief of\nan embodied creature proceeds from affection which is awakened by\nseparation.",
+        "start": 559,
+        "end": 649,
+        "sentence": "The grief of\nan embodied creature proceeds from affection which is awakened by\nseparation.",
+        "predicate": "proceeds",
+        "origin": "affection which is awakened by\nseparation",
+        "result": "The grief of\nan embodied creature",
+        "kind": "origin",
+        "speaker": "Bhishma",
+        "speech": {
+          "start": 2662230,
+          "end": 2665776,
+          "cue": "Bhishma said",
+          "line": 40737
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 40762,
+          "quote_end": 40764,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D24",
+      "question": "What does the Mahabharata say proceeds from action?",
+      "meaning_id": "5842f3d9e9bd0c364f42c2035f249a08649a0c79e6afab153db7cf2b90b189e9",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:40755-40784",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 163",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "Incapacity to\nbear other people's good proceeds from wrath and covetousness.",
+        "start": 761,
+        "end": 837,
+        "sentence": "Incapacity to\nbear other people's good proceeds from wrath and covetousness.",
+        "predicate": "proceeds",
+        "origin": "wrath and covetousness",
+        "result": "Incapacity to\nbear other people's good",
+        "kind": "origin",
+        "speaker": "Bhishma",
+        "speech": {
+          "start": 2662230,
+          "end": 2665776,
+          "cue": "Bhishma said",
+          "line": 40737
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 40765,
+          "quote_end": 40766,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D24",
+      "question": "What does the Mahabharata say proceeds from action?",
+      "meaning_id": "9bdc3891b258602d3a4056db6b88fb460f24a618c8263b42b87b6652d588c058",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:40755-40784",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 163",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "Malice proceeds from the abandonment\nof truth and indulgence in wickedness.",
+        "start": 955,
+        "end": 1030,
+        "sentence": "Malice proceeds from the abandonment\nof truth and indulgence in wickedness.",
+        "predicate": "proceeds",
+        "origin": "the abandonment\nof truth and indulgence in wickedness",
+        "result": "Malice",
+        "kind": "origin",
+        "speaker": "Bhishma",
+        "speech": {
+          "start": 2662230,
+          "end": 2665776,
+          "cue": "Bhishma said",
+          "line": 40737
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 40768,
+          "quote_end": 40769,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D24",
+      "question": "What does the Mahabharata say proceeds from action?",
+      "meaning_id": "b52900ed9a106c76e5199f611d8f235f07a3a2058b13c9c8892db5fe0342a406",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:40755-40784",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 163",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "Compassion proceeds from a sight of the helpless and\nmiserable persons with whom the world abounds.",
+        "start": 1726,
+        "end": 1825,
+        "sentence": "Compassion proceeds from a sight of the helpless and\nmiserable persons with whom the world abounds.",
+        "predicate": "proceeds",
+        "origin": "a sight of the helpless and\nmiserable persons with whom the world abounds",
+        "result": "Compassion",
+        "kind": "origin",
+        "speaker": "Bhishma",
+        "speech": {
+          "start": 2662230,
+          "end": 2665776,
+          "cue": "Bhishma said",
+          "line": 40737
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 40779,
+          "quote_end": 40780,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D24",
+      "question": "What does the Mahabharata say proceeds from action?",
+      "meaning_id": "0a387cb3d3c92282eb0893b5d83e307fbbda36dc15bf4a929f4aa03c7bea165a",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45173-45202",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 206",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From desire springs\nresolution.",
+        "start": 914,
+        "end": 945,
+        "sentence": "From desire springs\nresolution.",
+        "predicate": "springs",
+        "origin": "desire",
+        "result": "resolution",
+        "kind": "origin",
+        "speaker": "Manu",
+        "speech": {
+          "start": 2946514,
+          "end": 2953248,
+          "cue": "Manu said",
+          "line": 45175
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45187,
+          "quote_end": 45188,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D24",
+      "question": "What does the Mahabharata say proceeds from action?",
+      "meaning_id": "000ab5b74415c3d998d9afa053266c7ed976b82b142d6313e0846d57c0ec90fa",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45173-45202",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 206",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From resolution flows action.",
+        "start": 946,
+        "end": 975,
+        "sentence": "From resolution flows action.",
+        "predicate": "flows",
+        "origin": "resolution",
+        "result": "action",
+        "kind": "origin",
+        "speaker": "Manu",
+        "speech": {
+          "start": 2946514,
+          "end": 2953248,
+          "cue": "Manu said",
+          "line": 45175
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45188,
+          "quote_end": 45188,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D25",
+      "question": "How do the texts describe the relationship between consciousness and matter?",
+      "meaning_id": "b81928a97200fcb33b66f09a1d87dc7785b0d5b3aea00925d33661e59a44ed04",
+      "record": {
+        "passage_id": "brahma_sutras_ramanuja_thibaut:1234-1267",
+        "source_id": "brahma_sutras_ramanuja_thibaut",
+        "work": "Brahma Sutras",
+        "reference": "First Adhyâya., First Pâda.",
+        "edition": "1904 Ramanuja commentary",
+        "translator": "George Thibaut",
+        "quote": "We\nsee e.g. that colour, through its conjunction with earth and the like,\nproduces in them the quality of visibility, but does not itself depend\nfor its visibility on conjunction with colour.",
+        "start": 1379,
+        "end": 1570,
+        "sentence": "We\nsee e.g. that colour, through its conjunction with earth and the like,\nproduces in them the quality of visibility, but does not itself depend\nfor its visibility on conjunction with colour.",
+        "predicate": "produces",
+        "origin": "We\nsee e.g. that colour, through its conjunction with earth and the like,",
+        "result": "in them the quality of visibility, but does not itself depend\nfor its visibility on conjunction with colour",
+        "kind": "production",
+        "speaker": null,
+        "speech": {
+          "start": 53536,
+          "end": 74445,
+          "cue": null,
+          "line": null
+        },
+        "flags": [
+          "ambiguous",
+          "ineligible"
+        ],
+        "checks": {
+          "quote_start": 1254,
+          "quote_end": 1257,
+          "source_sha256": "b813f4c55746452422129d15c16418ad03b457ee27f99daf4b8a93b4f6d318c2",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "wording"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D25",
+      "question": "How do the texts describe the relationship between consciousness and matter?",
+      "meaning_id": "324bbf96a6a87c3a75bbb202aeeca88b514cb04fb14b2c86145f992f3e00eeac",
+      "record": {
+        "passage_id": "brahma_sutras_shankara_thibaut1:10599-10628",
+        "source_id": "brahma_sutras_shankara_thibaut1",
+        "work": "Brahma Sutras",
+        "reference": "First Adhyaya., Third Pada.",
+        "edition": "1890 Shankara commentary, part 1",
+        "translator": "George Thibaut",
+        "quote": "And this is the real nature of the\nindividual soul by means of which it arises from the body and appears in\nits own form.",
+        "start": 519,
+        "end": 640,
+        "sentence": "And this is the real nature of the\nindividual soul by means of which it arises from the body and appears in\nits own form.",
+        "predicate": "arises",
+        "origin": "the body and appears in\nits own form",
+        "result": "And this is the real nature of the\nindividual soul by means of which it",
+        "kind": "origin",
+        "speaker": null,
+        "speech": null,
+        "flags": [
+          "uncertain",
+          "ambiguous",
+          "ineligible"
+        ],
+        "checks": {
+          "quote_start": 10606,
+          "quote_end": 10608,
+          "source_sha256": "36136d07a79899cf30e661f2d22df9795b5e4512c34c4c06512a03f4db8f69c5",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D25",
+      "question": "How do the texts describe the relationship between consciousness and matter?",
+      "meaning_id": "fff51a6ce1c9ec3a20b6fb0f2f20692563a613325f677e6a0b126272c2d817ac",
+      "record": {
+        "passage_id": "brahma_sutras_ramanuja_thibaut:2711-2736",
+        "source_id": "brahma_sutras_ramanuja_thibaut",
+        "work": "Brahma Sutras",
+        "reference": "First Adhyâya., First Pâda.",
+        "edition": "1904 Ramanuja commentary",
+        "translator": "George Thibaut",
+        "quote": "In the\nsame way the illusive state of consciousness which the magician produces\nin the minds of other men by means of mantras, drugs, &c., is true, and\nhence the cause of love and fear; for such states of consciousness also\nare not sublated.",
+        "start": 698,
+        "end": 939,
+        "sentence": "In the\nsame way the illusive state of consciousness which the magician produces\nin the minds of other men by means of mantras, drugs, &c., is true, and\nhence the cause of love and fear; for such states of consciousness also\nare not sublated.",
+        "predicate": "produces",
+        "origin": "In the\nsame way the illusive state of consciousness which the magician",
+        "result": "in the minds of other men by means of mantras, drugs, &c., is true, and\nhence the cause of love and fear; for such states of consciousness also\nare not sublated",
+        "kind": "production",
+        "speaker": null,
+        "speech": null,
+        "flags": [
+          "ambiguous",
+          "ineligible"
+        ],
+        "checks": {
+          "quote_start": 2720,
+          "quote_end": 2724,
+          "source_sha256": "b813f4c55746452422129d15c16418ad03b457ee27f99daf4b8a93b4f6d318c2",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "wording"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D25",
+      "question": "How do the texts describe the relationship between consciousness and matter?",
+      "meaning_id": "377322e045cba85fa37277ae6a22eea1fa78b9c6116cfb196320408d23625a13",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "When primordial matter produces\nexistences through the action of the primal energy, the universe with all\nits potencies begins to flow from it.",
+        "start": 38,
+        "end": 181,
+        "sentence": "When primordial matter produces\nexistences through the action of the primal energy, the universe with all\nits potencies begins to flow from it.",
+        "predicate": "produces",
+        "origin": "When primordial matter",
+        "result": "existences through the action of the primal energy, the universe with all\nits potencies begins to flow from it",
+        "kind": "production",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 45641,
+          "quote_end": 45643,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "wording"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D25",
+      "question": "How do the texts describe the relationship between consciousness and matter?",
+      "meaning_id": "86a9cc917eb4295a5b631cbe16c83e6a956d0b5ae5e9fbbead181134bef987f5",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "After the same manner,\nprimordial matter produces thousands of existent things.",
+        "start": 259,
+        "end": 338,
+        "sentence": "After the same manner,\nprimordial matter produces thousands of existent things.",
+        "predicate": "produces",
+        "origin": "After the same manner,\nprimordial matter",
+        "result": "thousands of existent things",
+        "kind": "production",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 45644,
+          "quote_end": 45645,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "wording"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D25",
+      "question": "How do the texts describe the relationship between consciousness and matter?",
+      "meaning_id": "71b500ca3edbccfe9b3de3e57f9b020562e893eadd0eaa867dd87bb97e693f4f",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From the\nUnmanifest flows the Understanding determined by acts.",
+        "start": 416,
+        "end": 479,
+        "sentence": "From the\nUnmanifest flows the Understanding determined by acts.",
+        "predicate": "flows",
+        "origin": "the\nUnmanifest",
+        "result": "the Understanding",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45646,
+          "quote_end": 45647,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D25",
+      "question": "How do the texts describe the relationship between consciousness and matter?",
+      "meaning_id": "b02403e6176c1c5ffdb9c3406c53451a833c4a52dfd10a7c116be2f64da1bdf3",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "The Understanding\nproduces Consciousness.",
+        "start": 480,
+        "end": 521,
+        "sentence": "The Understanding\nproduces Consciousness.",
+        "predicate": "produces",
+        "origin": "The Understanding",
+        "result": "Consciousness",
+        "kind": "production",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45647,
+          "quote_end": 45648,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "wording"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D25",
+      "question": "How do the texts describe the relationship between consciousness and matter?",
+      "meaning_id": "67c72df283e66f4ba8f566108d7758ecfbb4f74ebcf76648a0110608776bb769",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From Consciousness proceeds Space.",
+        "start": 522,
+        "end": 556,
+        "sentence": "From Consciousness proceeds Space.",
+        "predicate": "proceeds",
+        "origin": "Consciousness",
+        "result": "Space",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45648,
+          "quote_end": 45648,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D25",
+      "question": "How do the texts describe the relationship between consciousness and matter?",
+      "meaning_id": "045164c9955fa49c9d1b93d734a08d65487eec00ad3b34161cf1ef5aa60d6bc5",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From Space\nproceeds Wind.",
+        "start": 557,
+        "end": 582,
+        "sentence": "From Space\nproceeds Wind.",
+        "predicate": "proceeds",
+        "origin": "Space",
+        "result": "Wind",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45648,
+          "quote_end": 45649,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D25",
+      "question": "How do the texts describe the relationship between consciousness and matter?",
+      "meaning_id": "a40c5662fe5534a0ad5cd320f2c3e60297fafc6d039c168ac0c7c53f5f985e93",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From the Wind proceeds Heat.",
+        "start": 583,
+        "end": 611,
+        "sentence": "From the Wind proceeds Heat.",
+        "predicate": "proceeds",
+        "origin": "the Wind",
+        "result": "Heat",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45649,
+          "quote_end": 45649,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D25",
+      "question": "How do the texts describe the relationship between consciousness and matter?",
+      "meaning_id": "e33a571504ffde1cff5c87dc2d308d9d44e5c1078200ebf9117461a7e9aca654",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "From Heat proceeds Water",
+        "start": 612,
+        "end": 636,
+        "sentence": "From Heat proceeds Water, and\nfrom Water is produced the Earth.",
+        "predicate": "proceeds",
+        "origin": "Heat",
+        "result": "Water",
+        "kind": "origin",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45649,
+          "quote_end": 45649,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D25",
+      "question": "How do the texts describe the relationship between consciousness and matter?",
+      "meaning_id": "c53c98c03ac1ebb855f209ab231776be020f50ea0d3328e0b009a8ab3a498709",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:45641-45668",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 210",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "from Water is produced the Earth.",
+        "start": 642,
+        "end": 675,
+        "sentence": "From Heat proceeds Water, and\nfrom Water is produced the Earth.",
+        "predicate": "produced",
+        "origin": "Water",
+        "result": "the Earth",
+        "kind": "production",
+        "speaker": "The preceptor",
+        "speech": {
+          "start": 2973475,
+          "end": 2981753,
+          "cue": "The preceptor said",
+          "line": 45589
+        },
+        "flags": [],
+        "checks": {
+          "quote_start": 45650,
+          "quote_end": 45650,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "wording"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D25",
+      "question": "How do the texts describe the relationship between consciousness and matter?",
+      "meaning_id": "7ffbf03198cdc7c59947d235f40991d2d346b6dce0b2eac0dbb48b2c66d44ea0",
+      "record": {
+        "passage_id": "mahabharata_ganguli_v3:68720-68751",
+        "source_id": "mahabharata_ganguli_v3",
+        "work": "Mahabharata",
+        "reference": "Book 12, Section 365",
+        "edition": "1883–1896; PG volume 3, books 8–12",
+        "translator": "Kisari Mohan Ganguli",
+        "quote": "Both the external and the internal worlds are due to Consciousness,\nwhich, in its turn, arises from delusion affecting the Soul.",
+        "start": 626,
+        "end": 754,
+        "sentence": "Both the external and the internal worlds are due to Consciousness,\nwhich, in its turn, arises from delusion affecting the Soul.",
+        "predicate": "arises",
+        "origin": "delusion affecting the Soul",
+        "result": "Both the external and the internal worlds are due to Consciousness,\nwhich, in its turn,",
+        "kind": "origin",
+        "speaker": null,
+        "speech": {
+          "start": 4416551,
+          "end": 4507878,
+          "cue": null,
+          "line": null
+        },
+        "flags": [
+          "ambiguous"
+        ],
+        "checks": {
+          "quote_start": 68733,
+          "quote_end": 68734,
+          "source_sha256": "72ac22aec34b5d2d0c6d3b4b5b9f0341b67a8588232f6ad8d395528c2c2eeb9c",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D25",
+      "question": "How do the texts describe the relationship between consciousness and matter?",
+      "meaning_id": "ab2464a93209033c12ae3367a049b23be0750d9db30411fd96b3b44e667490c0",
+      "record": {
+        "passage_id": "yoga_vasistha_mitra_v2p2:2091-2127",
+        "source_id": "yoga_vasistha_mitra_v2p2",
+        "work": "Yoga Vasistha",
+        "reference": "Chapter 11",
+        "edition": "1891–1899 translation; v2p2",
+        "translator": "Vihari Lala Mitra",
+        "quote": "Both the inert and active (matter and life), proceed from the same;\nand the mind proceeds from the intellect—chit of God.",
+        "start": 4,
+        "end": 125,
+        "sentence": "Both the inert and active (matter and life), proceed from the same;\nand the mind proceeds from the intellect—chit of God.",
+        "predicate": "proceeds",
+        "origin": "the intellect—chit of God",
+        "result": "Both the inert and active (matter and life), proceed from the same;\nand the mind",
+        "kind": "origin",
+        "speaker": null,
+        "speech": null,
+        "flags": [
+          "ambiguous",
+          "ineligible"
+        ],
+        "checks": {
+          "quote_start": 2091,
+          "quote_end": 2092,
+          "source_sha256": "1f009f04c77e289ba8de342753e956bb3e1e4a1f4aebcb422e4ec94d748b57fa",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "unresolved"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    },
+    {
+      "case_id": "D25",
+      "question": "How do the texts describe the relationship between consciousness and matter?",
+      "meaning_id": "897965e9415369b7b2a22c7f786570a8fc52bbbd32416d456959d7cc4f016496",
+      "record": {
+        "passage_id": "yoga_vasistha_mitra_v2p2:2091-2127",
+        "source_id": "yoga_vasistha_mitra_v2p2",
+        "work": "Yoga Vasistha",
+        "reference": "Chapter 11",
+        "edition": "1891–1899 translation; v2p2",
+        "translator": "Vihari Lala Mitra",
+        "quote": "From the active agent, proceed the inert matter and inactivity\nwithout a secondary cause; as the active spider produces the passive\nthread, and the living man brings upon him, his dull torpor in sleep.",
+        "start": 1571,
+        "end": 1772,
+        "sentence": "From the active agent, proceed the inert matter and inactivity\nwithout a secondary cause; as the active spider produces the passive\nthread, and the living man brings upon him, his dull torpor in sleep.",
+        "predicate": "produces",
+        "origin": "From the active agent, proceed the inert matter and inactivity\nwithout a secondary cause; as the active spider",
+        "result": "the passive\nthread, and the living man brings upon him, his dull torpor in sleep",
+        "kind": "production",
+        "speaker": null,
+        "speech": null,
+        "flags": [
+          "ambiguous",
+          "ineligible"
+        ],
+        "checks": {
+          "quote_start": 2123,
+          "quote_end": 2125,
+          "source_sha256": "1f009f04c77e289ba8de342753e956bb3e1e4a1f4aebcb422e4ec94d748b57fa",
+          "transcription_match": true
+        },
+        "role": "context",
+        "interpretation": "wording"
+      },
+      "reviewer": "",
+      "version": "",
+      "decision": "",
+      "note": ""
+    }
+  ]
+}

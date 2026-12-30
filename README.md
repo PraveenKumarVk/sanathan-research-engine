@@ -524,3 +524,110 @@ Limits:
 - Results so far cover 30 provisional development cases. Independent evaluation has not run.
 
 See [LANGUAGE_RESULTS.md](LANGUAGE_RESULTS.md) for the full comparison and [examples/origin_review.json](examples/origin_review.json) for the reviewer worksheet.
+
+## Milestone 1 development run and origin reviews
+
+### Supported question wording
+
+`origin_intent.plan` accepts these forms. Case and final punctuation do not matter.
+
+- "What arises from X?" and the verbs proceeds, comes, springs, flows, emerges, is born and is produced.
+- "What does the Mahabharata say arises from X?" with any of those verbs and any known work name.
+- "Which things arise from X?" and "What results from X?"
+- A leading or trailing attribution: "According to the Mahabharata, …", "… as per the Mahabharata", "… in the Mahabharata".
+- "creation sequence" or "order of creation" anywhere in the question gives a broad plan with `target` null.
+
+Limits:
+
+- X is one to four words. A new form rejects X with and, or or from, or X ending in a preposition.
+  The older `origin_query` forms run first and can still accept a compound X, such as "water and earth".
+- Questions such as "Where does space come from?" get no plan. They run no origin search and propose nothing.
+
+### Extraction grammar and its limits
+
+`origin_text.extract` combines the earlier patterns with the dependency grammar in `origin_dependencies`.
+
+- Active: "From Consciousness proceeds Space." and "Pleasure arises from union."
+- Passive and inverted: "Space is produced from Consciousness." and "from Water is produced the Earth."
+- Negation: "Consciousness does not arise from matter." sets `negative` true.
+- Agent passives with "by", such as "Earth is produced by Water.", are kept only with `include_agents=True`. Studies set it.
+- Hedges and conditions set the `uncertain` flag. They do not remove the record.
+- Not extracted: verbs outside the lexicon, such as "came out of", and causal wording such as "caused by".
+- `ambiguous` marks unclear or pronoun arguments, several verbs, parser disagreement or unclear speech bounds.
+  A flag means a reviewer should read the clause closely.
+
+### Generate the development results
+
+```sh
+python3 scripts/m1_development.py
+```
+
+Run it from the repository root. It needs only the standard library and the local corpus.
+It writes `examples/m1_results.json` (the `origin_metrics.score` output) and `examples/m1_review.json`.
+The worksheet has status `pending` and one item per selected record, in case and record order.
+Each item has `case_id`, `question`, `meaning_id`, the full `record`, and empty `reviewer`, `version`, `decision` and `note`.
+Measured outcomes are in [LANGUAGE_RESULTS.md](LANGUAGE_RESULTS.md).
+
+### Review a record against the source
+
+Open the source at `hindu_scriptures_v1/sources/<source_id>.txt`. Lines are one-based.
+Go to `record.checks.quote_start` through `record.checks.quote_end`. Then check four things:
+
+1. Direction. `origin` must be what the text says the `result` comes from. Reversed roles mean reject.
+2. Wording. `quote` must match the source exactly. `predicate` must be the verb the text uses.
+   "proceeds" is not "is caused by". Do not accept a stronger reading than the words give.
+3. Speaker. `speaker` and `speech.cue` must name who says the line in the source.
+   A narrator, an embedded speaker and `None` are different answers.
+4. Missing qualifications. Read the sentences around the quote. Look for negation, a condition, a simile,
+   a "some say" report, or a following line that limits the claim. A record that drops one is a reject.
+
+### Keep completed judgments in a separate file
+
+Never fill in `examples/m1_review.json` itself. It is generated and the script overwrites it.
+Copy it to your own file, such as `reviews/m1_completed.json`, and fill in that copy.
+Use your real name in `reviewer` and a version label in `version`.
+Set `decision` to `confirm` or `reject`. Write a nonblank `note`.
+
+Convert the completed copy to `kind="origin"` JSONL for `--reviews`:
+
+```python
+import json
+import sys
+
+sheet = json.loads(open(sys.argv[1], encoding="utf-8").read())
+with open(sys.argv[2], "w", encoding="utf-8") as out:
+    for item in sheet["items"]:
+        if not item["decision"]:
+            continue
+        entry = dict(kind="origin", question=item["question"], meaning_id=item["meaning_id"],
+                     passage_id=item["record"]["passage_id"], quote=item["record"]["quote"],
+                     reviewer=item["reviewer"], version=item["version"],
+                     decision=item["decision"], note=item["note"])
+        out.write(json.dumps(entry, ensure_ascii=False) + "\n")
+```
+
+Copy `question`, `meaning_id`, `passage_id` and `quote` exactly. The engine matches them character for character.
+
+### Replay with reviews
+
+```sh
+python3 -m research_engine research corpus.db "What does the Mahabharata say arises from consciousness?" --reviews reviews.jsonl > reviewed.json
+python3 -m research_engine replay corpus.db reviewed.json --reviews reviews.jsonl
+```
+
+Reviews land in `analysis.origin_reviews`, aligned with `analysis.origins.records`.
+Each row has `meaning_id`, `review_status` and the matching `reviews`. Machine proposals do not change.
+
+- Rejection: the whole file fails with "Invalid origin review" when an entry is malformed.
+  That covers a blank field, a decision other than `confirm` or `reject`, or a `meaning_id` absent from the study.
+  It also covers a changed `passage_id` or `quote`, a repeated (`meaning_id`, `reviewer`, `version`),
+  or a review for a question whose study has no origin records.
+  A changed extraction gives a new `meaning_id`. Old reviews of the old record then fail and need a fresh review.
+- Disputes: `confirm` and `reject` on one record give `review_status` `disputed`. Both reviews are kept.
+  Resolve a dispute with a new review under a new `version`. Do not delete the earlier entries.
+- Corrections: a review cannot edit a record. Reject it and put the correction in `note`.
+  Name the field and the source line, for example: `origin and result reversed; source line 45648`.
+  Corrections in notes inform later grammar changes. They never change a machine record directly.
+
+The historical worksheet `examples/origin_review.json` is separate. It records the original Q1 inspection.
+Do not merge milestone 1 judgments into it.
