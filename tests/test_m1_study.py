@@ -193,7 +193,7 @@ def test_the_creation_sequence_has_all_seven_verified_links_in_order(database, q
         assert record["passage_id"] == TARGET and record["source_id"] == "mahabharata_ganguli_v3"
         assert record["speaker"] == "The preceptor" and record["flags"] == []
         assert record["quote"] == quote
-        assert (record["kind"], record["predicate"], record["origin"], record["result"]) == (
+        assert (record["kind"], record["predicate"], " ".join(record["origin"].split()), record["result"]) == (
             kind, predicate, origin, result)
         assert (record["checks"]["quote_start"], record["checks"]["quote_end"]) == lines
         assert record["checks"]["transcription_match"] is True
@@ -280,7 +280,8 @@ def test_the_study_html_shows_sequence_reviews_and_pending_labels_with_per_study
     assert part.index("Origin evidence") < part.index("Proposed sequence")
     assert "<ol" in part and 'href="#root-e' in part
     for _, _, _, origin, result, _ in LINKS:
-        assert escape(origin) in part and escape(result) in part
+        flat = " ".join(part.split())
+        assert escape(origin) in flat and escape(result) in flat
     for row in run["analysis"]["origin_reviews"]:
         assert row["meaning_id"] in part
     assert "<script" not in html.lower()

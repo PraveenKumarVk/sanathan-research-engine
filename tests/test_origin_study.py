@@ -181,7 +181,8 @@ def test_q1_runs_an_origins_search_last_with_the_planned_probe(database):
     run = study_of(database, Q1)
     labels = [search["label"] for search in run["searches"]]
     assert labels[0] == "question" and labels[-1] == "origins" and labels.count("origins") == 1
-    assert labels[1:-1] and all(re.fullmatch(r"H\d+", label) for label in labels[1:-1])
+    assert labels[-2] == "focus1"
+    assert labels[1:-2] and all(re.fullmatch(r"H\d+", label) for label in labels[1:-2])
     request = run["searches"][-1]["request"]
     assert request["probe"] == dict(anchors=["consciousness"], cues=CUES)
     assert request["query"] == Q1 and request["limit"] == 5
